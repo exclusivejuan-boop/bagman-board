@@ -4,7 +4,7 @@
  "firm_window_hours": 12,
  "order_rule": "Sorted by pick strength (●●● firm, then ●● leans by confidence), then Watch only by house liability.",
  "watch_divider_text": "Watch only. No rule fires.",
- "generated_at": "2026-12-06T11:56:12-08:00",
+ "generated_at": "2026-12-06T13:59:03-08:00",
  "week": {
   "season": 2026,
   "week": 13,
@@ -14,391 +14,47 @@
   {
    "name": "Action Network",
    "url": "https://www.actionnetwork.com/nfl/public-betting",
-   "fetched_at": "2026-12-06T11:56:05-08:00",
+   "fetched_at": "2026-12-06T13:58:58-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "WiseGuy",
    "url": "https://wiseguyteam.com/nfl-betting-splits",
-   "fetched_at": "2026-12-06T11:42:54-08:00",
+   "fetched_at": "2026-12-06T13:49:38-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN standings",
    "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026",
-   "fetched_at": "2026-12-06T11:56:06-08:00",
+   "fetched_at": "2026-12-06T13:59:00-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN injuries",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-   "fetched_at": "2026-12-06T11:56:07-08:00",
+   "fetched_at": "2026-12-06T13:59:01-08:00",
    "ok": true,
    "error": null
   }
  ],
  "elite_top5": [
+  "SF 11-1",
   "BUF 10-1",
-  "SF 10-1",
-  "CHI 9-2",
+  "CHI 10-2",
   "KC 9-3",
-  "JAX 8-3",
-  "CIN 8-3",
-  "DEN 8-3",
-  "DET 8-3",
-  "MIN 8-3"
+  "DET 9-3"
  ],
  "vip": {
-  "firm_plays": [
-   {
-    "game_id": "2026_13_LAC_TB",
-    "matchup": "LAC @ TB",
-    "pick": "LAC +6",
-    "market": "spread",
-    "price": -110,
-    "pick_type": "Promoted",
-    "dots": "●●●",
-    "confidence_pct": 61,
-    "record": "30-14-1",
-    "units": 1,
-    "liability_score": 95.5,
-    "provisional": false,
-    "market_label": "SPREAD",
-    "display": "SPREAD ●●● LAC +6 · -110 · 61% · 30-14-1 · 1u"
-   },
-   {
-    "game_id": "2026_13_LAC_TB",
-    "matchup": "LAC @ TB",
-    "pick": "LAC +233",
-    "market": "moneyline",
-    "price": 233,
-    "pick_type": "Small ML on firm-play dog",
-    "dots": "●●",
-    "confidence_pct": null,
-    "record": null,
-    "units": "0.25-0.5",
-    "liability_score": 95.5,
-    "provisional": false,
-    "market_label": "MONEYLINE",
-    "display": "MONEYLINE ●● LAC +233 · 0.25-0.5u"
-   }
-  ],
-  "note": "1 unit = 2% of bankroll. Same size every bet. Never chase losses."
+  "firm_plays": [],
+  "note": "No firm plays. Nothing firm this week."
  },
  "games": [
   {
-   "id": "2026_13_LAC_TB",
-   "rank": 1,
-   "liability_score": 95.5,
-   "away": "LAC",
-   "home": "TB",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "TB",
-    "spread": -6,
-    "home_spread": -6,
-    "home_spread_price": -110,
-    "away_spread_price": -110,
-    "total": 41.5,
-    "ml_away": 233,
-    "ml_home": -284,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "LAC",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "total": 46.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "TB",
-     "spread_bets": 75,
-     "spread_money": 64,
-     "ml_side": "TB",
-     "ml_bets": 94,
-     "ml_money": 94,
-     "over_bets": 70,
-     "over_money": 75
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "TB",
-     "spread_bets": 75,
-     "spread_money": 65,
-     "ml_side": "TB",
-     "ml_bets": 90,
-     "ml_money": 81,
-     "over_bets": 58,
-     "over_money": 83
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "LAC +6",
-     "dots": "●●●",
-     "watch_only": false,
-     "confidence_pct": 61,
-     "record": "30-14-1",
-     "pick_type": "Promoted",
-     "lean_names": [
-      "Home Darling Fade",
-      "Darling Favorite Fade"
-     ],
-     "firm": true,
-     "units": 1,
-     "level": "FULL",
-     "provisional": false,
-     "market_label": "SPREAD",
-     "price": -110,
-     "display": "SPREAD ●●● LAC +6 · -110 · 61% · 30-14-1 · 1u"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 41.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Under 41.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "LAC +233",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Small ML on firm-play dog"
-     ],
-     "firm": false,
-     "units": "0.25-0.5",
-     "level": "DISAGREE",
-     "text": "Small moneyline riding with the firm spread play. No separate record.",
-     "provisional": false,
-     "market_label": "MONEYLINE",
-     "price": 233,
-     "display": "MONEYLINE ●● LAC +233 · 0.25-0.5u"
-    }
-   ],
-   "tags": [
-    {
-     "type": "SHARP MOVE",
-     "reason": "TB opened +2.5, now -6."
-    }
-   ],
-   "weather": {
-    "text": "79-81F, wind 6-8 mph (gusts to 13), 0% precip chance",
-    "source": "Open-Meteo forecast for Raymond James Stadium, kickoff +3h, fetched 9:58 AM PT",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "LAC: Bud Dupree (LB) Out; Jake Browning (QB) Out; Logan Taylor (G) Out; Kimani Vidal (RB) Out; Jaleel McLaughlin (RB) Out; Derius Davis (WR) Out; Daiyan Henley (LB) Out | TB: Easton Stick (QB) Out; Antoine Winfield Jr. (S) Out; Elijah Roberts (DE) Out; JJ Roberts (S) Out; Billy Schrauth (G) Out; DeMonte Capehart (DT) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "TB opened +2.5, now -6.",
-    "Total opened 46.5, now 41.5.",
-    "Money side TB (avg 75% bets / 64.5% money). House liability score 95.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
-   ],
-   "locked": true,
-   "liability_rank": 4,
-   "tier": "FIRM",
-   "best_pick": {
-    "market": "spread",
-    "market_label": "SPREAD",
-    "dots": "●●●",
-    "pick": "LAC +6",
-    "price": -110,
-    "confidence_pct": 61,
-    "record": "30-14-1",
-    "units": 1,
-    "text": null,
-    "display": "SPREAD ●●● LAC +6 · -110 · 61% · 30-14-1 · 1u",
-    "provisional": false
-   },
-   "locked_from": "2026-12-06T09:58:44-08:00"
-  },
-  {
-   "id": "2026_13_DAL_SEA",
-   "rank": 2,
-   "liability_score": 79,
-   "away": "DAL",
-   "home": "SEA",
-   "kickoff_pt": "2026-12-07T17:15:00-08:00",
-   "kickoff_display": "Mon 12/7 5:15 PM PT",
-   "line": {
-    "spread_fav": "SEA",
-    "spread": -7,
-    "home_spread": -7,
-    "home_spread_price": -107,
-    "away_spread_price": -112,
-    "total": 51.5,
-    "ml_away": 265,
-    "ml_home": -329,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "SEA",
-    "spread": -4.5,
-    "home_spread": -4.5,
-    "total": 48.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "THIN",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 11:56 AM · WiseGuy 11:42 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T11:56:05-08:00",
-     "spread_side": "DAL",
-     "spread_bets": 65,
-     "spread_money": 61,
-     "ml_side": "SEA",
-     "ml_bets": 86,
-     "ml_money": 68,
-     "over_bets": 77,
-     "over_money": 79
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T11:42:54-08:00",
-     "spread_side": null,
-     "spread_bets": null,
-     "spread_money": null,
-     "ml_side": "DAL",
-     "ml_bets": 28,
-     "ml_money": 80,
-     "over_bets": 69,
-     "over_money": 45
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: SEA -7 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Dallas Fade"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "THIN",
-     "market_label": "SPREAD",
-     "price": -107,
-     "provisional": false,
-     "display": "SPREAD · House side: SEA -7 · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "Over 51.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 63,
-     "record": "27-12-1",
-     "pick_type": "Dallas Over",
-     "lean_names": [
-      "Dallas Over"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER ●● Over 51.5 · 63% · 27-12-1"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: SEA -329 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: SEA -329 · Watch only"
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Thin data"
-    }
-   ],
-   "weather": {
-    "text": "47-48F, wind 10-11 mph (gusts to 29), 17-41% precip chance",
-    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 11:56 AM PT",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "DAL: Tyler Booker (G) Questionable; LT Overton (DT) Out; Jonathan Mingo (WR) Out; Jake Ferguson (TE) Out; KaVontae Turpin (WR) Out; T.J. Bass (G) Out | SEA: Anthony Bradford (G) Out; Jarran Reed (DT) Out; Abraham Lucas (OT) Out; Jadarian Price (RB) Out",
-    "source": "ESPN injuries, fetched 11:56 AM PT"
-   },
-   "notes": [
-    "SEA opened -4.5, now -7.",
-    "Total opened 48.5, now 51.5.",
-    "Money side DAL (avg 65% bets / 61% money). House liability score 79."
-   ],
-   "locked": false,
-   "liability_rank": 7,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Over 51.5",
-    "price": null,
-    "confidence_pct": 63,
-    "record": "27-12-1",
-    "units": null,
-    "text": null,
-    "display": "OVER/UNDER ●● Over 51.5 · 63% · 27-12-1",
-    "provisional": false
-   }
-  },
-  {
    "id": "2026_13_PHI_ARI",
-   "rank": 3,
+   "rank": 1,
    "liability_score": 101.0,
    "away": "PHI",
    "home": "ARI",
@@ -525,10 +181,12 @@
    "notes": [
     "PHI opened -8.5, now -3.5.",
     "Total opened 43.5, now 38.5.",
-    "Money side PHI (avg 76.5% bets / 85% money). House liability score 101."
+    "Money side PHI (avg 76.5% bets / 85% money). House liability score 101.",
+    "Locked at kickoff: picks frozen from the board generated 2026-12-06T11:56:12-08:00.",
+    "Game status: inprogress."
    ],
-   "locked": false,
-   "liability_rank": 2,
+   "locked": true,
+   "liability_rank": 1,
    "tier": "LEAN",
    "best_pick": {
     "market": "total",
@@ -542,298 +200,12 @@
     "text": "Lean only.",
     "display": "OVER/UNDER ●● Under 38.5 · 56% · 87-65-2 · Lean only.",
     "provisional": false
-   }
-  },
-  {
-   "id": "2026_13_DET_ATL",
-   "rank": 4,
-   "liability_score": 96.5,
-   "away": "DET",
-   "home": "ATL",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "DET",
-    "spread": -6.5,
-    "home_spread": 6.5,
-    "home_spread_price": -102,
-    "away_spread_price": -118,
-    "total": 54.5,
-    "ml_away": -319,
-    "ml_home": 258,
-    "book": "DraftKings"
    },
-   "open": {
-    "spread_fav": "DET",
-    "spread": -3.5,
-    "home_spread": 3.5,
-    "total": 48.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "FULL",
-    "total": "FULL"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "DET",
-     "spread_bets": 86,
-     "spread_money": 88,
-     "ml_side": "DET",
-     "ml_bets": 97,
-     "ml_money": 99,
-     "over_bets": 63,
-     "over_money": 72
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "DET",
-     "spread_bets": 87,
-     "spread_money": 53,
-     "ml_side": "DET",
-     "ml_bets": 96,
-     "ml_money": 92,
-     "over_bets": 67,
-     "over_money": 75
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: ATL +6.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Darling Favorite Fade",
-      "Must-Win"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "SPREAD",
-     "price": -102,
-     "provisional": false,
-     "display": "SPREAD · House side: ATL +6.5 · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "Under 54.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 56,
-     "record": "87-65-2",
-     "pick_type": "Public Over Fade",
-     "lean_names": [
-      "Public Over Fade"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "text": "Lean only.",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER ●● Under 54.5 · 56% · 87-65-2 · Lean only."
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: ATL +258 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: ATL +258 · Watch only"
-    }
-   ],
-   "tags": [],
-   "weather": {
-    "text": "Indoor / roof (Mercedes-Benz Stadium)",
-    "source": "Stadium roof (static)",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "DET: Derrick Moore (DE) Out; Nick Whiteside (CB) Out; Ennis Rakestraw Jr. (CB) Out; Keith Abney II (CB) Out | ATL: Jack Strand (QB) Out; Cameron Williams (OL) Out; Robert Longerbeam (CB) Out; Jahan Dotson (WR) Out; Darren Hall (S) Out; Billy Bowman Jr. (CB) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "DET opened -3.5, now -6.5.",
-    "Total opened 48.5, now 54.5.",
-    "Elite exception: DET is top-5, so no fade promotion.",
-    "Money side DET (avg 86.5% bets / 70.5% money). House liability score 96.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
-   ],
-   "locked": true,
-   "liability_rank": 3,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 54.5",
-    "price": null,
-    "confidence_pct": 56,
-    "record": "87-65-2",
-    "units": null,
-    "text": "Lean only.",
-    "display": "OVER/UNDER ●● Under 54.5 · 56% · 87-65-2 · Lean only.",
-    "provisional": false
-   },
-   "locked_from": "2026-12-06T09:58:44-08:00"
-  },
-  {
-   "id": "2026_13_GB_NO",
-   "rank": 5,
-   "liability_score": 110.0,
-   "away": "GB",
-   "home": "NO",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "GB",
-    "spread": -6.5,
-    "home_spread": 6.5,
-    "home_spread_price": -110,
-    "away_spread_price": -109,
-    "total": 44.5,
-    "ml_away": -298,
-    "ml_home": 243,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "GB",
-    "spread": -4.5,
-    "home_spread": 4.5,
-    "total": 45.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "FULL",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "GB",
-     "spread_bets": 86,
-     "spread_money": 80,
-     "ml_side": "GB",
-     "ml_bets": 95,
-     "ml_money": 99,
-     "over_bets": 61,
-     "over_money": 62
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "GB",
-     "spread_bets": 87,
-     "spread_money": 88,
-     "ml_side": "GB",
-     "ml_bets": 95,
-     "ml_money": 95,
-     "over_bets": 69,
-     "over_money": 87
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: NO +6.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Darling Favorite Fade",
-      "Must-Win"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": -110,
-     "provisional": false,
-     "display": "SPREAD · House side: NO +6.5 · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 44.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Under 44.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: NO +243 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: NO +243 · Watch only"
-    }
-   ],
-   "tags": [],
-   "weather": {
-    "text": "Indoor / roof (Caesars Superdome)",
-    "source": "Stadium roof (static)",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "GB: Kevin Zeitler (G) Out; MarShawn Lloyd (RB) Out; Jordon Riley (DT) Out; Benjamin St-Juste (CB) Out; Donovan Jennings (G) Out; Mekhi Becton (G) Out | NO: Quincy Riley (CB) Out; Martin Emerson Jr. (CB) Out; Nathan Shepherd (DT) Out; Tyler Shough (QB) Out; Easton Kilty (OT) Out; Asim Richards (OT) Out; Jaylan Ford (LB) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "GB opened -4.5, now -6.5.",
-    "Total opened 45.5, now 44.5.",
-    "Money side GB (avg 86.5% bets / 84% money). House liability score 110.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
-   ],
-   "locked": true,
-   "liability_rank": 1,
-   "tier": "WATCH",
-   "best_pick": null,
-   "locked_from": "2026-12-06T09:58:44-08:00"
+   "locked_from": "2026-12-06T11:56:12-08:00"
   },
   {
    "id": "2026_13_BUF_NE",
-   "rank": 6,
+   "rank": 2,
    "liability_score": 80.5,
    "away": "BUF",
    "home": "NE",
@@ -965,37 +337,180 @@
    "notes": [
     "BUF opened +1.5, now -8.5.",
     "Total opened 48.5, now 44.5.",
-    "Money side BUF (avg 59% bets / 64.5% money). House liability score 80.5."
+    "Money side BUF (avg 59% bets / 64.5% money). House liability score 80.5.",
+    "Locked at kickoff: picks frozen from the board generated 2026-12-06T11:56:12-08:00.",
+    "Game status: inprogress."
+   ],
+   "locked": true,
+   "liability_rank": 2,
+   "tier": "WATCH",
+   "best_pick": null,
+   "locked_from": "2026-12-06T11:56:12-08:00"
+  },
+  {
+   "id": "2026_13_DAL_SEA",
+   "rank": 3,
+   "liability_score": 78,
+   "away": "DAL",
+   "home": "SEA",
+   "kickoff_pt": "2026-12-07T17:15:00-08:00",
+   "kickoff_display": "Mon 12/7 5:15 PM PT",
+   "line": {
+    "spread_fav": "SEA",
+    "spread": -7,
+    "home_spread": -7,
+    "home_spread_price": -107,
+    "away_spread_price": -112,
+    "total": 51.5,
+    "ml_away": 265,
+    "ml_home": -329,
+    "book": "DraftKings"
+   },
+   "open": {
+    "spread_fav": "SEA",
+    "spread": -4.5,
+    "home_spread": -4.5,
+    "total": 48.5
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "THIN",
+    "moneyline": "DISAGREE",
+    "total": "DISAGREE"
+   },
+   "sources_line": "Action Network 1:58 PM · WiseGuy 1:49 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-06T13:58:58-08:00",
+     "spread_side": "DAL",
+     "spread_bets": 65,
+     "spread_money": 60,
+     "ml_side": "SEA",
+     "ml_bets": 86,
+     "ml_money": 69,
+     "over_bets": 77,
+     "over_money": 77
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-06T13:49:38-08:00",
+     "spread_side": null,
+     "spread_bets": null,
+     "spread_money": null,
+     "ml_side": "DAL",
+     "ml_bets": 28,
+     "ml_money": 77,
+     "over_bets": 69,
+     "over_money": 45
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: SEA -7 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [
+      "Dallas Fade"
+     ],
+     "firm": false,
+     "units": null,
+     "level": "THIN",
+     "market_label": "SPREAD",
+     "price": -107,
+     "provisional": false,
+     "display": "SPREAD · House side: SEA -7 · Watch only"
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 51.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "provisional": false,
+     "display": "OVER/UNDER · House side: Under 51.5 · Watch only"
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: SEA -329 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "provisional": false,
+     "display": "MONEYLINE · House side: SEA -329 · Watch only"
+    }
+   ],
+   "tags": [
+    {
+     "type": "CAUTION",
+     "reason": "Thin data"
+    },
+    {
+     "type": "CAUTION",
+     "reason": "Wind 12 mph (Overs blocked)"
+    }
+   ],
+   "weather": {
+    "text": "48F, wind 11-12 mph (gusts to 31), 19-46% precip chance",
+    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 1:59 PM PT",
+    "overs_blocked": true
+   },
+   "injuries": {
+    "text": "DAL: Tyler Booker (G) Questionable; LT Overton (DT) Out; Jonathan Mingo (WR) Out; Jake Ferguson (TE) Out; KaVontae Turpin (WR) Out; T.J. Bass (G) Out | SEA: Anthony Bradford (G) Out; Jarran Reed (DT) Out; Abraham Lucas (OT) Out; Jadarian Price (RB) Out",
+    "source": "ESPN injuries, fetched 1:59 PM PT"
+   },
+   "notes": [
+    "SEA opened -4.5, now -7.",
+    "Total opened 48.5, now 51.5.",
+    "Money side DAL (avg 65% bets / 60% money). House liability score 78."
    ],
    "locked": false,
-   "liability_rank": 5,
+   "liability_rank": 3,
    "tier": "WATCH",
    "best_pick": null
   },
   {
-   "id": "2026_13_SF_NYG",
-   "rank": 7,
-   "liability_score": 79.5,
-   "away": "SF",
-   "home": "NYG",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
+   "id": "2026_13_HOU_PIT",
+   "rank": 4,
+   "liability_score": 74.0,
+   "away": "HOU",
+   "home": "PIT",
+   "kickoff_pt": "2026-12-06T17:20:00-08:00",
+   "kickoff_display": "Sun 12/6 5:20 PM PT",
    "line": {
-    "spread_fav": "SF",
-    "spread": -7,
-    "home_spread": 7,
-    "home_spread_price": -102,
-    "away_spread_price": -117,
-    "total": 47.5,
-    "ml_away": -354,
-    "ml_home": 284,
+    "spread_fav": "HOU",
+    "spread": -2.5,
+    "home_spread": 2.5,
+    "home_spread_price": -115,
+    "away_spread_price": -104,
+    "total": 36.5,
+    "ml_away": -131,
+    "ml_home": 111,
     "book": "DraftKings"
    },
    "open": {
-    "spread_fav": "SF",
-    "spread": -3,
-    "home_spread": 3,
-    "total": 47.5
+    "spread_fav": "HOU",
+    "spread": -1.5,
+    "home_spread": 1.5,
+    "total": 41.5
    },
    "data_level": "DISAGREE",
    "market_levels": {
@@ -1003,55 +518,53 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
+   "sources_line": "Action Network 1:58 PM · WiseGuy 1:49 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "SF",
-     "spread_bets": 71,
-     "spread_money": 72,
-     "ml_side": "SF",
-     "ml_bets": 95,
-     "ml_money": 96,
-     "over_bets": 77,
-     "over_money": 79
+     "fetched_at": "2026-12-06T13:58:58-08:00",
+     "spread_side": "PIT",
+     "spread_bets": 46,
+     "spread_money": 53,
+     "ml_side": "HOU",
+     "ml_bets": 70,
+     "ml_money": 82,
+     "over_bets": 72,
+     "over_money": 64
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "SF",
-     "spread_bets": 58,
-     "spread_money": 55,
-     "ml_side": "SF",
-     "ml_bets": 89,
-     "ml_money": 63,
-     "over_bets": 63,
-     "over_money": 80
+     "fetched_at": "2026-12-06T13:49:38-08:00",
+     "spread_side": "HOU",
+     "spread_bets": 69,
+     "spread_money": 79,
+     "ml_side": "HOU",
+     "ml_bets": 58,
+     "ml_money": 61,
+     "over_bets": 58,
+     "over_money": 57
     }
    },
    "markets": [
     {
      "market": "spread",
      "order": 1,
-     "pick": "House side: NYG +7 · Watch only",
+     "pick": "House side split (AN: HOU -2.5, WG: PIT +2.5) · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
      "record": null,
-     "lean_names": [
-      "Must-Win"
-     ],
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "SPREAD",
-     "price": -102,
+     "price": null,
      "provisional": false,
-     "display": "SPREAD · House side: NYG +7 · Watch only"
+     "display": "SPREAD · House side split (AN: HOU -2.5, WG: PIT +2.5) · Watch only"
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "House side: Under 47.5 · Watch only",
+     "pick": "House side: Under 36.5 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -1063,12 +576,12 @@
      "market_label": "OVER/UNDER",
      "price": null,
      "provisional": false,
-     "display": "OVER/UNDER · House side: Under 47.5 · Watch only"
+     "display": "OVER/UNDER · House side: Under 36.5 · Watch only"
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "House side: NYG +284 · Watch only",
+     "pick": "House side: PIT +111 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -1080,173 +593,37 @@
      "market_label": "MONEYLINE",
      "price": null,
      "provisional": false,
-     "display": "MONEYLINE · House side: NYG +284 · Watch only"
-    }
-   ],
-   "tags": [],
-   "weather": {
-    "text": "46-47F, wind 6-9 mph (gusts to 22), 1-2% precip chance",
-    "source": "Open-Meteo forecast for MetLife Stadium, kickoff +3h, fetched 9:58 AM PT",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "SF: Dominick Puni (G) Out; Kurtis Rourke (QB) Out; Deebo Samuel Sr. (WR) Out; Khalid Kareem (DE) Out; Ephesians Prysock (CB) Out | NYG: Francis Mauigoa (OT) Out; Abdul Carter (LB) Out; Theo Johnson (TE) Out; Cam Skattebo (RB) Out; Tavierre Thomas (S) Out; J.C. Davis (OT) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "SF opened -3, now -7.",
-    "Money side SF (avg 64.5% bets / 63.5% money). House liability score 79.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
-   ],
-   "locked": true,
-   "liability_rank": 6,
-   "tier": "WATCH",
-   "best_pick": null,
-   "locked_from": "2026-12-06T09:58:44-08:00"
-  },
-  {
-   "id": "2026_13_WAS_TEN",
-   "rank": 8,
-   "liability_score": 75.5,
-   "away": "WAS",
-   "home": "TEN",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "WAS",
-    "spread": -3.5,
-    "home_spread": 3.5,
-    "home_spread_price": -107,
-    "away_spread_price": -112,
-    "total": 41.5,
-    "ml_away": -207,
-    "ml_home": 172,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "WAS",
-    "spread": -1.5,
-    "home_spread": 1.5,
-    "total": 46.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "WAS",
-     "spread_bets": 74,
-     "spread_money": 64,
-     "ml_side": "WAS",
-     "ml_bets": 95,
-     "ml_money": 93,
-     "over_bets": 67,
-     "over_money": 54
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "WAS",
-     "spread_bets": 72,
-     "spread_money": 71,
-     "ml_side": "WAS",
-     "ml_bets": 81,
-     "ml_money": 69,
-     "over_bets": 51,
-     "over_money": 54
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: TEN +3.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Darling Favorite Fade"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": -107,
-     "provisional": false,
-     "display": "SPREAD · House side: TEN +3.5 · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 41.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Under 41.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: TEN +172 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: TEN +172 · Watch only"
+     "display": "MONEYLINE · House side: PIT +111 · Watch only"
     }
    ],
    "tags": [
     {
      "type": "CAUTION",
-     "reason": "Wind 13 mph (Overs blocked)"
+     "reason": "Wind 18 mph (Overs blocked)"
     }
    ],
    "weather": {
-    "text": "66-71F, wind 3-13 mph (gusts to 29), 34-69% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Nissan Stadium, kickoff +3h, fetched 9:58 AM PT",
+    "text": "56-59F, wind 12-18 mph (gusts to 40), 29-93% precip chance, rain/storms in forecast",
+    "source": "Open-Meteo forecast for Acrisure Stadium, kickoff +3h, fetched 1:59 PM PT",
     "overs_blocked": true
    },
    "injuries": {
-    "text": "WAS: Athan Kaliakmanis (QB) Out; Robert Henry Jr. (RB) Out; Antonio Williams (WR) Out; Amik Robertson (CB) Out; Tanoa Togiai (G) Out; Luke McCaffrey (WR) Out; Esa Pole (OT) Out | TEN: John Franklin-Myers (DE) Out; Terrell Burgess (S) Out; Alontae Taylor (CB) Out; Chandler Zavala (G) Out; Dan Moore Jr. (OT) Out; Jaylon Jones (CB) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
+    "text": "HOU: Tank Dell (WR) Questionable; Marvin Harrison Jr. (WR) Questionable; Jake Hansen (LB) Out; Nikko Remigio (WR) Out; Danielle Hunter (DE) Out; Kayshon Boutte (WR) Out | PIT: Michael Pittman Jr. (WR) Questionable; Pat Freiermuth (TE) Questionable; Jack Sawyer (LB) Out; Brandin Echols (CB) Out",
+    "source": "ESPN injuries, fetched 1:59 PM PT"
    },
    "notes": [
-    "WAS opened -1.5, now -3.5.",
-    "Total opened 46.5, now 41.5.",
-    "Money side WAS (avg 73% bets / 67.5% money). House liability score 75.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
+    "HOU opened -1.5, now -2.5.",
+    "Total opened 41.5, now 36.5.",
+    "Money side HOU (avg 61.5% bets / 63% money). House liability score 74."
    ],
-   "locked": true,
-   "liability_rank": 8,
+   "locked": false,
+   "liability_rank": 4,
    "tier": "WATCH",
-   "best_pick": null,
-   "locked_from": "2026-12-06T09:58:44-08:00"
+   "best_pick": null
   },
   {
    "id": "2026_13_MIA_DEN",
-   "rank": 9,
+   "rank": 5,
    "liability_score": 72.0,
    "away": "MIA",
    "home": "DEN",
@@ -1371,150 +748,19 @@
    "notes": [
     "DEN opened -9.5, now -16.5.",
     "Total opened 42.5, now 36.5.",
-    "Money side DEN (avg 44% bets / 59% money). House liability score 72."
+    "Money side DEN (avg 44% bets / 59% money). House liability score 72.",
+    "Locked at kickoff: picks frozen from the board generated 2026-12-06T11:56:12-08:00.",
+    "Game status: inprogress."
    ],
-   "locked": false,
-   "liability_rank": 9,
+   "locked": true,
+   "liability_rank": 5,
    "tier": "WATCH",
-   "best_pick": null
-  },
-  {
-   "id": "2026_13_HOU_PIT",
-   "rank": 10,
-   "liability_score": 70.0,
-   "away": "HOU",
-   "home": "PIT",
-   "kickoff_pt": "2026-12-06T17:20:00-08:00",
-   "kickoff_display": "Sun 12/6 5:20 PM PT",
-   "line": {
-    "spread_fav": "HOU",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "home_spread_price": -115,
-    "away_spread_price": -104,
-    "total": 36.5,
-    "ml_away": -131,
-    "ml_home": 111,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "HOU",
-    "spread": -1.5,
-    "home_spread": 1.5,
-    "total": 41.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 11:56 AM · WiseGuy 11:42 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T11:56:05-08:00",
-     "spread_side": "PIT",
-     "spread_bets": 46,
-     "spread_money": 52,
-     "ml_side": "HOU",
-     "ml_bets": 71,
-     "ml_money": 83,
-     "over_bets": 72,
-     "over_money": 60
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T11:42:54-08:00",
-     "spread_side": "HOU",
-     "spread_bets": 68,
-     "spread_money": 70,
-     "ml_side": "HOU",
-     "ml_bets": 57,
-     "ml_money": 55,
-     "over_bets": 56,
-     "over_money": 58
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side split (AN: HOU -2.5, WG: PIT +2.5) · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "SPREAD",
-     "price": null,
-     "provisional": false,
-     "display": "SPREAD · House side split (AN: HOU -2.5, WG: PIT +2.5) · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 36.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Under 36.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: PIT +111 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: PIT +111 · Watch only"
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Wind 25 mph (Overs blocked)"
-    }
-   ],
-   "weather": {
-    "text": "56-60F, wind 11-25 mph (gusts to 43), 27-93% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Acrisure Stadium, kickoff +3h, fetched 11:56 AM PT",
-    "overs_blocked": true
-   },
-   "injuries": {
-    "text": "HOU: Tank Dell (WR) Questionable; Marvin Harrison Jr. (WR) Questionable; Jake Hansen (LB) Out; Nikko Remigio (WR) Out; Danielle Hunter (DE) Out; Kayshon Boutte (WR) Out | PIT: Michael Pittman Jr. (WR) Questionable; Pat Freiermuth (TE) Questionable; Jack Sawyer (LB) Out; Brandin Echols (CB) Out",
-    "source": "ESPN injuries, fetched 11:56 AM PT"
-   },
-   "notes": [
-    "HOU opened -1.5, now -2.5.",
-    "Total opened 41.5, now 36.5.",
-    "Money side HOU (avg 61% bets / 59% money). House liability score 70."
-   ],
-   "locked": false,
-   "liability_rank": 10,
-   "tier": "WATCH",
-   "best_pick": null
+   "best_pick": null,
+   "locked_from": "2026-12-06T11:56:12-08:00"
   },
   {
    "id": "2026_13_CAR_MIN",
-   "rank": 11,
+   "rank": 6,
    "liability_score": 67.5,
    "away": "CAR",
    "home": "MIN",
@@ -1634,287 +880,15 @@
    "notes": [
     "MIN opened -3.5, now -6.5.",
     "Total opened 42.5, now 44.5.",
-    "Money side MIN (avg 48.5% bets / 54.5% money). House liability score 67.5."
-   ],
-   "locked": false,
-   "liability_rank": 11,
-   "tier": "WATCH",
-   "best_pick": null
-  },
-  {
-   "id": "2026_13_CIN_CLE",
-   "rank": 12,
-   "liability_score": 66.5,
-   "away": "CIN",
-   "home": "CLE",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "CIN",
-    "spread": -7,
-    "home_spread": 7,
-    "home_spread_price": -110,
-    "away_spread_price": -109,
-    "total": 39.5,
-    "ml_away": -348,
-    "ml_home": 280,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "CIN",
-    "spread": -4.5,
-    "home_spread": 4.5,
-    "total": 45.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "THIN"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "CIN",
-     "spread_bets": 65,
-     "spread_money": 58,
-     "ml_side": "CIN",
-     "ml_bets": 96,
-     "ml_money": 97,
-     "over_bets": 60,
-     "over_money": 39
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "CLE",
-     "spread_bets": 36,
-     "spread_money": 51,
-     "ml_side": "CIN",
-     "ml_bets": 90,
-     "ml_money": 80,
-     "over_bets": null,
-     "over_money": null
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side split (AN: CLE +7, WG: CIN -7) · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [
-      "Division Dog"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": null,
-     "provisional": false,
-     "display": "SPREAD · House side split (AN: CLE +7, WG: CIN -7) · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Over 39.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "THIN",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Over 39.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: CLE +280 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: CLE +280 · Watch only"
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Wind 19 mph (Overs blocked)"
-    }
-   ],
-   "weather": {
-    "text": "59-61F, wind 15-19 mph (gusts to 41), 49-92% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Huntington Bank Field, kickoff +3h, fetched 9:58 AM PT",
-    "overs_blocked": true
-   },
-   "injuries": {
-    "text": "CIN: Tee Higgins (WR) Out; Connor Lew (C) Out; Brian Parker II (OT) Out; Landon Robinson (DT) Out; Jalen Davis (CB) Out; Demetrius Knight Jr. (LB) Out | CLE: Taylen Green (QB) Out; Malachi Corley (WR) Out; Noah Igbinoghene (CB) Out; Justin Jefferson (LB) Out; Derek Barnett (DE) Out; Parker Brailsford (C) Out; Jimmy Horn Jr. (WR) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "CIN opened -4.5, now -7.",
-    "Total opened 45.5, now 39.5.",
-    "Money side CIN (avg 64.5% bets / 53.5% money). House liability score 66.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
+    "Money side MIN (avg 48.5% bets / 54.5% money). House liability score 67.5.",
+    "Locked at kickoff: picks frozen from the board generated 2026-12-06T11:56:12-08:00.",
     "Game status: inprogress."
    ],
    "locked": true,
-   "liability_rank": 12,
+   "liability_rank": 6,
    "tier": "WATCH",
    "best_pick": null,
-   "locked_from": "2026-12-06T09:58:44-08:00"
-  },
-  {
-   "id": "2026_13_JAX_CHI",
-   "rank": 13,
-   "liability_score": 65.5,
-   "away": "JAX",
-   "home": "CHI",
-   "kickoff_pt": "2026-12-06T10:00:00-08:00",
-   "kickoff_display": "Sun 12/6 10:00 AM PT",
-   "line": {
-    "spread_fav": "CHI",
-    "spread": -3,
-    "home_spread": -3,
-    "home_spread_price": -119,
-    "away_spread_price": -101,
-    "total": 42.5,
-    "ml_away": 145,
-    "ml_home": -173,
-    "book": "DraftKings"
-   },
-   "open": {
-    "spread_fav": "CHI",
-    "spread": -3,
-    "home_spread": -3,
-    "total": 47.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 9:58 AM · WiseGuy 9:46 AM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-06T09:58:36-08:00",
-     "spread_side": "CHI",
-     "spread_bets": 56,
-     "spread_money": 52,
-     "ml_side": "CHI",
-     "ml_bets": 83,
-     "ml_money": 77,
-     "over_bets": 74,
-     "over_money": 66
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-06T09:46:55-08:00",
-     "spread_side": "CHI",
-     "spread_bets": 67,
-     "spread_money": 73,
-     "ml_side": "CHI",
-     "ml_bets": 72,
-     "ml_money": 69,
-     "over_bets": 60,
-     "over_money": 50
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: JAX +3 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "SPREAD",
-     "price": -101,
-     "provisional": false,
-     "display": "SPREAD · House side: JAX +3 · Watch only"
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 42.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "provisional": false,
-     "display": "OVER/UNDER · House side: Under 42.5 · Watch only"
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: JAX +145 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "provisional": false,
-     "display": "MONEYLINE · House side: JAX +145 · Watch only"
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Wind 13 mph (Overs blocked)"
-    }
-   ],
-   "weather": {
-    "text": "48-50F, wind 7-13 mph (gusts to 27), 71-95% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Soldier Field, kickoff +3h, fetched 9:58 AM PT",
-    "overs_blocked": true
-   },
-   "injuries": {
-    "text": "JAX: Kaevon Merriweather (S) Out; Albert Regis (DT) Out; Brenton Strange (TE) Out; Bhayshul Tuten (RB) Out; Parker Washington (WR) Out; Jalen Huskey (S) Out; Wyatt Milum (G) Out | CHI: Case Keenum (QB) Out; Kyler Gordon (CB) Out; Colston Loveland (TE) Out; Jayden Loving (DT) Out; Jordan McFadden (G) Out; Keyshaun Elliott (LB) Out",
-    "source": "ESPN injuries, fetched 9:58 AM PT"
-   },
-   "notes": [
-    "Total opened 47.5, now 42.5.",
-    "Money side CHI (avg 61.5% bets / 62.5% money). House liability score 65.5.",
-    "Locked at kickoff: picks frozen from the board generated 2026-12-06T09:58:44-08:00.",
-    "Game status: inprogress."
-   ],
-   "locked": true,
-   "liability_rank": 13,
-   "tier": "WATCH",
-   "best_pick": null,
-   "locked_from": "2026-12-06T09:58:44-08:00"
+   "locked_from": "2026-12-06T11:56:12-08:00"
   }
  ],
  "rules_summary": {
