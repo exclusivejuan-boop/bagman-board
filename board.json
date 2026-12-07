@@ -4,7 +4,7 @@
  "firm_window_hours": 12,
  "order_rule": "Sorted by pick strength (●●● firm, then ●● leans by confidence), then Watch only by house liability.",
  "watch_divider_text": "Watch only. No rule fires.",
- "generated_at": "2026-12-07T08:47:45-08:00",
+ "generated_at": "2026-12-07T14:54:10-08:00",
  "week": {
   "season": 2026,
   "week": 13,
@@ -14,28 +14,28 @@
   {
    "name": "Action Network",
    "url": "https://www.actionnetwork.com/nfl/public-betting",
-   "fetched_at": "2026-12-07T08:47:39-08:00",
+   "fetched_at": "2026-12-07T14:54:07-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "WiseGuy",
    "url": "https://wiseguyteam.com/nfl-betting-splits",
-   "fetched_at": "2026-12-07T08:35:52-08:00",
+   "fetched_at": "2026-12-07T14:38:24-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN standings",
    "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026",
-   "fetched_at": "2026-12-07T08:47:43-08:00",
+   "fetched_at": "2026-12-07T14:54:09-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN injuries",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-   "fetched_at": "2026-12-07T08:47:44-08:00",
+   "fetched_at": "2026-12-07T14:54:10-08:00",
    "ok": true,
    "error": null
   }
@@ -57,7 +57,7 @@
   {
    "id": "2026_13_DAL_SEA",
    "rank": 1,
-   "liability_score": 81.5,
+   "liability_score": 72.0,
    "away": "DAL",
    "home": "SEA",
    "kickoff_pt": "2026-12-07T17:15:00-08:00",
@@ -66,11 +66,11 @@
     "spread_fav": "SEA",
     "spread": -6,
     "home_spread": -6,
-    "home_spread_price": -112,
+    "home_spread_price": -113,
     "away_spread_price": -107,
     "total": 51.5,
-    "ml_away": 224,
-    "ml_home": -273,
+    "ml_away": 221,
+    "ml_home": -269,
     "book": "DraftKings"
    },
    "open": {
@@ -83,30 +83,30 @@
    "market_levels": {
     "spread": "DISAGREE",
     "moneyline": "DISAGREE",
-    "total": "FULL"
+    "total": "DISAGREE"
    },
-   "sources_line": "Action Network 8:47 AM · WiseGuy 8:35 AM · DISAGREE",
+   "sources_line": "Action Network 2:54 PM · WiseGuy 2:38 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-07T08:47:39-08:00",
-     "spread_side": "SEA",
-     "spread_bets": 36,
-     "spread_money": 50,
+     "fetched_at": "2026-12-07T14:54:07-08:00",
+     "spread_side": "DAL",
+     "spread_bets": 64,
+     "spread_money": 59,
      "ml_side": "SEA",
-     "ml_bets": 84,
-     "ml_money": 62,
-     "over_bets": 72,
-     "over_money": 79
+     "ml_bets": 82,
+     "ml_money": 59,
+     "over_bets": 70,
+     "over_money": 81
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-07T08:35:52-08:00",
+     "fetched_at": "2026-12-07T14:38:24-08:00",
      "spread_side": "SEA",
-     "spread_bets": 49,
-     "spread_money": 61,
+     "spread_bets": 52,
+     "spread_money": 57,
      "ml_side": "DAL",
-     "ml_bets": 31,
-     "ml_money": 77,
-     "over_bets": 68,
+     "ml_bets": 32,
+     "ml_money": 71,
+     "over_bets": 64,
      "over_money": 69
     }
    },
@@ -141,7 +141,7 @@
      "lean_names": [],
      "firm": false,
      "units": null,
-     "level": "FULL",
+     "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
      "provisional": false,
@@ -150,7 +150,7 @@
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "House side: SEA -273 · Watch only",
+     "pick": "House side: SEA -269 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -162,7 +162,7 @@
      "market_label": "MONEYLINE",
      "price": null,
      "provisional": false,
-     "display": "MONEYLINE · House side: SEA -273 · Watch only"
+     "display": "MONEYLINE · House side: SEA -269 · Watch only"
     }
    ],
    "tags": [
@@ -172,18 +172,18 @@
     }
    ],
    "weather": {
-    "text": "48F, wind 13 mph (gusts to 32), 17-31% precip chance",
-    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 8:47 AM PT",
+    "text": "48F, wind 12-13 mph (gusts to 33), 17-24% precip chance",
+    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 2:54 PM PT",
     "overs_blocked": true
    },
    "injuries": {
-    "text": "DAL: Tyler Booker (G) Questionable; LT Overton (DT) Out; Jonathan Mingo (WR) Out; Jake Ferguson (TE) Out; KaVontae Turpin (WR) Out; T.J. Bass (G) Out | SEA: Anthony Bradford (G) Out; Jarran Reed (DT) Out; Abraham Lucas (OT) Out; Jadarian Price (RB) Out",
-    "source": "ESPN injuries, fetched 8:47 AM PT"
+    "text": "DAL: Malachi Lawrence (LB) Questionable; Tyler Booker (G) Questionable; Jonathan Mingo (WR) Out; Jake Ferguson (TE) Out; KaVontae Turpin (WR) Out | SEA: Anthony Bradford (G) Out; Jarran Reed (DT) Out; Abraham Lucas (OT) Out; Jadarian Price (RB) Out",
+    "source": "ESPN injuries, fetched 2:54 PM PT"
    },
    "notes": [
     "SEA opened -4.5, now -6.",
     "Total opened 48.5, now 51.5.",
-    "Money side SEA (avg 42.5% bets / 55.5% money). House liability score 81.5."
+    "Money side DAL (avg 56% bets / 51% money). House liability score 72."
    ],
    "locked": false,
    "liability_rank": 1,
