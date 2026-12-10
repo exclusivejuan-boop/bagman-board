@@ -1,0 +1,7623 @@
+{
+ "version": "v3-strict-1",
+ "generated_at": "2026-12-09T19:00:29-08:00",
+ "timezone": "America/Los_Angeles",
+ "season": 2026,
+ "week": 14,
+ "byes": [
+  "DAL",
+  "ARI"
+ ],
+ "title": "Back Room Odds",
+ "persona": "The Bagman",
+ "algorithm": {
+  "name": "Strict public fade",
+  "min_conditions": 2,
+  "rule": "Fade the public side (bet the other side) of a spread, total or moneyline only when at least 2 of these are true for that market.",
+  "conditions": {
+   "1": "70%+ of tickets on one side",
+   "2": "Money % at least 10 points below ticket % on that side (15+ ranks higher)",
+   "3": "Reverse line movement against the heavy ticket side (spread/total 0.5+ pts, moneyline 2+ pts implied probability)",
+   "4": "The public side is a 6.5+ point favorite (spread and moneyline only)",
+   "5": "Primetime (Mon, Thu, or 5 PM PT or later) or divisional game"
+  },
+  "ranking": "Conditions met, then 15+ gap, then gap size.",
+  "splits_used": "Best estimate = average of DraftKings and Action Network. WiseGuy shows the same numbers as DraftKings, so it is used only when DraftKings has no row for the game.",
+  "anomaly_thresholds": {
+   "lopsided": 75,
+   "extreme": 80,
+   "gap": 10,
+   "big_gap": 15,
+   "sources_disagree": 10
+  }
+ },
+ "sources": [
+  {
+   "id": "AN",
+   "name": "Action Network",
+   "ok": true,
+   "games": 15,
+   "fetched_at": "2026-12-09T19:00:27-08:00"
+  },
+  {
+   "id": "DK",
+   "name": "DraftKings Network",
+   "ok": true,
+   "games": 15,
+   "fetched_at": "2026-12-09T19:00:28-08:00"
+  },
+  {
+   "id": "WG",
+   "name": "WiseGuy",
+   "ok": true,
+   "games": 15,
+   "fetched_at": "2026-12-09T19:00:29-08:00",
+   "source_updated": "2026-12-10T02:49:13.992Z"
+  },
+  {
+   "id": "ESPN",
+   "name": "ESPN schedule",
+   "ok": true,
+   "games": 15,
+   "fetched_at": "2026-12-09T19:00:29-08:00"
+  }
+ ],
+ "data_gaps": [],
+ "games": [
+  {
+   "id": "MIN@NE",
+   "away": "MIN",
+   "home": "NE",
+   "away_name": "Minnesota Vikings",
+   "home_name": "New England Patriots",
+   "kickoff_pt": "2026-12-10T17:15:00-08:00",
+   "kickoff_text": "Thu 12/10 5:15 PM PT",
+   "tv": "Prime Video",
+   "venue": "Gillette Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": true,
+   "favorite": "MIN",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 4.5,
+      "away": -4.5,
+      "home_text": "+4.5",
+      "away_text": "-4.5",
+      "home_price": -105,
+      "away_price": -115
+     },
+     "open": {
+      "home": -4.5,
+      "away": 4.5
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": 5,
+       "price": -109
+      },
+      "away": {
+       "book": "BetMGM NJ",
+       "line": -4.5,
+       "price": -110
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 68.0,
+        "money": 65.0
+       },
+       "away": {
+        "tickets": 32.0,
+        "money": 35.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 40,
+        "money": 36
+       },
+       "away": {
+        "tickets": 60,
+        "money": 64
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 68,
+        "money": 65
+       },
+       "away": {
+        "tickets": 32,
+        "money": 35
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 54.0,
+       "money": 50.5
+      },
+      "away": {
+       "tickets": 46.0,
+       "money": 49.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 28.0,
+       "text": "Ticket % differs by 28 pts across sources (DK: 68% home, AN: 40% home, WG: 68% home)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 9.0,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 54.0,
+     "gap": 3.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "NE",
+      "public_tickets": 54.0,
+      "public_money": 50.5,
+      "gap": 3.5,
+      "line_move": 9.0,
+      "conditions": [
+       3,
+       5
+      ],
+      "conditions_text": [
+       "Reverse line move: opened {home: -4.5, away: 4.5}, now {home: 4.5, away: -4.5, home_text: +4.5, away_text: -4.5, home_price: -105, away_price: -115} (against NE)",
+       "Primetime game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "MIN -4.5",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": -4.5,
+       "price": -110
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        3,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        3,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 39.5,
+      "over_price": -108,
+      "under_price": -111
+     },
+     "open": {
+      "total": 43.5
+     },
+     "best": {
+      "over": {
+       "book": "Fanatics NJ",
+       "line": 39,
+       "price": -110
+      },
+      "under": {
+       "book": "DraftKings (DK Network page)",
+       "line": 39.5,
+       "price": -104.0
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 70.0,
+        "money": 54.0
+       },
+       "under": {
+        "tickets": 30.0,
+        "money": 46.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 74,
+        "money": 75
+       },
+       "under": {
+        "tickets": 26,
+        "money": 25
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 70,
+        "money": 54
+       },
+       "under": {
+        "tickets": 30,
+        "money": 46
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 72.0,
+       "money": 64.5
+      },
+      "under": {
+       "tickets": 28.0,
+       "money": 35.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 4.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 72.0,
+     "gap": 7.5,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 72.0,
+      "public_money": 64.5,
+      "gap": 7.5,
+      "line_move": 4.0,
+      "conditions": [
+       1,
+       3,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 72% on Over",
+       "Reverse line move: opened {total: 43.5}, now 39.5 (against Over)",
+       "Primetime game"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 39.5",
+      "best_price": {
+       "book": "DraftKings (DK Network page)",
+       "line": 39.5,
+       "price": -104.0
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 195,
+      "away": -235
+     },
+     "open": {
+      "home": -218,
+      "away": 180
+     },
+     "best": {
+      "home": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 200
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": -225
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 64.0,
+        "money": 70.0
+       },
+       "away": {
+        "tickets": 36.0,
+        "money": 30.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 15,
+        "money": 13
+       },
+       "away": {
+        "tickets": 85,
+        "money": 87
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 64,
+        "money": 70
+       },
+       "away": {
+        "tickets": 36,
+        "money": 30
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 39.5,
+       "money": 41.5
+      },
+      "away": {
+       "tickets": 60.5,
+       "money": 58.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 49.0,
+       "text": "Ticket % differs by 49 pts across sources (DK: 64% home, AN: 15% home, WG: 64% home)"
+      }
+     ],
+     "lean": 60.5,
+     "gap": 2.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "MIN",
+      "public_tickets": 60.5,
+      "public_money": 58.5,
+      "gap": 2.0,
+      "line_move": -34.43,
+      "conditions": [
+       5
+      ],
+      "conditions_text": [
+       "Primetime game"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "NE ML +195",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 200
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        3,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        3,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-10T17:15:00-08:00",
+    "biggest_lean": 72.0,
+    "biggest_gap": 7.5,
+    "anomaly_count": 2
+   }
+  },
+  {
+   "id": "ATL@CLE",
+   "away": "ATL",
+   "home": "CLE",
+   "away_name": "Atlanta Falcons",
+   "home_name": "Cleveland Browns",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Huntington Bank Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "CLE",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -3.5,
+      "away": 3.5,
+      "home_text": "-3.5",
+      "away_text": "+3.5",
+      "home_price": -104,
+      "away_price": -120
+     },
+     "open": {
+      "home": -1.5,
+      "away": 1.5
+     },
+     "best": {
+      "home": {
+       "book": "DK NJ",
+       "line": -3,
+       "price": -121
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": 3.5,
+       "price": -115
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 65.0,
+        "money": 58.0
+       },
+       "away": {
+        "tickets": 35.0,
+        "money": 42.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 68,
+        "money": 79
+       },
+       "away": {
+        "tickets": 32,
+        "money": 21
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 66,
+        "money": 58
+       },
+       "away": {
+        "tickets": 34,
+        "money": 42
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 66.5,
+       "money": 68.5
+      },
+      "away": {
+       "tickets": 33.5,
+       "money": 31.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [],
+     "lean": 66.5,
+     "gap": 2.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "CLE",
+      "public_tickets": 66.5,
+      "public_money": 68.5,
+      "gap": -2.0,
+      "line_move": -2.0,
+      "conditions": [],
+      "conditions_text": [],
+      "n_conditions": 0,
+      "qualifies": false,
+      "pick_side": "away",
+      "pick_text": "ATL +3.5",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": 3.5,
+       "price": -115
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 35.5,
+      "over_price": -114,
+      "under_price": -105
+     },
+     "open": {
+      "total": 40.5
+     },
+     "best": {
+      "over": {
+       "book": "HardRock NJ",
+       "line": 35.5,
+       "price": -110
+      },
+      "under": {
+       "book": "BetMGM NJ",
+       "line": 36,
+       "price": -112
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 65.0,
+        "money": 67.0
+       },
+       "under": {
+        "tickets": 35.0,
+        "money": 33.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 78,
+        "money": 78
+       },
+       "under": {
+        "tickets": 22,
+        "money": 22
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 65,
+        "money": 67
+       },
+       "under": {
+        "tickets": 35,
+        "money": 33
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 71.5,
+       "money": 72.5
+      },
+      "under": {
+       "tickets": 28.5,
+       "money": 27.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 13.0,
+       "text": "Ticket % differs by 13 pts across sources (DK: 65% over, AN: 78% over, WG: 65% over)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 5.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 71.5,
+     "gap": 1.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 71.5,
+      "public_money": 72.5,
+      "gap": -1.0,
+      "line_move": 5.0,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 72% on Over",
+       "Reverse line move: opened {total: 40.5}, now 35.5 (against Over)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 35.5",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": 36,
+       "price": -112
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        3
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        3
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -185,
+      "away": 150
+     },
+     "open": {
+      "home": -125,
+      "away": 105
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": -167
+      },
+      "away": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 160
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 86.0,
+        "money": 65.0
+       },
+       "away": {
+        "tickets": 14.0,
+        "money": 35.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 88,
+        "money": 84
+       },
+       "away": {
+        "tickets": 12,
+        "money": 16
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 86,
+        "money": 65
+       },
+       "away": {
+        "tickets": 14,
+        "money": 35
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 87.0,
+       "money": 74.5
+      },
+      "away": {
+       "tickets": 13.0,
+       "money": 25.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 87.0,
+       "text": "87% of tickets on home"
+      },
+      {
+       "type": "GAP",
+       "side": "home",
+       "value": 12.5,
+       "text": "home: 87% of tickets but 74% of money (12-pt gap)"
+      }
+     ],
+     "lean": 87.0,
+     "gap": 12.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "CLE",
+      "public_tickets": 87.0,
+      "public_money": 74.5,
+      "gap": 12.5,
+      "line_move": -9.36,
+      "conditions": [
+       1,
+       2
+      ],
+      "conditions_text": [
+       "70%+ tickets: 87% on CLE",
+       "Ticket/money gap 12 pts on CLE (87% tickets, 74% money)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "ATL ML +150",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 160
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        1
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 87.0,
+    "biggest_gap": 12.5,
+    "anomaly_count": 3
+   }
+  },
+  {
+   "id": "CHI@MIA",
+   "away": "CHI",
+   "home": "MIA",
+   "away_name": "Chicago Bears",
+   "home_name": "Miami Dolphins",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Hard Rock Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "CHI",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 15.5,
+      "away": -15.5,
+      "home_text": "+15.5",
+      "away_text": "-15.5",
+      "home_price": -110,
+      "away_price": -110
+     },
+     "open": {
+      "home": 5.5,
+      "away": -5.5
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": 16,
+       "price": -110
+      },
+      "away": {
+       "book": "BetMGM NJ",
+       "line": -15.5,
+       "price": -108
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 23.0,
+        "money": 11.0
+       },
+       "away": {
+        "tickets": 77.0,
+        "money": 89.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 11,
+        "money": 17
+       },
+       "away": {
+        "tickets": 89,
+        "money": 83
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 23,
+        "money": 11
+       },
+       "away": {
+        "tickets": 77,
+        "money": 89
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 17.0,
+       "money": 14.0
+      },
+      "away": {
+       "tickets": 83.0,
+       "money": 86.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "away",
+       "value": 83.0,
+       "text": "83% of tickets on away"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "away",
+       "value": 86.0,
+       "text": "86% of money on away"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 12.0,
+       "text": "Ticket % differs by 12 pts across sources (DK: 23% home, AN: 11% home, WG: 23% home)"
+      }
+     ],
+     "lean": 83.0,
+     "gap": 3.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "CHI",
+      "public_tickets": 83.0,
+      "public_money": 86.0,
+      "gap": -3.0,
+      "line_move": -10.0,
+      "conditions": [
+       1,
+       4
+      ],
+      "conditions_text": [
+       "70%+ tickets: 83% on CHI",
+       "CHI is a 15.5-point favorite"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "MIA +15.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 16,
+       "price": -110
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 40.5,
+      "over_price": -113,
+      "under_price": -105
+     },
+     "open": {
+      "total": 46.5
+     },
+     "best": {
+      "over": {
+       "book": "BetMGM NJ",
+       "line": 40.5,
+       "price": -112
+      },
+      "under": {
+       "book": "BetRivers NJ",
+       "line": 41,
+       "price": -108
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 48.0,
+        "money": 17.0
+       },
+       "under": {
+        "tickets": 52.0,
+        "money": 83.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 81,
+        "money": 60
+       },
+       "under": {
+        "tickets": 19,
+        "money": 40
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 48,
+        "money": 17
+       },
+       "under": {
+        "tickets": 52,
+        "money": 83
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 64.5,
+       "money": 38.5
+      },
+      "under": {
+       "tickets": 35.5,
+       "money": 61.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "BIG GAP",
+       "side": "over",
+       "value": 26.0,
+       "text": "over: 64% of tickets but 38% of money (26-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 33.0,
+       "text": "Ticket % differs by 33 pts across sources (DK: 48% over, AN: 81% over, WG: 48% over)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 6.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 64.5,
+     "gap": 26.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 64.5,
+      "public_money": 38.5,
+      "gap": 26.0,
+      "line_move": 6.0,
+      "conditions": [
+       2,
+       3
+      ],
+      "conditions_text": [
+       "Ticket/money gap 26 pts on Over (64% tickets, 38% money) [15+]",
+       "Reverse line move: opened {total: 46.5}, now 40.5 (against Over)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 40.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 41,
+       "price": -108
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "over"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "over"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 950,
+      "away": -1600
+     },
+     "open": {
+      "home": 205,
+      "away": -250
+     },
+     "best": {
+      "home": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 1040
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": -1320
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 10.0,
+        "money": 71.0
+       },
+       "away": {
+        "tickets": 90.0,
+        "money": 29.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 3,
+        "money": 10
+       },
+       "away": {
+        "tickets": 97,
+        "money": 90
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 10,
+        "money": 71
+       },
+       "away": {
+        "tickets": 90,
+        "money": 29
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 6.5,
+       "money": 40.5
+      },
+      "away": {
+       "tickets": 93.5,
+       "money": 59.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "away",
+       "value": 93.5,
+       "text": "94% of tickets on away"
+      },
+      {
+       "type": "BIG GAP",
+       "side": "away",
+       "value": 34.0,
+       "text": "away: 94% of tickets but 60% of money (34-pt gap)"
+      }
+     ],
+     "lean": 93.5,
+     "gap": 34.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "CHI",
+      "public_tickets": 93.5,
+      "public_money": 59.5,
+      "gap": 34.0,
+      "line_move": -22.69,
+      "conditions": [
+       1,
+       2,
+       4
+      ],
+      "conditions_text": [
+       "70%+ tickets: 94% on CHI",
+       "Ticket/money gap 34 pts on CHI (94% tickets, 60% money) [15+]",
+       "CHI is a 15.5-point favorite"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "MIA ML +950",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 1040
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        4
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        4
+       ],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 93.5,
+    "biggest_gap": 34.0,
+    "anomaly_count": 6
+   }
+  },
+  {
+   "id": "DEN@NYJ",
+   "away": "DEN",
+   "home": "NYJ",
+   "away_name": "Denver Broncos",
+   "home_name": "New York Jets",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "MetLife Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "DEN",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 2.5,
+      "away": -2.5,
+      "home_text": "+2.5",
+      "away_text": "-2.5",
+      "home_price": -100,
+      "away_price": -118
+     },
+     "open": {
+      "home": 5.5,
+      "away": -5.5
+     },
+     "best": {
+      "home": {
+       "book": "DK NJ",
+       "line": 3,
+       "price": -117
+      },
+      "away": {
+       "book": "BetRivers NJ",
+       "line": -2.5,
+       "price": -118
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 15.0,
+        "money": 14.0
+       },
+       "away": {
+        "tickets": 85.0,
+        "money": 86.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 16,
+        "money": 11
+       },
+       "away": {
+        "tickets": 84,
+        "money": 89
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 15,
+        "money": 14
+       },
+       "away": {
+        "tickets": 85,
+        "money": 86
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 15.5,
+       "money": 12.5
+      },
+      "away": {
+       "tickets": 84.5,
+       "money": 87.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "away",
+       "value": 84.5,
+       "text": "84% of tickets on away"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "away",
+       "value": 87.5,
+       "text": "88% of money on away"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "away",
+       "value": 3.0,
+       "text": "Line moved against the public side (away)"
+      }
+     ],
+     "lean": 84.5,
+     "gap": 3.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "DEN",
+      "public_tickets": 84.5,
+      "public_money": 87.5,
+      "gap": -3.0,
+      "line_move": 3.0,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 84% on DEN",
+       "Reverse line move: opened {home: 5.5, away: -5.5}, now {home: 2.5, away: -2.5, home_text: +2.5, away_text: -2.5, home_price: -100, away_price: -118} (against DEN)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "NYJ +2.5",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 3,
+       "price": -117
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 42.5,
+      "over_price": -120,
+      "under_price": -105
+     },
+     "open": {
+      "total": 39.5
+     },
+     "best": {
+      "over": {
+       "book": "DK NJ",
+       "line": 42.5,
+       "price": -116
+      },
+      "under": {
+       "book": "BetRivers NJ",
+       "line": 43.5,
+       "price": -113
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 45.0,
+        "money": 11.0
+       },
+       "under": {
+        "tickets": 55.0,
+        "money": 89.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 73,
+        "money": 68
+       },
+       "under": {
+        "tickets": 27,
+        "money": 32
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 45,
+        "money": 11
+       },
+       "under": {
+        "tickets": 55,
+        "money": 89
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 59.0,
+       "money": 39.5
+      },
+      "under": {
+       "tickets": 41.0,
+       "money": 60.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "BIG GAP",
+       "side": "over",
+       "value": 19.5,
+       "text": "over: 59% of tickets but 40% of money (20-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 28.0,
+       "text": "Ticket % differs by 28 pts across sources (DK: 45% over, AN: 73% over, WG: 45% over)"
+      }
+     ],
+     "lean": 59.0,
+     "gap": 19.5,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 59.0,
+      "public_money": 39.5,
+      "gap": 19.5,
+      "line_move": -3.0,
+      "conditions": [
+       2
+      ],
+      "conditions_text": [
+       "Ticket/money gap 20 pts on Over (59% tickets, 40% money) [15+]"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "under",
+      "pick_text": "Under 42.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 43.5,
+       "price": -113
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        3
+       ],
+       "pick_side": "over"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        1
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        3
+       ],
+       "pick_side": "over"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 129,
+      "away": -155
+     },
+     "open": {
+      "home": 190,
+      "away": -230
+     },
+     "best": {
+      "home": {
+       "book": "bet365 NJ",
+       "line": null,
+       "price": 132
+      },
+      "away": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": -148
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 15.0,
+        "money": 29.0
+       },
+       "away": {
+        "tickets": 85.0,
+        "money": 71.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 6,
+        "money": 17
+       },
+       "away": {
+        "tickets": 94,
+        "money": 83
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 15,
+        "money": 29
+       },
+       "away": {
+        "tickets": 85,
+        "money": 71
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 10.5,
+       "money": 23.0
+      },
+      "away": {
+       "tickets": 89.5,
+       "money": 77.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "away",
+       "value": 89.5,
+       "text": "90% of tickets on away"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "away",
+       "value": 77.0,
+       "text": "77% of money on away"
+      },
+      {
+       "type": "GAP",
+       "side": "away",
+       "value": 12.5,
+       "text": "away: 90% of tickets but 77% of money (12-pt gap)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "away",
+       "value": 8.91,
+       "text": "Line moved against the public side (away)"
+      }
+     ],
+     "lean": 89.5,
+     "gap": 12.5,
+     "strict": {
+      "public_side": "away",
+      "public_team": "DEN",
+      "public_tickets": 89.5,
+      "public_money": 77.0,
+      "gap": 12.5,
+      "line_move": 8.91,
+      "conditions": [
+       1,
+       2,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 90% on DEN",
+       "Ticket/money gap 12 pts on DEN (90% tickets, 77% money)",
+       "Reverse line move: opened {home: 190, away: -230}, now {home: 129, away: -155} (against DEN)"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "NYJ ML +129",
+      "best_price": {
+       "book": "bet365 NJ",
+       "line": null,
+       "price": 132
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3
+       ],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 89.5,
+    "biggest_gap": 19.5,
+    "anomaly_count": 8
+   }
+  },
+  {
+   "id": "HOU@WAS",
+   "away": "HOU",
+   "home": "WAS",
+   "away_name": "Houston Texans",
+   "home_name": "Washington Commanders",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Northwest Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "HOU",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 3,
+      "away": -3,
+      "home_text": "+3",
+      "away_text": "-3",
+      "home_price": -109,
+      "away_price": -110
+     },
+     "open": {
+      "home": 1.5,
+      "away": -1.5
+     },
+     "best": {
+      "home": {
+       "book": "BetMGM NJ",
+       "line": 3,
+       "price": -105
+      },
+      "away": {
+       "book": "bet365 NJ",
+       "line": -2.5,
+       "price": -128
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 40.0,
+        "money": 32.0
+       },
+       "away": {
+        "tickets": 60.0,
+        "money": 68.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 39,
+        "money": 37
+       },
+       "away": {
+        "tickets": 61,
+        "money": 63
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 40,
+        "money": 32
+       },
+       "away": {
+        "tickets": 60,
+        "money": 68
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 39.5,
+       "money": 34.5
+      },
+      "away": {
+       "tickets": 60.5,
+       "money": 65.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [],
+     "lean": 60.5,
+     "gap": 5.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "HOU",
+      "public_tickets": 60.5,
+      "public_money": 65.5,
+      "gap": -5.0,
+      "line_move": -1.5,
+      "conditions": [],
+      "conditions_text": [],
+      "n_conditions": 0,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "WAS +3",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": 3,
+       "price": -105
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 44.5,
+      "over_price": -116,
+      "under_price": -108
+     },
+     "open": {
+      "total": 44.5
+     },
+     "best": {
+      "over": {
+       "book": "HardRock NJ",
+       "line": 44.5,
+       "price": -110
+      },
+      "under": {
+       "book": "FanDuel NJ",
+       "line": 45.5,
+       "price": -116
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 31.0,
+        "money": 63.0
+       },
+       "under": {
+        "tickets": 69.0,
+        "money": 37.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 69,
+        "money": 62
+       },
+       "under": {
+        "tickets": 31,
+        "money": 38
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 33,
+        "money": 63
+       },
+       "under": {
+        "tickets": 67,
+        "money": 37
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 50.0,
+       "money": 62.5
+      },
+      "under": {
+       "tickets": 50.0,
+       "money": 37.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "GAP",
+       "side": "under",
+       "value": 12.5,
+       "text": "under: 50% of tickets but 38% of money (12-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 38.0,
+       "text": "Ticket % differs by 38 pts across sources (DK: 31% over, AN: 69% over, WG: 33% over)"
+      }
+     ],
+     "lean": 50.0,
+     "gap": 12.5,
+     "strict": null,
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        2
+       ],
+       "pick_side": "over"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        2
+       ],
+       "pick_side": "over"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 138,
+      "away": -164
+     },
+     "open": {
+      "home": 102,
+      "away": -122
+     },
+     "best": {
+      "home": {
+       "book": "bet365 NJ",
+       "line": null,
+       "price": 140
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": -157
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 30.0,
+        "money": 47.0
+       },
+       "away": {
+        "tickets": 70.0,
+        "money": 53.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 18,
+        "money": 22
+       },
+       "away": {
+        "tickets": 82,
+        "money": 78
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 30,
+        "money": 47
+       },
+       "away": {
+        "tickets": 70,
+        "money": 53
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 24.0,
+       "money": 34.5
+      },
+      "away": {
+       "tickets": 76.0,
+       "money": 65.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "away",
+       "value": 76.0,
+       "text": "76% of tickets on away"
+      },
+      {
+       "type": "GAP",
+       "side": "away",
+       "value": 10.5,
+       "text": "away: 76% of tickets but 66% of money (10-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 12.0,
+       "text": "Ticket % differs by 12 pts across sources (DK: 30% home, AN: 18% home, WG: 30% home)"
+      }
+     ],
+     "lean": 76.0,
+     "gap": 10.5,
+     "strict": {
+      "public_side": "away",
+      "public_team": "HOU",
+      "public_tickets": 76.0,
+      "public_money": 65.5,
+      "gap": 10.5,
+      "line_move": -7.17,
+      "conditions": [
+       1,
+       2
+      ],
+      "conditions_text": [
+       "70%+ tickets: 76% on HOU",
+       "Ticket/money gap 10 pts on HOU (76% tickets, 66% money)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "WAS ML +138",
+      "best_price": {
+       "book": "bet365 NJ",
+       "line": null,
+       "price": 140
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        1
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2
+       ],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 76.0,
+    "biggest_gap": 12.5,
+    "anomaly_count": 3
+   }
+  },
+  {
+   "id": "IND@PHI",
+   "away": "IND",
+   "home": "PHI",
+   "away_name": "Indianapolis Colts",
+   "home_name": "Philadelphia Eagles",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Lincoln Financial Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "PHI",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -2.5,
+      "away": 2.5,
+      "home_text": "-2.5",
+      "away_text": "+2.5",
+      "home_price": -109,
+      "away_price": -110
+     },
+     "open": {
+      "home": -5.5,
+      "away": 5.5
+     },
+     "best": {
+      "home": {
+       "book": "DK NJ",
+       "line": -2.5,
+       "price": -107
+      },
+      "away": {
+       "book": "BetRivers NJ",
+       "line": 2.5,
+       "price": -108
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 71.0,
+        "money": 69.0
+       },
+       "away": {
+        "tickets": 29.0,
+        "money": 31.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 69,
+        "money": 44
+       },
+       "away": {
+        "tickets": 31,
+        "money": 56
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 71,
+        "money": 69
+       },
+       "away": {
+        "tickets": 29,
+        "money": 31
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 70.0,
+       "money": 56.5
+      },
+      "away": {
+       "tickets": 30.0,
+       "money": 43.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "GAP",
+       "side": "home",
+       "value": 13.5,
+       "text": "home: 70% of tickets but 56% of money (14-pt gap)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 3.0,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 70.0,
+     "gap": 13.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "PHI",
+      "public_tickets": 70.0,
+      "public_money": 56.5,
+      "gap": 13.5,
+      "line_move": 3.0,
+      "conditions": [
+       1,
+       2,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 70% on PHI",
+       "Ticket/money gap 14 pts on PHI (70% tickets, 56% money)",
+       "Reverse line move: opened {home: -5.5, away: 5.5}, now {home: -2.5, away: 2.5, home_text: -2.5, away_text: +2.5, home_price: -109, away_price: -110} (against PHI)"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "IND +2.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 2.5,
+       "price": -108
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        2,
+        3
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 42,
+      "over_price": -110,
+      "under_price": -108
+     },
+     "open": {
+      "total": 46.5
+     },
+     "best": {
+      "over": {
+       "book": "BetRivers NJ",
+       "line": 41.5,
+       "price": -113
+      },
+      "under": {
+       "book": "FanDuel NJ",
+       "line": 42.5,
+       "price": -115
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 80.0,
+        "money": 71.0
+       },
+       "under": {
+        "tickets": 20.0,
+        "money": 29.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 79,
+        "money": 83
+       },
+       "under": {
+        "tickets": 21,
+        "money": 17
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 79,
+        "money": 70
+       },
+       "under": {
+        "tickets": 21,
+        "money": 30
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 79.5,
+       "money": 77.0
+      },
+      "under": {
+       "tickets": 20.5,
+       "money": 23.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "over",
+       "value": 79.5,
+       "text": "80% of tickets on over"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "over",
+       "value": 77.0,
+       "text": "77% of money on over"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 4.5,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 79.5,
+     "gap": 2.5,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 79.5,
+      "public_money": 77.0,
+      "gap": 2.5,
+      "line_move": 4.5,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 80% on Over",
+       "Reverse line move: opened {total: 46.5}, now 42 (against Over)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 42",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": 42.5,
+       "price": -115
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -139,
+      "away": 115
+     },
+     "open": {
+      "home": -250,
+      "away": 205
+     },
+     "best": {
+      "home": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": -136
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 120
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 79.0,
+        "money": 72.0
+       },
+       "away": {
+        "tickets": 21.0,
+        "money": 28.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 89,
+        "money": 83
+       },
+       "away": {
+        "tickets": 11,
+        "money": 17
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 79,
+        "money": 72
+       },
+       "away": {
+        "tickets": 21,
+        "money": 28
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 84.0,
+       "money": 77.5
+      },
+      "away": {
+       "tickets": 16.0,
+       "money": 22.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 84.0,
+       "text": "84% of tickets on home"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "home",
+       "value": 77.5,
+       "text": "78% of money on home"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 13.27,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 84.0,
+     "gap": 6.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "PHI",
+      "public_tickets": 84.0,
+      "public_money": 77.5,
+      "gap": 6.5,
+      "line_move": 13.27,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 84% on PHI",
+       "Reverse line move: opened {home: -250, away: 205}, now {home: -139, away: 115} (against PHI)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "IND ML +115",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 120
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 84.0,
+    "biggest_gap": 13.5,
+    "anomaly_count": 8
+   }
+  },
+  {
+   "id": "KC@CIN",
+   "away": "KC",
+   "home": "CIN",
+   "away_name": "Kansas City Chiefs",
+   "home_name": "Cincinnati Bengals",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Paycor Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "KC",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 2.5,
+      "away": -2.5,
+      "home_text": "+2.5",
+      "away_text": "-2.5",
+      "home_price": 100,
+      "away_price": -118
+     },
+     "open": {
+      "home": -1.5,
+      "away": 1.5
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": 3,
+       "price": -118
+      },
+      "away": {
+       "book": "FanDuel NJ",
+       "line": -2.5,
+       "price": -115
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 23.0,
+        "money": 16.0
+       },
+       "away": {
+        "tickets": 77.0,
+        "money": 84.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 36,
+        "money": 25
+       },
+       "away": {
+        "tickets": 64,
+        "money": 75
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 23,
+        "money": 16
+       },
+       "away": {
+        "tickets": 77,
+        "money": 84
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 29.5,
+       "money": 20.5
+      },
+      "away": {
+       "tickets": 70.5,
+       "money": 79.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "away",
+       "value": 79.5,
+       "text": "80% of money on away"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 13.0,
+       "text": "Ticket % differs by 13 pts across sources (DK: 23% home, AN: 36% home, WG: 23% home)"
+      }
+     ],
+     "lean": 70.5,
+     "gap": 9.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "KC",
+      "public_tickets": 70.5,
+      "public_money": 79.5,
+      "gap": -9.0,
+      "line_move": -4.0,
+      "conditions": [
+       1
+      ],
+      "conditions_text": [
+       "70%+ tickets: 70% on KC"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "CIN +2.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 3,
+       "price": -118
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        1
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        1
+       ],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 47,
+      "over_price": -105,
+      "under_price": -112
+     },
+     "open": {
+      "total": 48.5
+     },
+     "best": {
+      "over": {
+       "book": "bet365 NJ",
+       "line": 46.5,
+       "price": -111
+      },
+      "under": {
+       "book": "BetRivers NJ",
+       "line": 47.5,
+       "price": -114
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 59.0,
+        "money": 34.0
+       },
+       "under": {
+        "tickets": 41.0,
+        "money": 66.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 70,
+        "money": 77
+       },
+       "under": {
+        "tickets": 30,
+        "money": 23
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 59,
+        "money": 34
+       },
+       "under": {
+        "tickets": 41,
+        "money": 66
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 64.5,
+       "money": 55.5
+      },
+      "under": {
+       "tickets": 35.5,
+       "money": 44.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 11.0,
+       "text": "Ticket % differs by 11 pts across sources (DK: 59% over, AN: 70% over, WG: 59% over)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 1.5,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 64.5,
+     "gap": 9.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 64.5,
+      "public_money": 55.5,
+      "gap": 9.0,
+      "line_move": 1.5,
+      "conditions": [
+       3
+      ],
+      "conditions_text": [
+       "Reverse line move: opened {total: 48.5}, now 47 (against Over)"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "under",
+      "pick_text": "Under 47",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 47.5,
+       "price": -114
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        2,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        2,
+        3
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 124,
+      "away": -146
+     },
+     "open": {
+      "home": -125,
+      "away": 105
+     },
+     "best": {
+      "home": {
+       "book": "BetMGM NJ",
+       "line": null,
+       "price": 125
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": -144
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 33.0,
+        "money": 15.0
+       },
+       "away": {
+        "tickets": 67.0,
+        "money": 85.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 17,
+        "money": 39
+       },
+       "away": {
+        "tickets": 83,
+        "money": 61
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 33,
+        "money": 15
+       },
+       "away": {
+        "tickets": 67,
+        "money": 85
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 25.0,
+       "money": 27.0
+      },
+      "away": {
+       "tickets": 75.0,
+       "money": 73.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "away",
+       "value": 75.0,
+       "text": "75% of tickets on away"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 16.0,
+       "text": "Ticket % differs by 16 pts across sources (DK: 33% home, AN: 17% home, WG: 33% home)"
+      }
+     ],
+     "lean": 75.0,
+     "gap": 2.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "KC",
+      "public_tickets": 75.0,
+      "public_money": 73.0,
+      "gap": 2.0,
+      "line_move": -10.57,
+      "conditions": [
+       1
+      ],
+      "conditions_text": [
+       "70%+ tickets: 75% on KC"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "CIN ML +124",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": null,
+       "price": 125
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 75.0,
+    "biggest_gap": 9.0,
+    "anomaly_count": 3
+   }
+  },
+  {
+   "id": "NO@CAR",
+   "away": "NO",
+   "home": "CAR",
+   "away_name": "New Orleans Saints",
+   "home_name": "Carolina Panthers",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Bank of America Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": true,
+   "primetime": false,
+   "favorite": "CAR",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -5.5,
+      "away": 5.5,
+      "home_text": "-5.5",
+      "away_text": "+5.5",
+      "home_price": -110,
+      "away_price": -111
+     },
+     "open": {
+      "home": -2.5,
+      "away": 2.5
+     },
+     "best": {
+      "home": {
+       "book": "DK NJ",
+       "line": -5.5,
+       "price": -108
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": 5.5,
+       "price": -105
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 88.0,
+        "money": 98.0
+       },
+       "away": {
+        "tickets": 12.0,
+        "money": 2.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 67,
+        "money": 74
+       },
+       "away": {
+        "tickets": 33,
+        "money": 26
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 88,
+        "money": 98
+       },
+       "away": {
+        "tickets": 12,
+        "money": 2
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 77.5,
+       "money": 86.0
+      },
+      "away": {
+       "tickets": 22.5,
+       "money": 14.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "home",
+       "value": 77.5,
+       "text": "78% of tickets on home"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "home",
+       "value": 86.0,
+       "text": "86% of money on home"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 21.0,
+       "text": "Ticket % differs by 21 pts across sources (DK: 88% home, AN: 67% home, WG: 88% home)"
+      }
+     ],
+     "lean": 77.5,
+     "gap": 8.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "CAR",
+      "public_tickets": 77.5,
+      "public_money": 86.0,
+      "gap": -8.5,
+      "line_move": -3.0,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 78% on CAR",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "NO +5.5",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": 5.5,
+       "price": -105
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 45.5,
+      "over_price": -110,
+      "under_price": -110
+     },
+     "open": {
+      "total": 43.5
+     },
+     "best": {
+      "over": {
+       "book": "HardRock NJ",
+       "line": 45,
+       "price": -115
+      },
+      "under": {
+       "book": "DK NJ",
+       "line": 45.5,
+       "price": -106
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 63.0,
+        "money": 99.0
+       },
+       "under": {
+        "tickets": 37.0,
+        "money": 1.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 67,
+        "money": 63
+       },
+       "under": {
+        "tickets": 33,
+        "money": 37
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 63,
+        "money": 99
+       },
+       "under": {
+        "tickets": 37,
+        "money": 1
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 65.0,
+       "money": 81.0
+      },
+      "under": {
+       "tickets": 35.0,
+       "money": 19.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME MONEY",
+       "side": "over",
+       "value": 81.0,
+       "text": "81% of money on over"
+      },
+      {
+       "type": "BIG GAP",
+       "side": "under",
+       "value": 16.0,
+       "text": "under: 35% of tickets but 19% of money (16-pt gap)"
+      }
+     ],
+     "lean": 65.0,
+     "gap": 16.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 65.0,
+      "public_money": 81.0,
+      "gap": -16.0,
+      "line_move": -2.0,
+      "conditions": [
+       5
+      ],
+      "conditions_text": [
+       "Divisional game"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "under",
+      "pick_text": "Under 45.5",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 45.5,
+       "price": -106
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -245,
+      "away": 200
+     },
+     "open": {
+      "home": -135,
+      "away": 114
+     },
+     "best": {
+      "home": {
+       "book": "BetMGM NJ",
+       "line": null,
+       "price": -235
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 210
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 87.0,
+        "money": 97.0
+       },
+       "away": {
+        "tickets": 13.0,
+        "money": 3.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 94,
+        "money": 95
+       },
+       "away": {
+        "tickets": 6,
+        "money": 5
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 87,
+        "money": 97
+       },
+       "away": {
+        "tickets": 13,
+        "money": 3
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 90.5,
+       "money": 96.0
+      },
+      "away": {
+       "tickets": 9.5,
+       "money": 4.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 90.5,
+       "text": "90% of tickets on home"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "home",
+       "value": 96.0,
+       "text": "96% of money on home"
+      }
+     ],
+     "lean": 90.5,
+     "gap": 5.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "CAR",
+      "public_tickets": 90.5,
+      "public_money": 96.0,
+      "gap": -5.5,
+      "line_move": -13.57,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 90% on CAR",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "NO ML +200",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 210
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 90.5,
+    "biggest_gap": 16.0,
+    "anomaly_count": 6
+   }
+  },
+  {
+   "id": "TB@BAL",
+   "away": "TB",
+   "home": "BAL",
+   "away_name": "Tampa Bay Buccaneers",
+   "home_name": "Baltimore Ravens",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "M&T Bank Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "BAL",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -2.5,
+      "away": 2.5,
+      "home_text": "-2.5",
+      "away_text": "+2.5",
+      "home_price": -108,
+      "away_price": -111
+     },
+     "open": {
+      "home": -6,
+      "away": 6
+     },
+     "best": {
+      "home": {
+       "book": "FanDuel NJ",
+       "line": -2.5,
+       "price": -105
+      },
+      "away": {
+       "book": "Fanatics NJ",
+       "line": 2.5,
+       "price": -105
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 47.0,
+        "money": 46.0
+       },
+       "away": {
+        "tickets": 53.0,
+        "money": 54.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 41,
+        "money": 41
+       },
+       "away": {
+        "tickets": 59,
+        "money": 59
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 47,
+        "money": 46
+       },
+       "away": {
+        "tickets": 53,
+        "money": 54
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 44.0,
+       "money": 43.5
+      },
+      "away": {
+       "tickets": 56.0,
+       "money": 56.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [],
+     "lean": 56.0,
+     "gap": 0.5,
+     "strict": {
+      "public_side": "away",
+      "public_team": "TB",
+      "public_tickets": 56.0,
+      "public_money": 56.5,
+      "gap": -0.5,
+      "line_move": -3.5,
+      "conditions": [],
+      "conditions_text": [],
+      "n_conditions": 0,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "BAL -2.5",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": -2.5,
+       "price": -105
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 43.5,
+      "over_price": -108,
+      "under_price": -112
+     },
+     "open": {
+      "total": 48.5
+     },
+     "best": {
+      "over": {
+       "book": "HardRock NJ",
+       "line": 43,
+       "price": -110
+      },
+      "under": {
+       "book": "BetMGM NJ",
+       "line": 43.5,
+       "price": -110
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 83.0,
+        "money": 96.0
+       },
+       "under": {
+        "tickets": 17.0,
+        "money": 4.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 71,
+        "money": 76
+       },
+       "under": {
+        "tickets": 29,
+        "money": 24
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 82,
+        "money": 94
+       },
+       "under": {
+        "tickets": 18,
+        "money": 6
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 77.0,
+       "money": 86.0
+      },
+      "under": {
+       "tickets": 23.0,
+       "money": 14.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "over",
+       "value": 77.0,
+       "text": "77% of tickets on over"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "over",
+       "value": 86.0,
+       "text": "86% of money on over"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 12.0,
+       "text": "Ticket % differs by 12 pts across sources (DK: 83% over, AN: 71% over, WG: 82% over)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 5.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 77.0,
+     "gap": 9.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 77.0,
+      "public_money": 86.0,
+      "gap": -9.0,
+      "line_move": 5.0,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 77% on Over",
+       "Reverse line move: opened {total: 48.5}, now 43.5 (against Over)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 43.5",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": 43.5,
+       "price": -110
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -136,
+      "away": 115
+     },
+     "open": {
+      "home": -258,
+      "away": 210
+     },
+     "best": {
+      "home": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": -134
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": 117
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 43.0,
+        "money": 21.0
+       },
+       "away": {
+        "tickets": 57.0,
+        "money": 79.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 61,
+        "money": 52
+       },
+       "away": {
+        "tickets": 39,
+        "money": 48
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 43,
+        "money": 22
+       },
+       "away": {
+        "tickets": 57,
+        "money": 78
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 52.0,
+       "money": 36.5
+      },
+      "away": {
+       "tickets": 48.0,
+       "money": 63.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "BIG GAP",
+       "side": "home",
+       "value": 15.5,
+       "text": "home: 52% of tickets but 36% of money (16-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 18.0,
+       "text": "Ticket % differs by 18 pts across sources (DK: 43% home, AN: 61% home, WG: 43% home)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 14.44,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 52.0,
+     "gap": 15.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "BAL",
+      "public_tickets": 52.0,
+      "public_money": 36.5,
+      "gap": 15.5,
+      "line_move": 14.44,
+      "conditions": [
+       2,
+       3
+      ],
+      "conditions_text": [
+       "Ticket/money gap 16 pts on BAL (52% tickets, 36% money) [15+]",
+       "Reverse line move: opened {home: -258, away: 210}, now {home: -136, away: 115} (against BAL)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "TB ML +115",
+      "best_price": {
+       "book": "DK NJ",
+       "line": null,
+       "price": 117
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        3
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 77.0,
+    "biggest_gap": 15.5,
+    "anomaly_count": 5
+   }
+  },
+  {
+   "id": "TEN@DET",
+   "away": "TEN",
+   "home": "DET",
+   "away_name": "Tennessee Titans",
+   "home_name": "Detroit Lions",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Ford Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "DET",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -9.5,
+      "away": 9.5,
+      "home_text": "-9.5",
+      "away_text": "+9.5",
+      "home_price": -111,
+      "away_price": -108
+     },
+     "open": {
+      "home": -7.5,
+      "away": 7.5
+     },
+     "best": {
+      "home": {
+       "book": "FanDuel NJ",
+       "line": -9.5,
+       "price": -110
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": 10,
+       "price": -110
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 78.0,
+        "money": 96.0
+       },
+       "away": {
+        "tickets": 22.0,
+        "money": 4.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 77,
+        "money": 61
+       },
+       "away": {
+        "tickets": 23,
+        "money": 39
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 78,
+        "money": 96
+       },
+       "away": {
+        "tickets": 22,
+        "money": 4
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 77.5,
+       "money": 78.5
+      },
+      "away": {
+       "tickets": 22.5,
+       "money": 21.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "home",
+       "value": 77.5,
+       "text": "78% of tickets on home"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "home",
+       "value": 78.5,
+       "text": "78% of money on home"
+      }
+     ],
+     "lean": 77.5,
+     "gap": 1.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "DET",
+      "public_tickets": 77.5,
+      "public_money": 78.5,
+      "gap": -1.0,
+      "line_move": -2.0,
+      "conditions": [
+       1,
+       4
+      ],
+      "conditions_text": [
+       "70%+ tickets: 78% on DET",
+       "DET is a 9.5-point favorite"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "TEN +9.5",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": 10,
+       "price": -110
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 54.5,
+      "over_price": -108,
+      "under_price": -110
+     },
+     "open": {
+      "total": 47.5
+     },
+     "best": {
+      "over": {
+       "book": "HardRock NJ",
+       "line": 54,
+       "price": -110
+      },
+      "under": {
+       "book": "BetRivers NJ",
+       "line": 54.5,
+       "price": -107
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 59.0,
+        "money": 71.0
+       },
+       "under": {
+        "tickets": 41.0,
+        "money": 29.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 51,
+        "money": 42
+       },
+       "under": {
+        "tickets": 49,
+        "money": 58
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 59,
+        "money": 71
+       },
+       "under": {
+        "tickets": 41,
+        "money": 29
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 55.0,
+       "money": 56.5
+      },
+      "under": {
+       "tickets": 45.0,
+       "money": 43.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [],
+     "lean": 55.0,
+     "gap": 1.5,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 55.0,
+      "public_money": 56.5,
+      "gap": -1.5,
+      "line_move": -7.0,
+      "conditions": [],
+      "conditions_text": [],
+      "n_conditions": 0,
+      "qualifies": false,
+      "pick_side": "under",
+      "pick_text": "Under 54.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 54.5,
+       "price": -107
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -541,
+      "away": 400
+     },
+     "open": {
+      "home": -360,
+      "away": 285
+     },
+     "best": {
+      "home": {
+       "book": "BetMGM NJ",
+       "line": null,
+       "price": -500
+      },
+      "away": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 420
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 88.0,
+        "money": 53.0
+       },
+       "away": {
+        "tickets": 12.0,
+        "money": 47.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 97,
+        "money": 95
+       },
+       "away": {
+        "tickets": 3,
+        "money": 5
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 88,
+        "money": 53
+       },
+       "away": {
+        "tickets": 12,
+        "money": 47
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 92.5,
+       "money": 74.0
+      },
+      "away": {
+       "tickets": 7.5,
+       "money": 26.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 92.5,
+       "text": "92% of tickets on home"
+      },
+      {
+       "type": "BIG GAP",
+       "side": "home",
+       "value": 18.5,
+       "text": "home: 92% of tickets but 74% of money (18-pt gap)"
+      }
+     ],
+     "lean": 92.5,
+     "gap": 18.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "DET",
+      "public_tickets": 92.5,
+      "public_money": 74.0,
+      "gap": 18.5,
+      "line_move": -6.14,
+      "conditions": [
+       1,
+       2,
+       4
+      ],
+      "conditions_text": [
+       "70%+ tickets: 92% on DET",
+       "Ticket/money gap 18 pts on DET (92% tickets, 74% money) [15+]",
+       "DET is a 9.5-point favorite"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "TEN ML +400",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 420
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        4
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T10:00:00-08:00",
+    "biggest_lean": 92.5,
+    "biggest_gap": 18.5,
+    "anomaly_count": 4
+   }
+  },
+  {
+   "id": "LAC@LV",
+   "away": "LAC",
+   "home": "LV",
+   "away_name": "Los Angeles Chargers",
+   "home_name": "Las Vegas Raiders",
+   "kickoff_pt": "2026-12-13T13:05:00-08:00",
+   "kickoff_text": "Sun 12/13 1:05 PM PT",
+   "tv": "CBS",
+   "venue": "Allegiant Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": true,
+   "primetime": false,
+   "favorite": "LV",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -2.5,
+      "away": 2.5,
+      "home_text": "-2.5",
+      "away_text": "+2.5",
+      "home_price": -117,
+      "away_price": 106
+     },
+     "open": {
+      "home": 5.5,
+      "away": -5.5
+     },
+     "best": {
+      "home": {
+       "book": "bet365 NJ",
+       "line": -2.5,
+       "price": -116
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": 3,
+       "price": -117
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 87.0,
+        "money": 92.0
+       },
+       "away": {
+        "tickets": 13.0,
+        "money": 8.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 76,
+        "money": 65
+       },
+       "away": {
+        "tickets": 24,
+        "money": 35
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 87,
+        "money": 92
+       },
+       "away": {
+        "tickets": 13,
+        "money": 8
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 81.5,
+       "money": 78.5
+      },
+      "away": {
+       "tickets": 18.5,
+       "money": 21.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 81.5,
+       "text": "82% of tickets on home"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "home",
+       "value": 78.5,
+       "text": "78% of money on home"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 11.0,
+       "text": "Ticket % differs by 11 pts across sources (DK: 87% home, AN: 76% home, WG: 87% home)"
+      }
+     ],
+     "lean": 81.5,
+     "gap": 3.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "LV",
+      "public_tickets": 81.5,
+      "public_money": 78.5,
+      "gap": 3.0,
+      "line_move": -8.0,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 82% on LV",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "LAC +2.5",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 3,
+       "price": -117
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 43.5,
+      "over_price": -108,
+      "under_price": -113
+     },
+     "open": {
+      "total": 43.5
+     },
+     "best": {
+      "over": {
+       "book": "DK NJ",
+       "line": 43.5,
+       "price": -104
+      },
+      "under": {
+       "book": "BetRivers NJ",
+       "line": 44.5,
+       "price": -118
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 90.0,
+        "money": 100.0
+       },
+       "under": {
+        "tickets": 10.0,
+        "money": 0.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 63,
+        "money": 51
+       },
+       "under": {
+        "tickets": 37,
+        "money": 49
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 76.5,
+       "money": 75.5
+      },
+      "under": {
+       "tickets": 23.5,
+       "money": 24.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "over",
+       "value": 76.5,
+       "text": "76% of tickets on over"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "over",
+       "value": 75.5,
+       "text": "76% of money on over"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 27.0,
+       "text": "Ticket % differs by 27 pts across sources (DK: 90% over, AN: 63% over)"
+      }
+     ],
+     "lean": 76.5,
+     "gap": 1.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 76.5,
+      "public_money": 75.5,
+      "gap": 1.0,
+      "line_move": -0.0,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 76% on Over",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 43.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 44.5,
+       "price": -118
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        2,
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -155,
+      "away": 130
+     },
+     "open": {
+      "home": 185,
+      "away": -225
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": -150
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": null,
+       "price": 134
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 87.0,
+        "money": 95.0
+       },
+       "away": {
+        "tickets": 13.0,
+        "money": 5.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 92,
+        "money": 96
+       },
+       "away": {
+        "tickets": 8,
+        "money": 4
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 87,
+        "money": 95
+       },
+       "away": {
+        "tickets": 13,
+        "money": 5
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 89.5,
+       "money": 95.5
+      },
+      "away": {
+       "tickets": 10.5,
+       "money": 4.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 89.5,
+       "text": "90% of tickets on home"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "home",
+       "value": 95.5,
+       "text": "96% of money on home"
+      }
+     ],
+     "lean": 89.5,
+     "gap": 6.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "LV",
+      "public_tickets": 89.5,
+      "public_money": 95.5,
+      "gap": -6.0,
+      "line_move": -25.7,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 90% on LV",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "LAC ML +130",
+      "best_price": {
+       "book": "DK NJ",
+       "line": null,
+       "price": 134
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T13:05:00-08:00",
+    "biggest_lean": 89.5,
+    "biggest_gap": 6.0,
+    "anomaly_count": 6
+   }
+  },
+  {
+   "id": "LAR@SF",
+   "away": "LAR",
+   "home": "SF",
+   "away_name": "Los Angeles Rams",
+   "home_name": "San Francisco 49ers",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "kickoff_text": "Sun 12/13 1:25 PM PT",
+   "tv": "Fox",
+   "venue": "Levi's Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": true,
+   "primetime": false,
+   "favorite": "SF",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -6,
+      "away": 6,
+      "home_text": "-6",
+      "away_text": "+6",
+      "home_price": -108,
+      "away_price": -110
+     },
+     "open": {
+      "home": 1.5,
+      "away": -1.5
+     },
+     "best": {
+      "home": {
+       "book": "DK NJ",
+       "line": -5.5,
+       "price": -113
+      },
+      "away": {
+       "book": "BetRivers NJ",
+       "line": 6.5,
+       "price": -117
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 85.0,
+        "money": 81.0
+       },
+       "away": {
+        "tickets": 15.0,
+        "money": 19.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 60,
+        "money": 63
+       },
+       "away": {
+        "tickets": 40,
+        "money": 37
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 85,
+        "money": 81
+       },
+       "away": {
+        "tickets": 15,
+        "money": 19
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 72.5,
+       "money": 72.0
+      },
+      "away": {
+       "tickets": 27.5,
+       "money": 28.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 25.0,
+       "text": "Ticket % differs by 25 pts across sources (DK: 85% home, AN: 60% home, WG: 85% home)"
+      }
+     ],
+     "lean": 72.5,
+     "gap": 0.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "SF",
+      "public_tickets": 72.5,
+      "public_money": 72.0,
+      "gap": 0.5,
+      "line_move": -7.5,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 72% on SF",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "LAR +6",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 6.5,
+       "price": -117
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 46.5,
+      "over_price": -111,
+      "under_price": -108
+     },
+     "open": {
+      "total": 49.5
+     },
+     "best": {
+      "over": {
+       "book": "BetRivers NJ",
+       "line": 46.5,
+       "price": -108
+      },
+      "under": {
+       "book": "DK NJ",
+       "line": 46.5,
+       "price": -104
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 71.0,
+        "money": 4.0
+       },
+       "under": {
+        "tickets": 29.0,
+        "money": 96.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 71,
+        "money": 67
+       },
+       "under": {
+        "tickets": 29,
+        "money": 33
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 71,
+        "money": 4
+       },
+       "under": {
+        "tickets": 29,
+        "money": 96
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 71.0,
+       "money": 35.5
+      },
+      "under": {
+       "tickets": 29.0,
+       "money": 64.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "BIG GAP",
+       "side": "over",
+       "value": 35.5,
+       "text": "over: 71% of tickets but 36% of money (36-pt gap)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 3.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 71.0,
+     "gap": 35.5,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 71.0,
+      "public_money": 35.5,
+      "gap": 35.5,
+      "line_move": 3.0,
+      "conditions": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 71% on Over",
+       "Ticket/money gap 36 pts on Over (71% tickets, 36% money) [15+]",
+       "Reverse line move: opened {total: 49.5}, now 46.5 (against Over)",
+       "Divisional game"
+      ],
+      "n_conditions": 4,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 46.5",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 46.5,
+       "price": -104
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -275,
+      "away": 220
+     },
+     "open": {
+      "home": 110,
+      "away": -130
+     },
+     "best": {
+      "home": {
+       "book": "Fanatics NJ",
+       "line": null,
+       "price": -260
+      },
+      "away": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 230
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 91.0,
+        "money": 84.0
+       },
+       "away": {
+        "tickets": 9.0,
+        "money": 16.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 95,
+        "money": 87
+       },
+       "away": {
+        "tickets": 5,
+        "money": 13
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 91,
+        "money": 83
+       },
+       "away": {
+        "tickets": 9,
+        "money": 17
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 93.0,
+       "money": 85.5
+      },
+      "away": {
+       "tickets": 7.0,
+       "money": 14.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 93.0,
+       "text": "93% of tickets on home"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "home",
+       "value": 85.5,
+       "text": "86% of money on home"
+      }
+     ],
+     "lean": 93.0,
+     "gap": 7.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "SF",
+      "public_tickets": 93.0,
+      "public_money": 85.5,
+      "gap": 7.5,
+      "line_move": -25.71,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 93% on SF",
+       "Divisional game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "LAR ML +220",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 230
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T13:25:00-08:00",
+    "biggest_lean": 93.0,
+    "biggest_gap": 35.5,
+    "anomaly_count": 4
+   }
+  },
+  {
+   "id": "NYG@SEA",
+   "away": "NYG",
+   "home": "SEA",
+   "away_name": "New York Giants",
+   "home_name": "Seattle Seahawks",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "kickoff_text": "Sun 12/13 1:25 PM PT",
+   "tv": "Fox",
+   "venue": "Lumen Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": false,
+   "favorite": "SEA",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -7,
+      "away": 7,
+      "home_text": "-7",
+      "away_text": "+7",
+      "home_price": -110,
+      "away_price": -108
+     },
+     "open": {
+      "home": -7.5,
+      "away": 7.5
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": -6.5,
+       "price": -120
+      },
+      "away": {
+       "book": "DK NJ",
+       "line": 7,
+       "price": -108
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 73.0,
+        "money": 66.0
+       },
+       "away": {
+        "tickets": 27.0,
+        "money": 34.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 51,
+        "money": 70
+       },
+       "away": {
+        "tickets": 49,
+        "money": 30
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 73,
+        "money": 66
+       },
+       "away": {
+        "tickets": 27,
+        "money": 34
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 62.0,
+       "money": 68.0
+      },
+      "away": {
+       "tickets": 38.0,
+       "money": 32.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 22.0,
+       "text": "Ticket % differs by 22 pts across sources (DK: 73% home, AN: 51% home, WG: 73% home)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 0.5,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 62.0,
+     "gap": 6.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "SEA",
+      "public_tickets": 62.0,
+      "public_money": 68.0,
+      "gap": -6.0,
+      "line_move": 0.5,
+      "conditions": [
+       3,
+       4
+      ],
+      "conditions_text": [
+       "Reverse line move: opened {home: -7.5, away: 7.5}, now {home: -7, away: 7, home_text: -7, away_text: +7, home_price: -110, away_price: -108} (against SEA)",
+       "SEA is a 7-point favorite"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "NYG +7",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 7,
+       "price": -108
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        3,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        4
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 40.5,
+      "over_price": -105,
+      "under_price": -113
+     },
+     "open": {
+      "total": 45.5
+     },
+     "best": {
+      "over": {
+       "book": "BetRivers NJ",
+       "line": 40.5,
+       "price": -104
+      },
+      "under": {
+       "book": "FanDuel NJ",
+       "line": 40.5,
+       "price": -112
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 90.0,
+        "money": 100.0
+       },
+       "under": {
+        "tickets": 10.0,
+        "money": 0.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 81,
+        "money": 79
+       },
+       "under": {
+        "tickets": 19,
+        "money": 21
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 85.5,
+       "money": 89.5
+      },
+      "under": {
+       "tickets": 14.5,
+       "money": 10.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "over",
+       "value": 85.5,
+       "text": "86% of tickets on over"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "over",
+       "value": 89.5,
+       "text": "90% of money on over"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 5.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 85.5,
+     "gap": 4.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 85.5,
+      "public_money": 89.5,
+      "gap": -4.0,
+      "line_move": 5.0,
+      "conditions": [
+       1,
+       3
+      ],
+      "conditions_text": [
+       "70%+ tickets: 86% on Over",
+       "Reverse line move: opened {total: 45.5}, now 40.5 (against Over)"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 40.5",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": 40.5,
+       "price": -112
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -330,
+      "away": 265
+     },
+     "open": {
+      "home": -375,
+      "away": 295
+     },
+     "best": {
+      "home": {
+       "book": "BetMGM NJ",
+       "line": null,
+       "price": -325
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 275
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 79.0,
+        "money": 57.0
+       },
+       "away": {
+        "tickets": 21.0,
+        "money": 43.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 92,
+        "money": 87
+       },
+       "away": {
+        "tickets": 8,
+        "money": 13
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 79,
+        "money": 55
+       },
+       "away": {
+        "tickets": 21,
+        "money": 45
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 85.5,
+       "money": 72.0
+      },
+      "away": {
+       "tickets": 14.5,
+       "money": 28.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 85.5,
+       "text": "86% of tickets on home"
+      },
+      {
+       "type": "GAP",
+       "side": "home",
+       "value": 13.5,
+       "text": "home: 86% of tickets but 72% of money (14-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 13.0,
+       "text": "Ticket % differs by 13 pts across sources (DK: 79% home, AN: 92% home, WG: 79% home)"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "home",
+       "value": 2.2,
+       "text": "Line moved against the public side (home)"
+      }
+     ],
+     "lean": 85.5,
+     "gap": 13.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "SEA",
+      "public_tickets": 85.5,
+      "public_money": 72.0,
+      "gap": 13.5,
+      "line_move": 2.2,
+      "conditions": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "conditions_text": [
+       "70%+ tickets: 86% on SEA",
+       "Ticket/money gap 14 pts on SEA (86% tickets, 72% money)",
+       "Reverse line move: opened {home: -375, away: 295}, now {home: -330, away: 265} (against SEA)",
+       "SEA is a 7-point favorite"
+      ],
+      "n_conditions": 4,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "NYG ML +265",
+      "best_price": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": 275
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        4
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T13:25:00-08:00",
+    "biggest_lean": 85.5,
+    "biggest_gap": 13.5,
+    "anomaly_count": 7
+   }
+  },
+  {
+   "id": "BUF@GB",
+   "away": "BUF",
+   "home": "GB",
+   "away_name": "Buffalo Bills",
+   "home_name": "Green Bay Packers",
+   "kickoff_pt": "2026-12-13T17:20:00-08:00",
+   "kickoff_text": "Sun 12/13 5:20 PM PT",
+   "tv": "NBC",
+   "venue": "Lambeau Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": true,
+   "favorite": "BUF",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": 2.5,
+      "away": -2.5,
+      "home_text": "+2.5",
+      "away_text": "-2.5",
+      "home_price": -105,
+      "away_price": -114
+     },
+     "open": {
+      "home": -1.5,
+      "away": 1.5
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": 3,
+       "price": -118
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": -2.5,
+       "price": -110
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 35.0,
+        "money": 27.0
+       },
+       "away": {
+        "tickets": 65.0,
+        "money": 73.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 31,
+        "money": 23
+       },
+       "away": {
+        "tickets": 69,
+        "money": 77
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 35,
+        "money": 27
+       },
+       "away": {
+        "tickets": 65,
+        "money": 73
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 33.0,
+       "money": 25.0
+      },
+      "away": {
+       "tickets": 67.0,
+       "money": 75.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "away",
+       "value": 75.0,
+       "text": "75% of money on away"
+      }
+     ],
+     "lean": 67.0,
+     "gap": 8.0,
+     "strict": {
+      "public_side": "away",
+      "public_team": "BUF",
+      "public_tickets": 67.0,
+      "public_money": 75.0,
+      "gap": -8.0,
+      "line_move": -4.0,
+      "conditions": [
+       5
+      ],
+      "conditions_text": [
+       "Primetime game"
+      ],
+      "n_conditions": 1,
+      "qualifies": false,
+      "pick_side": "home",
+      "pick_text": "GB +2.5",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": 3,
+       "price": -118
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "home"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 49.5,
+      "over_price": -110,
+      "under_price": -110
+     },
+     "open": {
+      "total": 49.5
+     },
+     "best": {
+      "over": {
+       "book": "BetRivers NJ",
+       "line": 49.5,
+       "price": -109
+      },
+      "under": {
+       "book": "DK NJ",
+       "line": 49.5,
+       "price": -106
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 72.0,
+        "money": 93.0
+       },
+       "under": {
+        "tickets": 28.0,
+        "money": 7.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 68,
+        "money": 59
+       },
+       "under": {
+        "tickets": 32,
+        "money": 41
+       }
+      },
+      "WG": {
+       "over": {
+        "tickets": 72,
+        "money": 93
+       },
+       "under": {
+        "tickets": 28,
+        "money": 7
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 70.0,
+       "money": 76.0
+      },
+      "under": {
+       "tickets": 30.0,
+       "money": 24.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "over",
+       "value": 76.0,
+       "text": "76% of money on over"
+      }
+     ],
+     "lean": 70.0,
+     "gap": 6.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 70.0,
+      "public_money": 76.0,
+      "gap": -6.0,
+      "line_move": -0.0,
+      "conditions": [
+       1,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 70% on Over",
+       "Primetime game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 49.5",
+      "best_price": {
+       "book": "DK NJ",
+       "line": 49.5,
+       "price": -106
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": false,
+       "conditions": [
+        5
+       ],
+       "pick_side": "under"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": 121,
+      "away": -146
+     },
+     "open": {
+      "home": -125,
+      "away": 105
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": 130
+      },
+      "away": {
+       "book": "HardRock NJ",
+       "line": null,
+       "price": -140
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 34.0,
+        "money": 69.0
+       },
+       "away": {
+        "tickets": 66.0,
+        "money": 31.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 11,
+        "money": 23
+       },
+       "away": {
+        "tickets": 89,
+        "money": 77
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 33,
+        "money": 69
+       },
+       "away": {
+        "tickets": 67,
+        "money": 31
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 22.5,
+       "money": 46.0
+      },
+      "away": {
+       "tickets": 77.5,
+       "money": 54.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "away",
+       "value": 77.5,
+       "text": "78% of tickets on away"
+      },
+      {
+       "type": "BIG GAP",
+       "side": "away",
+       "value": 23.5,
+       "text": "away: 78% of tickets but 54% of money (24-pt gap)"
+      },
+      {
+       "type": "SOURCES DISAGREE",
+       "side": null,
+       "value": 23.0,
+       "text": "Ticket % differs by 23 pts across sources (DK: 34% home, AN: 11% home, WG: 33% home)"
+      }
+     ],
+     "lean": 77.5,
+     "gap": 23.5,
+     "strict": {
+      "public_side": "away",
+      "public_team": "BUF",
+      "public_tickets": 77.5,
+      "public_money": 54.0,
+      "gap": 23.5,
+      "line_move": -10.57,
+      "conditions": [
+       1,
+       2,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 78% on BUF",
+       "Ticket/money gap 24 pts on BUF (78% tickets, 54% money) [15+]",
+       "Primetime game"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "home",
+      "pick_text": "GB ML +121",
+      "best_price": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": 130
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        2,
+        5
+       ],
+       "pick_side": "home"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        5
+       ],
+       "pick_side": "home"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        2,
+        5
+       ],
+       "pick_side": "home"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-13T17:20:00-08:00",
+    "biggest_lean": 77.5,
+    "biggest_gap": 23.5,
+    "anomaly_count": 4
+   }
+  },
+  {
+   "id": "PIT@JAX",
+   "away": "PIT",
+   "home": "JAX",
+   "away_name": "Pittsburgh Steelers",
+   "home_name": "Jacksonville Jaguars",
+   "kickoff_pt": "2026-12-14T17:15:00-08:00",
+   "kickoff_text": "Mon 12/14 5:15 PM PT",
+   "tv": "ESPN",
+   "venue": "EverBank Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "divisional": false,
+   "primetime": true,
+   "favorite": "JAX",
+   "markets": {
+    "spread": {
+     "line": {
+      "home": -6.5,
+      "away": 6.5,
+      "home_text": "-6.5",
+      "away_text": "+6.5",
+      "home_price": -112,
+      "away_price": -108
+     },
+     "open": {
+      "home": -3,
+      "away": 3
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": -6.5,
+       "price": -109
+      },
+      "away": {
+       "book": "BetMGM NJ",
+       "line": 6.5,
+       "price": -105
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 60.0,
+        "money": 76.0
+       },
+       "away": {
+        "tickets": 40.0,
+        "money": 24.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 58,
+        "money": 80
+       },
+       "away": {
+        "tickets": 42,
+        "money": 20
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 60,
+        "money": 76
+       },
+       "away": {
+        "tickets": 40,
+        "money": 24
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 59.0,
+       "money": 78.0
+      },
+      "away": {
+       "tickets": 41.0,
+       "money": 22.0
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "home",
+       "value": 78.0,
+       "text": "78% of money on home"
+      },
+      {
+       "type": "BIG GAP",
+       "side": "away",
+       "value": 19.0,
+       "text": "away: 41% of tickets but 22% of money (19-pt gap)"
+      }
+     ],
+     "lean": 59.0,
+     "gap": 19.0,
+     "strict": {
+      "public_side": "home",
+      "public_team": "JAX",
+      "public_tickets": 59.0,
+      "public_money": 78.0,
+      "gap": -19.0,
+      "line_move": -3.5,
+      "conditions": [
+       4,
+       5
+      ],
+      "conditions_text": [
+       "JAX is a 6.5-point favorite",
+       "Primetime game"
+      ],
+      "n_conditions": 2,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "PIT +6.5",
+      "best_price": {
+       "book": "BetMGM NJ",
+       "line": 6.5,
+       "price": -105
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        4,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        4,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        4,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    },
+    "total": {
+     "line": {
+      "total": 38.5,
+      "over_price": -109,
+      "under_price": -111
+     },
+     "open": {
+      "total": 44.5
+     },
+     "best": {
+      "over": {
+       "book": "Fanatics NJ",
+       "line": 38.5,
+       "price": -105
+      },
+      "under": {
+       "book": "FanDuel NJ",
+       "line": 39.5,
+       "price": -120
+      }
+     },
+     "splits": {
+      "DK": {
+       "over": {
+        "tickets": 71.0,
+        "money": 100.0
+       },
+       "under": {
+        "tickets": 29.0,
+        "money": 0.0
+       }
+      },
+      "AN": {
+       "over": {
+        "tickets": 80,
+        "money": 59
+       },
+       "under": {
+        "tickets": 20,
+        "money": 41
+       }
+      }
+     },
+     "estimate": {
+      "over": {
+       "tickets": 75.5,
+       "money": 79.5
+      },
+      "under": {
+       "tickets": 24.5,
+       "money": 20.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "LOPSIDED TICKETS",
+       "side": "over",
+       "value": 75.5,
+       "text": "76% of tickets on over"
+      },
+      {
+       "type": "LOPSIDED MONEY",
+       "side": "over",
+       "value": 79.5,
+       "text": "80% of money on over"
+      },
+      {
+       "type": "REVERSE LINE MOVE",
+       "side": "over",
+       "value": 6.0,
+       "text": "Line moved against the public side (over)"
+      }
+     ],
+     "lean": 75.5,
+     "gap": 4.0,
+     "strict": {
+      "public_side": "over",
+      "public_team": "Over",
+      "public_tickets": 75.5,
+      "public_money": 79.5,
+      "gap": -4.0,
+      "line_move": 6.0,
+      "conditions": [
+       1,
+       3,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 76% on Over",
+       "Reverse line move: opened {total: 44.5}, now 38.5 (against Over)",
+       "Primetime game"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "under",
+      "pick_text": "Under 38.5",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": 39.5,
+       "price": -120
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        2,
+        3,
+        5
+       ],
+       "pick_side": "under"
+      }
+     }
+    },
+    "moneyline": {
+     "line": {
+      "home": -299,
+      "away": 240
+     },
+     "open": {
+      "home": -162,
+      "away": 136
+     },
+     "best": {
+      "home": {
+       "book": "BetRivers NJ",
+       "line": null,
+       "price": -295
+      },
+      "away": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 250
+      }
+     },
+     "splits": {
+      "DK": {
+       "home": {
+        "tickets": 88.0,
+        "money": 93.0
+       },
+       "away": {
+        "tickets": 12.0,
+        "money": 7.0
+       }
+      },
+      "AN": {
+       "home": {
+        "tickets": 88,
+        "money": 84
+       },
+       "away": {
+        "tickets": 12,
+        "money": 16
+       }
+      },
+      "WG": {
+       "home": {
+        "tickets": 88,
+        "money": 93
+       },
+       "away": {
+        "tickets": 12,
+        "money": 7
+       }
+      }
+     },
+     "estimate": {
+      "home": {
+       "tickets": 88.0,
+       "money": 88.5
+      },
+      "away": {
+       "tickets": 12.0,
+       "money": 11.5
+      },
+      "sources": [
+       "AN",
+       "DK"
+      ]
+     },
+     "flags": [
+      {
+       "type": "EXTREME TICKETS",
+       "side": "home",
+       "value": 88.0,
+       "text": "88% of tickets on home"
+      },
+      {
+       "type": "EXTREME MONEY",
+       "side": "home",
+       "value": 88.5,
+       "text": "88% of money on home"
+      }
+     ],
+     "lean": 88.0,
+     "gap": 0.5,
+     "strict": {
+      "public_side": "home",
+      "public_team": "JAX",
+      "public_tickets": 88.0,
+      "public_money": 88.5,
+      "gap": -0.5,
+      "line_move": -13.11,
+      "conditions": [
+       1,
+       4,
+       5
+      ],
+      "conditions_text": [
+       "70%+ tickets: 88% on JAX",
+       "JAX is a 6.5-point favorite",
+       "Primetime game"
+      ],
+      "n_conditions": 3,
+      "qualifies": true,
+      "pick_side": "away",
+      "pick_text": "PIT ML +240",
+      "best_price": {
+       "book": "FanDuel NJ",
+       "line": null,
+       "price": 250
+      }
+     },
+     "strict_by_source": {
+      "DK": {
+       "fires": true,
+       "conditions": [
+        1,
+        4,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "AN": {
+       "fires": true,
+       "conditions": [
+        1,
+        4,
+        5
+       ],
+       "pick_side": "away"
+      },
+      "WG": {
+       "fires": true,
+       "conditions": [
+        1,
+        4,
+        5
+       ],
+       "pick_side": "away"
+      }
+     }
+    }
+   },
+   "sort": {
+    "kickoff": "2026-12-14T17:15:00-08:00",
+    "biggest_lean": 88.0,
+    "biggest_gap": 19.0,
+    "anomaly_count": 7
+   }
+  }
+ ],
+ "picks": [
+  {
+   "game_id": "LAR@SF",
+   "matchup": "LAR @ SF",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "total",
+   "pick": "Under 46.5",
+   "pick_side": "under",
+   "conditions_met": 4,
+   "conditions": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 71% on Over",
+    "Ticket/money gap 36 pts on Over (71% tickets, 36% money) [15+]",
+    "Reverse line move: opened {total: 49.5}, now 46.5 (against Over)",
+    "Divisional game"
+   ],
+   "gap": 35.5,
+   "big_gap": true,
+   "public": "71% tickets / 36% money on Over",
+   "best_price": {
+    "book": "DK NJ",
+    "line": 46.5,
+    "price": -104
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 1
+  },
+  {
+   "game_id": "NYG@SEA",
+   "matchup": "NYG @ SEA",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "moneyline",
+   "pick": "NYG ML +265",
+   "pick_side": "away",
+   "conditions_met": 4,
+   "conditions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "conditions_text": [
+    "70%+ tickets: 86% on SEA",
+    "Ticket/money gap 14 pts on SEA (86% tickets, 72% money)",
+    "Reverse line move: opened {home: -375, away: 295}, now {home: -330, away: 265} (against SEA)",
+    "SEA is a 7-point favorite"
+   ],
+   "gap": 13.5,
+   "big_gap": false,
+   "public": "86% tickets / 72% money on SEA",
+   "best_price": {
+    "book": "HardRock NJ",
+    "line": null,
+    "price": 275
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 2
+  },
+  {
+   "game_id": "CHI@MIA",
+   "matchup": "CHI @ MIA",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "MIA ML +950",
+   "pick_side": "home",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    2,
+    4
+   ],
+   "conditions_text": [
+    "70%+ tickets: 94% on CHI",
+    "Ticket/money gap 34 pts on CHI (94% tickets, 60% money) [15+]",
+    "CHI is a 15.5-point favorite"
+   ],
+   "gap": 34.0,
+   "big_gap": true,
+   "public": "94% tickets / 60% money on CHI",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": null,
+    "price": 1040
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 3
+  },
+  {
+   "game_id": "BUF@GB",
+   "matchup": "BUF @ GB",
+   "kickoff_pt": "2026-12-13T17:20:00-08:00",
+   "market": "moneyline",
+   "pick": "GB ML +121",
+   "pick_side": "home",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    2,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 78% on BUF",
+    "Ticket/money gap 24 pts on BUF (78% tickets, 54% money) [15+]",
+    "Primetime game"
+   ],
+   "gap": 23.5,
+   "big_gap": true,
+   "public": "78% tickets / 54% money on BUF",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": null,
+    "price": 130
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 4
+  },
+  {
+   "game_id": "TEN@DET",
+   "matchup": "TEN @ DET",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "TEN ML +400",
+   "pick_side": "away",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    2,
+    4
+   ],
+   "conditions_text": [
+    "70%+ tickets: 92% on DET",
+    "Ticket/money gap 18 pts on DET (92% tickets, 74% money) [15+]",
+    "DET is a 9.5-point favorite"
+   ],
+   "gap": 18.5,
+   "big_gap": true,
+   "public": "92% tickets / 74% money on DET",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": null,
+    "price": 420
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 5
+  },
+  {
+   "game_id": "IND@PHI",
+   "matchup": "IND @ PHI",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "spread",
+   "pick": "IND +2.5",
+   "pick_side": "away",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    2,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 70% on PHI",
+    "Ticket/money gap 14 pts on PHI (70% tickets, 56% money)",
+    "Reverse line move: opened {home: -5.5, away: 5.5}, now {home: -2.5, away: 2.5, home_text: -2.5, away_text: +2.5, home_price: -109, away_price: -110} (against PHI)"
+   ],
+   "gap": 13.5,
+   "big_gap": false,
+   "public": "70% tickets / 56% money on PHI",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": 2.5,
+    "price": -108
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 6
+  },
+  {
+   "game_id": "DEN@NYJ",
+   "matchup": "DEN @ NYJ",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "NYJ ML +129",
+   "pick_side": "home",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    2,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 90% on DEN",
+    "Ticket/money gap 12 pts on DEN (90% tickets, 77% money)",
+    "Reverse line move: opened {home: 190, away: -230}, now {home: 129, away: -155} (against DEN)"
+   ],
+   "gap": 12.5,
+   "big_gap": false,
+   "public": "90% tickets / 77% money on DEN",
+   "best_price": {
+    "book": "bet365 NJ",
+    "line": null,
+    "price": 132
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 7
+  },
+  {
+   "game_id": "MIN@NE",
+   "matchup": "MIN @ NE",
+   "kickoff_pt": "2026-12-10T17:15:00-08:00",
+   "market": "total",
+   "pick": "Under 39.5",
+   "pick_side": "under",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    3,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 72% on Over",
+    "Reverse line move: opened {total: 43.5}, now 39.5 (against Over)",
+    "Primetime game"
+   ],
+   "gap": 7.5,
+   "big_gap": false,
+   "public": "72% tickets / 64% money on Over",
+   "best_price": {
+    "book": "DraftKings (DK Network page)",
+    "line": 39.5,
+    "price": -104.0
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 8
+  },
+  {
+   "game_id": "PIT@JAX",
+   "matchup": "PIT @ JAX",
+   "kickoff_pt": "2026-12-14T17:15:00-08:00",
+   "market": "moneyline",
+   "pick": "PIT ML +240",
+   "pick_side": "away",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    4,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 88% on JAX",
+    "JAX is a 6.5-point favorite",
+    "Primetime game"
+   ],
+   "gap": -0.5,
+   "big_gap": false,
+   "public": "88% tickets / 88% money on JAX",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": null,
+    "price": 250
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 9
+  },
+  {
+   "game_id": "PIT@JAX",
+   "matchup": "PIT @ JAX",
+   "kickoff_pt": "2026-12-14T17:15:00-08:00",
+   "market": "total",
+   "pick": "Under 38.5",
+   "pick_side": "under",
+   "conditions_met": 3,
+   "conditions": [
+    1,
+    3,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 76% on Over",
+    "Reverse line move: opened {total: 44.5}, now 38.5 (against Over)",
+    "Primetime game"
+   ],
+   "gap": -4.0,
+   "big_gap": false,
+   "public": "76% tickets / 80% money on Over",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": 39.5,
+    "price": -120
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK"
+   ],
+   "rank": 10
+  },
+  {
+   "game_id": "CHI@MIA",
+   "matchup": "CHI @ MIA",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "total",
+   "pick": "Under 40.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    2,
+    3
+   ],
+   "conditions_text": [
+    "Ticket/money gap 26 pts on Over (64% tickets, 38% money) [15+]",
+    "Reverse line move: opened {total: 46.5}, now 40.5 (against Over)"
+   ],
+   "gap": 26.0,
+   "big_gap": true,
+   "public": "64% tickets / 38% money on Over",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": 41,
+    "price": -108
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN"
+   ],
+   "rank": 11
+  },
+  {
+   "game_id": "TB@BAL",
+   "matchup": "TB @ BAL",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "TB ML +115",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    2,
+    3
+   ],
+   "conditions_text": [
+    "Ticket/money gap 16 pts on BAL (52% tickets, 36% money) [15+]",
+    "Reverse line move: opened {home: -258, away: 210}, now {home: -136, away: 115} (against BAL)"
+   ],
+   "gap": 15.5,
+   "big_gap": true,
+   "public": "52% tickets / 36% money on BAL",
+   "best_price": {
+    "book": "DK NJ",
+    "line": null,
+    "price": 117
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [],
+   "rank": 12
+  },
+  {
+   "game_id": "ATL@CLE",
+   "matchup": "ATL @ CLE",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "ATL ML +150",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    2
+   ],
+   "conditions_text": [
+    "70%+ tickets: 87% on CLE",
+    "Ticket/money gap 12 pts on CLE (87% tickets, 74% money)"
+   ],
+   "gap": 12.5,
+   "big_gap": false,
+   "public": "87% tickets / 74% money on CLE",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": null,
+    "price": 160
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 13
+  },
+  {
+   "game_id": "HOU@WAS",
+   "matchup": "HOU @ WAS",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "WAS ML +138",
+   "pick_side": "home",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    2
+   ],
+   "conditions_text": [
+    "70%+ tickets: 76% on HOU",
+    "Ticket/money gap 10 pts on HOU (76% tickets, 66% money)"
+   ],
+   "gap": 10.5,
+   "big_gap": false,
+   "public": "76% tickets / 66% money on HOU",
+   "best_price": {
+    "book": "bet365 NJ",
+    "line": null,
+    "price": 140
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 14
+  },
+  {
+   "game_id": "LAR@SF",
+   "matchup": "LAR @ SF",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "moneyline",
+   "pick": "LAR ML +220",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 93% on SF",
+    "Divisional game"
+   ],
+   "gap": 7.5,
+   "big_gap": false,
+   "public": "93% tickets / 86% money on SF",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": null,
+    "price": 230
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 15
+  },
+  {
+   "game_id": "IND@PHI",
+   "matchup": "IND @ PHI",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "IND ML +115",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 84% on PHI",
+    "Reverse line move: opened {home: -250, away: 205}, now {home: -139, away: 115} (against PHI)"
+   ],
+   "gap": 6.5,
+   "big_gap": false,
+   "public": "84% tickets / 78% money on PHI",
+   "best_price": {
+    "book": "HardRock NJ",
+    "line": null,
+    "price": 120
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 16
+  },
+  {
+   "game_id": "MIN@NE",
+   "matchup": "MIN @ NE",
+   "kickoff_pt": "2026-12-10T17:15:00-08:00",
+   "market": "spread",
+   "pick": "MIN -4.5",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    3,
+    5
+   ],
+   "conditions_text": [
+    "Reverse line move: opened {home: -4.5, away: 4.5}, now {home: 4.5, away: -4.5, home_text: +4.5, away_text: -4.5, home_price: -105, away_price: -115} (against NE)",
+    "Primetime game"
+   ],
+   "gap": 3.5,
+   "big_gap": false,
+   "public": "54% tickets / 50% money on NE",
+   "best_price": {
+    "book": "BetMGM NJ",
+    "line": -4.5,
+    "price": -110
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 17
+  },
+  {
+   "game_id": "LAC@LV",
+   "matchup": "LAC @ LV",
+   "kickoff_pt": "2026-12-13T13:05:00-08:00",
+   "market": "spread",
+   "pick": "LAC +2.5",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 82% on LV",
+    "Divisional game"
+   ],
+   "gap": 3.0,
+   "big_gap": false,
+   "public": "82% tickets / 78% money on LV",
+   "best_price": {
+    "book": "DK NJ",
+    "line": 3,
+    "price": -117
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 18
+  },
+  {
+   "game_id": "IND@PHI",
+   "matchup": "IND @ PHI",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "total",
+   "pick": "Under 42",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 80% on Over",
+    "Reverse line move: opened {total: 46.5}, now 42 (against Over)"
+   ],
+   "gap": 2.5,
+   "big_gap": false,
+   "public": "80% tickets / 77% money on Over",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": 42.5,
+    "price": -115
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 19
+  },
+  {
+   "game_id": "LAC@LV",
+   "matchup": "LAC @ LV",
+   "kickoff_pt": "2026-12-13T13:05:00-08:00",
+   "market": "total",
+   "pick": "Under 43.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 76% on Over",
+    "Divisional game"
+   ],
+   "gap": 1.0,
+   "big_gap": false,
+   "public": "76% tickets / 76% money on Over",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": 44.5,
+    "price": -118
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK"
+   ],
+   "rank": 20
+  },
+  {
+   "game_id": "LAR@SF",
+   "matchup": "LAR @ SF",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "spread",
+   "pick": "LAR +6",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 72% on SF",
+    "Divisional game"
+   ],
+   "gap": 0.5,
+   "big_gap": false,
+   "public": "72% tickets / 72% money on SF",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": 6.5,
+    "price": -117
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 21
+  },
+  {
+   "game_id": "ATL@CLE",
+   "matchup": "ATL @ CLE",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "total",
+   "pick": "Under 35.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 72% on Over",
+    "Reverse line move: opened {total: 40.5}, now 35.5 (against Over)"
+   ],
+   "gap": -1.0,
+   "big_gap": false,
+   "public": "72% tickets / 72% money on Over",
+   "best_price": {
+    "book": "BetMGM NJ",
+    "line": 36,
+    "price": -112
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN"
+   ],
+   "rank": 22
+  },
+  {
+   "game_id": "TEN@DET",
+   "matchup": "TEN @ DET",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "spread",
+   "pick": "TEN +9.5",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    4
+   ],
+   "conditions_text": [
+    "70%+ tickets: 78% on DET",
+    "DET is a 9.5-point favorite"
+   ],
+   "gap": -1.0,
+   "big_gap": false,
+   "public": "78% tickets / 78% money on DET",
+   "best_price": {
+    "book": "HardRock NJ",
+    "line": 10,
+    "price": -110
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 23
+  },
+  {
+   "game_id": "CHI@MIA",
+   "matchup": "CHI @ MIA",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "spread",
+   "pick": "MIA +15.5",
+   "pick_side": "home",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    4
+   ],
+   "conditions_text": [
+    "70%+ tickets: 83% on CHI",
+    "CHI is a 15.5-point favorite"
+   ],
+   "gap": -3.0,
+   "big_gap": false,
+   "public": "83% tickets / 86% money on CHI",
+   "best_price": {
+    "book": "BetRivers NJ",
+    "line": 16,
+    "price": -110
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 24
+  },
+  {
+   "game_id": "DEN@NYJ",
+   "matchup": "DEN @ NYJ",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "spread",
+   "pick": "NYJ +2.5",
+   "pick_side": "home",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 84% on DEN",
+    "Reverse line move: opened {home: 5.5, away: -5.5}, now {home: 2.5, away: -2.5, home_text: +2.5, away_text: -2.5, home_price: -100, away_price: -118} (against DEN)"
+   ],
+   "gap": -3.0,
+   "big_gap": false,
+   "public": "84% tickets / 88% money on DEN",
+   "best_price": {
+    "book": "DK NJ",
+    "line": 3,
+    "price": -117
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 25
+  },
+  {
+   "game_id": "NYG@SEA",
+   "matchup": "NYG @ SEA",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "total",
+   "pick": "Under 40.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 86% on Over",
+    "Reverse line move: opened {total: 45.5}, now 40.5 (against Over)"
+   ],
+   "gap": -4.0,
+   "big_gap": false,
+   "public": "86% tickets / 90% money on Over",
+   "best_price": {
+    "book": "FanDuel NJ",
+    "line": 40.5,
+    "price": -112
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK"
+   ],
+   "rank": 26
+  },
+  {
+   "game_id": "NO@CAR",
+   "matchup": "NO @ CAR",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "moneyline",
+   "pick": "NO ML +200",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 90% on CAR",
+    "Divisional game"
+   ],
+   "gap": -5.5,
+   "big_gap": false,
+   "public": "90% tickets / 96% money on CAR",
+   "best_price": {
+    "book": "HardRock NJ",
+    "line": null,
+    "price": 210
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 27
+  },
+  {
+   "game_id": "LAC@LV",
+   "matchup": "LAC @ LV",
+   "kickoff_pt": "2026-12-13T13:05:00-08:00",
+   "market": "moneyline",
+   "pick": "LAC ML +130",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 90% on LV",
+    "Divisional game"
+   ],
+   "gap": -6.0,
+   "big_gap": false,
+   "public": "90% tickets / 96% money on LV",
+   "best_price": {
+    "book": "DK NJ",
+    "line": null,
+    "price": 134
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 28
+  },
+  {
+   "game_id": "NYG@SEA",
+   "matchup": "NYG @ SEA",
+   "kickoff_pt": "2026-12-13T13:25:00-08:00",
+   "market": "spread",
+   "pick": "NYG +7",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    3,
+    4
+   ],
+   "conditions_text": [
+    "Reverse line move: opened {home: -7.5, away: 7.5}, now {home: -7, away: 7, home_text: -7, away_text: +7, home_price: -110, away_price: -108} (against SEA)",
+    "SEA is a 7-point favorite"
+   ],
+   "gap": -6.0,
+   "big_gap": false,
+   "public": "62% tickets / 68% money on SEA",
+   "best_price": {
+    "book": "DK NJ",
+    "line": 7,
+    "price": -108
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 29
+  },
+  {
+   "game_id": "BUF@GB",
+   "matchup": "BUF @ GB",
+   "kickoff_pt": "2026-12-13T17:20:00-08:00",
+   "market": "total",
+   "pick": "Under 49.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 70% on Over",
+    "Primetime game"
+   ],
+   "gap": -6.0,
+   "big_gap": false,
+   "public": "70% tickets / 76% money on Over",
+   "best_price": {
+    "book": "DK NJ",
+    "line": 49.5,
+    "price": -106
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 30
+  },
+  {
+   "game_id": "NO@CAR",
+   "matchup": "NO @ CAR",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "spread",
+   "pick": "NO +5.5",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    5
+   ],
+   "conditions_text": [
+    "70%+ tickets: 78% on CAR",
+    "Divisional game"
+   ],
+   "gap": -8.5,
+   "big_gap": false,
+   "public": "78% tickets / 86% money on CAR",
+   "best_price": {
+    "book": "HardRock NJ",
+    "line": 5.5,
+    "price": -105
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "DK",
+    "WG"
+   ],
+   "rank": 31
+  },
+  {
+   "game_id": "TB@BAL",
+   "matchup": "TB @ BAL",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "market": "total",
+   "pick": "Under 43.5",
+   "pick_side": "under",
+   "conditions_met": 2,
+   "conditions": [
+    1,
+    3
+   ],
+   "conditions_text": [
+    "70%+ tickets: 77% on Over",
+    "Reverse line move: opened {total: 48.5}, now 43.5 (against Over)"
+   ],
+   "gap": -9.0,
+   "big_gap": false,
+   "public": "77% tickets / 86% money on Over",
+   "best_price": {
+    "book": "BetMGM NJ",
+    "line": 43.5,
+    "price": -110
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 32
+  },
+  {
+   "game_id": "PIT@JAX",
+   "matchup": "PIT @ JAX",
+   "kickoff_pt": "2026-12-14T17:15:00-08:00",
+   "market": "spread",
+   "pick": "PIT +6.5",
+   "pick_side": "away",
+   "conditions_met": 2,
+   "conditions": [
+    4,
+    5
+   ],
+   "conditions_text": [
+    "JAX is a 6.5-point favorite",
+    "Primetime game"
+   ],
+   "gap": -19.0,
+   "big_gap": false,
+   "public": "59% tickets / 78% money on JAX",
+   "best_price": {
+    "book": "BetMGM NJ",
+    "line": 6.5,
+    "price": -105
+   },
+   "sources": [
+    "AN",
+    "DK"
+   ],
+   "sources_firing": [
+    "AN",
+    "DK",
+    "WG"
+   ],
+   "rank": 33
+  }
+ ],
+ "disclaimers": [
+  "Don't believe a single word I say, research for yourself.",
+  "For entertainment only, not betting advice. Gambling problem? Call 1-800-GAMBLER."
+ ]
+}
