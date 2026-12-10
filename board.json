@@ -2,9 +2,9 @@
  "version": 2,
  "rules_version": "v3-strict-1",
  "firm_window_hours": 12,
- "order_rule": "Sorted by strict-filter strength (conditions met, then 15+ ticket/money gap, then gap size), then Watch only by house liability.",
+ "order_rule": "Top 6 strict picks, ranked by money gap (tickets % minus money %) first, then conditions met; everything else Watch only, by house liability.",
  "watch_divider_text": "Watch only. No rule fires.",
- "generated_at": "2026-12-09T19:23:41-08:00",
+ "generated_at": "2026-12-09T19:33:34-08:00",
  "week": {
   "season": 2026,
   "week": 14,
@@ -14,51 +14,51 @@
   {
    "name": "Action Network",
    "url": "https://www.actionnetwork.com/nfl/public-betting",
-   "fetched_at": "2026-12-09T19:23:38-08:00",
+   "fetched_at": "2026-12-09T19:33:31-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "WiseGuy",
    "url": "https://wiseguyteam.com/nfl-betting-splits",
-   "fetched_at": "2026-12-09T19:19:30-08:00",
+   "fetched_at": "2026-12-09T19:24:33-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN standings",
    "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026",
-   "fetched_at": "2026-12-09T19:23:38-08:00",
+   "fetched_at": "2026-12-09T19:33:32-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN injuries",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-   "fetched_at": "2026-12-09T19:23:39-08:00",
+   "fetched_at": "2026-12-09T19:33:32-08:00",
    "ok": true,
    "error": null
   },
   {
-   "name": "DraftKings Network (fallback)",
+   "name": "DraftKings Network",
    "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=88808&tb_edate=n7days&tb_emt=0&tb_page=1",
-   "fetched_at": "2026-12-09T19:23:42-08:00",
+   "fetched_at": "2026-12-09T19:33:34-08:00",
    "ok": true,
    "error": null,
-   "role": null
+   "role": "tickets % and money % (averaged in)"
   },
   {
    "name": "SportsbookReview",
    "url": "https://www.sportsbookreview.com/betting-odds/nfl-football/",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": true,
    "error": null,
-   "role": "per-book lines with openers; consensus is pick % (dropped from splits)"
+   "role": "per-book lines with openers; consensus pick % averaged into tickets % (pick share, not bets; no money %)"
   },
   {
    "name": "Sports Insights",
    "url": "https://www.sportsinsights.com/nfl/trends/",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": false,
    "error": "trends API requires a login (HTTP 401); page itself has no data",
    "role": "blocked: trends API needs a login"
@@ -66,34 +66,34 @@
   {
    "name": "SportsBettingDime",
    "url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": true,
    "error": null,
-   "role": "lines + splits; splits DROPPED as duplicate of Action Network"
+   "role": "lines; tickets % and money % (averaged in; it mirrors Action Network, kept at your request so every site counts)"
   },
   {
    "name": "Covers",
    "url": "https://contests.covers.com/consensus/topconsensus/nfl/overall",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": true,
    "error": null,
-   "role": "contest pick % only, not betting splits (dropped)"
+   "role": "contest pick % averaged into tickets % (spread only; contest picks, not bets; no money %)"
   },
   {
    "name": "OddsPortal",
    "url": "https://www.oddsportal.com/american-football/usa/nfl/",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": true,
    "error": null,
-   "role": "moneyline averages only (page payload)"
+   "role": "moneyline average across books, in the line median (no splits)"
   },
   {
    "name": "VegasInsider",
    "url": "https://www.vegasinsider.com/nfl/picks/consensus/",
-   "fetched_at": "2026-12-09T19:23:48-08:00",
+   "fetched_at": "2026-12-09T19:33:41-08:00",
    "ok": true,
    "error": null,
-   "role": "expert pick counts; open/consensus lines for the free games only"
+   "role": "open/consensus lines (3 games) and handicapper pick share averaged into tickets % where the page shows picks (1-2 picks per game; no money %)"
   }
  ],
  "elite_top5": [
@@ -111,615 +111,8 @@
  },
  "games": [
   {
-   "id": "2026_14_PIT_JAX",
-   "rank": 1,
-   "liability_score": 99.0,
-   "away": "PIT",
-   "home": "JAX",
-   "kickoff_pt": "2026-12-14T17:15:00-08:00",
-   "kickoff_display": "Mon 12/14 5:15 PM PT",
-   "line": {
-    "spread_fav": "JAX",
-    "spread": -6.5,
-    "home_spread": -6.5,
-    "home_spread_price": -112,
-    "away_spread_price": -107,
-    "total": 38.5,
-    "ml_away": 240,
-    "ml_home": -300,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "JAX",
-    "spread": -6.5,
-    "home_spread": -6.5,
-    "total": 42.5
-   },
-   "data_level": "THIN",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "FULL",
-    "total": "THIN"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · THIN",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "JAX",
-     "spread_bets": 58,
-     "spread_money": 80,
-     "ml_side": "JAX",
-     "ml_bets": 88,
-     "ml_money": 84,
-     "over_bets": 80,
-     "over_money": 59
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "JAX",
-     "spread_bets": 60,
-     "spread_money": 76,
-     "ml_side": "JAX",
-     "ml_bets": 88,
-     "ml_money": 93,
-     "over_bets": null,
-     "over_money": null
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "PIT +6.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 55,
-     "record": "123-98-5",
-     "lean_names": [
-      "6.5+ fav",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": -107,
-     "display": "SPREAD ●● PIT +6.5 · -107 · 55% · 123-98-5 · 2 of 5: 6.5+ fav, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      4,
-      5
-     ],
-     "strict_conditions_text": [
-      "JAX is a 6.5-point favorite",
-      "Primetime game"
-     ],
-     "strict_gap": -22.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -22.0
-     ],
-     "text": "2 of 5: 6.5+ fav, primetime/division. Lean only."
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "Under 38.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 52,
-     "record": "75-69-2",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap",
-      "reverse line move",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "THIN",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER ●● Under 38.5 · 52% · 75-69-2 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2,
-      3,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 80% on Over",
-      "Ticket/money gap 21 pts on Over (80% tickets, 59% money) [15+]",
-      "Reverse line move against Over: total opened 42.5, now 38.5",
-      "Primetime game"
-     ],
-     "strict_gap": 21.0,
-     "strict_rank_key": [
-      4,
-      1,
-      21.0
-     ],
-     "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only."
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "PIT ML +240",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 32,
-     "record": "71-161-1",
-     "lean_names": [
-      "70%+ tickets",
-      "6.5+ fav",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "MONEYLINE",
-     "price": 240,
-     "display": "MONEYLINE ●● PIT ML +240 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, 6.5+ fav, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      4,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 88% on JAX",
-      "JAX is a 6.5-point favorite",
-      "Primetime game"
-     ],
-     "strict_gap": 4.0,
-     "strict_rank_key": [
-      3,
-      0,
-      4.0
-     ],
-     "text": "3 of 5: 70%+ tickets, 6.5+ fav, primetime/division. Lean only."
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Wind 12 mph (Overs blocked)"
-    }
-   ],
-   "weather": {
-    "text": "65-68F, wind 10-12 mph (gusts to 28), 40% precip chance",
-    "source": "Open-Meteo forecast for EverBank Stadium, kickoff +3h, fetched 7:23 PM PT",
-    "overs_blocked": true
-   },
-   "injuries": {
-    "text": "PIT: Jack Sawyer (LB) Questionable; Brandin Echols (CB) Questionable; Rico Dowdle (RB) Questionable | JAX: Brenton Strange (TE) Questionable; Bhayshul Tuten (RB) Questionable; Parker Washington (WR) Questionable; Kaevon Merriweather (S) Questionable; Wyatt Milum (G) Questionable; Cole Van Lanen (OT) Questionable; Caleb Ransaw (S) Questionable; Jalen McLeod (LB) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Money side JAX (avg 59% bets / 78% money). House liability score 99.",
-    "JAX opened -6.5, now -6.5."
-   ],
-   "locked": false,
-   "liability_rank": 6,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 38.5",
-    "price": null,
-    "confidence_pct": 52,
-    "record": "75-69-2",
-    "units": null,
-    "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-    "display": "OVER/UNDER ●● Under 38.5 · 52% · 75-69-2 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-    "provisional": null
-   }
-  },
-  {
-   "id": "2026_14_TEN_DET",
-   "rank": 2,
-   "liability_score": 101.5,
-   "away": "TEN",
-   "home": "DET",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_display": "Sun 12/13 10:00 AM PT",
-   "line": {
-    "spread_fav": "DET",
-    "spread": -9.5,
-    "home_spread": -9.5,
-    "home_spread_price": -110,
-    "away_spread_price": -108,
-    "total": 54.5,
-    "ml_away": 400,
-    "ml_home": -525,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "DET",
-    "spread": -10.5,
-    "home_spread": -10.5,
-    "total": 54.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "DET",
-     "spread_bets": 77,
-     "spread_money": 61,
-     "ml_side": "DET",
-     "ml_bets": 97,
-     "ml_money": 95,
-     "over_bets": 51,
-     "over_money": 42
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "DET",
-     "spread_bets": 78,
-     "spread_money": 96,
-     "ml_side": "DET",
-     "ml_bets": 88,
-     "ml_money": 53,
-     "over_bets": 59,
-     "over_money": 71
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "TEN +9.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 50,
-     "record": "80-81-1",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap",
-      "reverse line move",
-      "6.5+ fav"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "SPREAD",
-     "price": -108,
-     "display": "SPREAD ●● TEN +9.5 · -108 · 50% · 80-81-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, 6.5+ fav. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2,
-      3,
-      4
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 77% on DET",
-      "Ticket/money gap 16 pts on DET (77% tickets, 61% money) [15+]",
-      "Reverse line move against DET: home spread opened -10.5, now -9.5",
-      "DET is a 9.5-point favorite"
-     ],
-     "strict_gap": 16.0,
-     "strict_rank_key": [
-      4,
-      1,
-      16.0
-     ],
-     "text": "4 of 5: 70%+ tickets, money gap, reverse line move, 6.5+ fav. Lean only."
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Over 54.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER · House side: Over 54.5 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "TEN ML +400",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 32,
-     "record": "71-161-1",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move",
-      "6.5+ fav"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": 400,
-     "display": "MONEYLINE ●● TEN ML +400 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, reverse line move, 6.5+ fav. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3,
-      4
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 97% on DET",
-      "Reverse line move against DET: DET price opened -650, now -525",
-      "DET is a 9.5-point favorite"
-     ],
-     "strict_gap": 2.0,
-     "strict_rank_key": [
-      3,
-      0,
-      2.0
-     ],
-     "text": "3 of 5: 70%+ tickets, reverse line move, 6.5+ fav. Lean only."
-    }
-   ],
-   "tags": [
-    {
-     "type": "SHARP MOVE",
-     "reason": "Line moved against the public side. Opened -10.5, now -9.5 (home spread)."
-    }
-   ],
-   "weather": {
-    "text": "Indoor / roof (Ford Field)",
-    "source": "Stadium roof (static)",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "TEN: John Franklin-Myers (DE) Questionable; Chandler Zavala (G) Questionable; Dan Moore Jr. (OT) Questionable; Terrell Burgess (S) Questionable; Truman Jones (DE) Questionable | DET: Tyler Lacy (DT) Questionable; Jahmyr Gibbs (RB) Questionable; Derrick Moore (DE) Questionable; Ennis Rakestraw Jr. (CB) Questionable; Penei Sewell (OT) Out",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Elite exception: DET is top-5, so no fade promotion.",
-    "Money side DET (avg 77.5% bets / 78.5% money). House liability score 101.5.",
-    "DET opened -10.5, now -9.5."
-   ],
-   "locked": false,
-   "liability_rank": 2,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "spread",
-    "market_label": "SPREAD",
-    "dots": "●●",
-    "pick": "TEN +9.5",
-    "price": -108,
-    "confidence_pct": 50,
-    "record": "80-81-1",
-    "units": null,
-    "text": "4 of 5: 70%+ tickets, money gap, reverse line move, 6.5+ fav. Lean only.",
-    "display": "SPREAD ●● TEN +9.5 · -108 · 50% · 80-81-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, 6.5+ fav. Lean only.",
-    "provisional": null
-   }
-  },
-  {
-   "id": "2026_14_LAC_LV",
-   "rank": 3,
-   "liability_score": 96.5,
-   "away": "LAC",
-   "home": "LV",
-   "kickoff_pt": "2026-12-13T13:05:00-08:00",
-   "kickoff_display": "Sun 12/13 1:05 PM PT",
-   "line": {
-    "spread_fav": "LV",
-    "spread": -2.5,
-    "home_spread": -2.5,
-    "home_spread_price": -120,
-    "away_spread_price": -101,
-    "total": 43.5,
-    "ml_away": 130,
-    "ml_home": -154,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "LV",
-    "spread": -3.5,
-    "home_spread": -3.5,
-    "total": 43.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "FULL",
-    "total": "THIN"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "LV",
-     "spread_bets": 76,
-     "spread_money": 65,
-     "ml_side": "LV",
-     "ml_bets": 92,
-     "ml_money": 96,
-     "over_bets": 63,
-     "over_money": 51
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "LV",
-     "spread_bets": 87,
-     "spread_money": 92,
-     "ml_side": "LV",
-     "ml_bets": 87,
-     "ml_money": 95,
-     "over_bets": null,
-     "over_money": null
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "LAC +2.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 50,
-     "record": "80-81-1",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap",
-      "reverse line move",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "SPREAD",
-     "price": -101,
-     "display": "SPREAD ●● LAC +2.5 · -101 · 50% · 80-81-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2,
-      3,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 76% on LV",
-      "Ticket/money gap 11 pts on LV (76% tickets, 65% money)",
-      "Reverse line move against LV: home spread opened -3.5, now -2.5",
-      "Divisional game"
-     ],
-     "strict_gap": 11.0,
-     "strict_rank_key": [
-      4,
-      0,
-      11.0
-     ],
-     "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only."
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "Under 43.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "money gap",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "THIN",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER ●● Under 43.5 · 47% · 100-116 · 2 of 5: money gap, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      2,
-      5
-     ],
-     "strict_conditions_text": [
-      "Ticket/money gap 12 pts on Over (63% tickets, 51% money)",
-      "Divisional game"
-     ],
-     "strict_gap": 12.0,
-     "strict_rank_key": [
-      2,
-      0,
-      12.0
-     ],
-     "text": "2 of 5: money gap, primetime/division. Lean only."
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "LAC ML +130",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 32,
-     "record": "71-161-1",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "MONEYLINE",
-     "price": 130,
-     "display": "MONEYLINE ●● LAC ML +130 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 92% on LV",
-      "Reverse line move against LV: LV price opened -178, now -154",
-      "Divisional game"
-     ],
-     "strict_gap": -4.0,
-     "strict_rank_key": [
-      3,
-      0,
-      -4.0
-     ],
-     "text": "3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only."
-    }
-   ],
-   "tags": [
-    {
-     "type": "SHARP MOVE",
-     "reason": "Line moved against the public side. Opened -3.5, now -2.5 (home spread)."
-    }
-   ],
-   "weather": {
-    "text": "Indoor / roof (Allegiant Stadium)",
-    "source": "Stadium roof (static)",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "LAC: Theo Wease Jr. (WR) Questionable; Derius Davis (WR) Questionable; Daiyan Henley (LB) Questionable; Travis Burke (OT) Questionable; Tre' Harris (WR) Questionable; Kimani Vidal (RB) Doubtful; David Njoku (TE) Questionable; Logan Taylor (G) Questionable; Bud Dupree (LB) Questionable | LV: Maxx Crosby (DE) Questionable; Brock Bowers (TE) Questionable; Darrell Luter Jr. (CB) Questionable; Jermod McCoy (CB) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Money side LV (avg 81.5% bets / 78.5% money). House liability score 96.5.",
-    "LV opened -3.5, now -2.5."
-   ],
-   "locked": false,
-   "liability_rank": 7,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "spread",
-    "market_label": "SPREAD",
-    "dots": "●●",
-    "pick": "LAC +2.5",
-    "price": -101,
-    "confidence_pct": 50,
-    "record": "80-81-1",
-    "units": null,
-    "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-    "display": "SPREAD ●● LAC +2.5 · -101 · 50% · 80-81-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only.",
-    "provisional": null
-   }
-  },
-  {
    "id": "2026_14_CHI_MIA",
-   "rank": 4,
+   "rank": 1,
    "liability_score": 101.0,
    "away": "CHI",
    "home": "MIA",
@@ -748,10 +141,10 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "CHI",
      "spread_bets": 89,
      "spread_money": 83,
@@ -759,10 +152,10 @@
      "ml_bets": 97,
      "ml_money": 90,
      "over_bets": 81,
-     "over_money": 60
+     "over_money": 61
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "CHI",
      "spread_bets": 77,
      "spread_money": 89,
@@ -777,37 +170,57 @@
     {
      "market": "spread",
      "order": 1,
-     "pick": "MIA +15.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 55,
-     "record": "123-98-5",
-     "lean_names": [
-      "70%+ tickets",
-      "6.5+ fav"
-     ],
+     "pick": "House side: MIA +15.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "SPREAD",
-     "price": -110,
-     "display": "SPREAD ●● MIA +15.5 · -110 · 55% · 123-98-5 · 2 of 5: 70%+ tickets, 6.5+ fav. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      4
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 89% on CHI",
-      "CHI is a 15.5-point favorite"
-     ],
-     "strict_gap": 6.0,
-     "strict_rank_key": [
-      2,
-      0,
-      6.0
-     ],
-     "text": "2 of 5: 70%+ tickets, 6.5+ fav. Lean only."
+     "price": null,
+     "display": "SPREAD · House side: MIA +15.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 11,
+        "money": 17
+       },
+       "SportsBettingDime": {
+        "tickets": 11.4,
+        "money": 16.9
+       },
+       "SportsbookReview": {
+        "tickets": 35.6,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 36.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 23.0,
+        "money": 11.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -8.4) but outside the top 6; house side shown."
     },
     {
      "market": "total",
@@ -815,10 +228,9 @@
      "pick": "Under 40.5",
      "dots": "●●",
      "watch_only": false,
-     "confidence_pct": 52,
-     "record": "75-69-2",
+     "confidence_pct": 47,
+     "record": "100-116",
      "lean_names": [
-      "70%+ tickets",
       "money gap",
       "reverse line move"
      ],
@@ -827,25 +239,56 @@
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 40.5 · 52% · 75-69-2 · 3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
+     "display": "OVER/UNDER ●● Under 40.5 · 47% · 100-116 · 2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
-      1,
       2,
       3
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 81% on Over",
-      "Ticket/money gap 21 pts on Over (81% tickets, 60% money) [15+]",
+      "Ticket/money gap 23 pts on Over (69% tickets, 46% money) [15+]",
       "Reverse line move against Over: total opened 43.5, now 40.5"
      ],
-     "strict_gap": 21.0,
+     "strict_gap": 22.8,
      "strict_rank_key": [
-      3,
-      1,
-      21.0
+      22.8,
+      2,
+      0
      ],
-     "text": "3 of 5: 70%+ tickets, money gap, reverse line move. Lean only."
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 81,
+        "money": 61
+       },
+       "SportsBettingDime": {
+        "tickets": 81.0,
+        "money": 59.8
+       },
+       "SportsbookReview": {
+        "tickets": 64.9,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 48.0,
+        "money": 17.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 2,
+     "text": "2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK)."
     },
     {
      "market": "moneyline",
@@ -853,10 +296,11 @@
      "pick": "MIA ML +950",
      "dots": "●●",
      "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
+     "confidence_pct": 32,
+     "record": "71-161-1",
      "lean_names": [
       "70%+ tickets",
+      "money gap",
       "6.5+ fav"
      ],
      "firm": false,
@@ -864,23 +308,53 @@
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
      "price": 950,
-     "display": "MONEYLINE ●● MIA ML +950 · 31% · 68-164 · 2 of 5: 70%+ tickets, 6.5+ fav. Lean only.",
+     "display": "MONEYLINE ●● MIA ML +950 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, 6.5+ fav. Lean only. Public side 95% tickets (avg of AN, SBD, DK) / 70% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
       1,
+      2,
       4
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 97% on CHI",
+      "70%+ tickets: 95% on CHI",
+      "Ticket/money gap 25 pts on CHI (95% tickets, 70% money) [15+]",
       "CHI is a 15.5-point favorite"
      ],
-     "strict_gap": 7.0,
+     "strict_gap": 25.0,
      "strict_rank_key": [
-      2,
-      0,
-      7.0
+      25.0,
+      3,
+      0
      ],
-     "text": "2 of 5: 70%+ tickets, 6.5+ fav. Lean only."
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 3,
+        "money": 10
+       },
+       "SportsBettingDime": {
+        "tickets": 3.1,
+        "money": 10.2
+       },
+       "DraftKings Network": {
+        "tickets": 10.0,
+        "money": 71.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 1,
+     "text": "3 of 5: 70%+ tickets, money gap, 6.5+ fav. Lean only. Public side 95% tickets (avg of AN, SBD, DK) / 70% money (avg of AN, SBD, DK)."
     }
    ],
    "tags": [
@@ -891,12 +365,12 @@
    ],
    "weather": {
     "text": "80-81F, wind 19-20 mph (gusts to 24), 6-31% precip chance",
-    "source": "Open-Meteo forecast for Hard Rock Stadium, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Hard Rock Stadium, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": true
    },
    "injuries": {
     "text": "CHI: Josh Blackwell (CB) Out; D'Andre Swift (RB) Questionable; Colston Loveland (TE) Out | MIA: JuJu Brents (CB) Questionable; Jackson Woodard (LB) Questionable; Dante Trader Jr. (S) Questionable; Zayne Anderson (S) Questionable; Jared Wayne (WR) Questionable; Ollie Gordon II (RB) Questionable; Willie Gay Jr. (LB) Questionable; Austin Jackson (OT) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
     "Money side CHI (avg 83% bets / 86% money). House liability score 101.",
@@ -906,374 +380,23 @@
    "liability_rank": 3,
    "tier": "LEAN",
    "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 40.5",
-    "price": null,
-    "confidence_pct": 52,
-    "record": "75-69-2",
-    "units": null,
-    "text": "3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
-    "display": "OVER/UNDER ●● Under 40.5 · 52% · 75-69-2 · 3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
-    "provisional": null
-   }
-  },
-  {
-   "id": "2026_14_BUF_GB",
-   "rank": 5,
-   "liability_score": 86.0,
-   "away": "BUF",
-   "home": "GB",
-   "kickoff_pt": "2026-12-13T17:20:00-08:00",
-   "kickoff_display": "Sun 12/13 5:20 PM PT",
-   "line": {
-    "spread_fav": "BUF",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "home_spread_price": -105,
-    "away_spread_price": -114,
-    "total": 49.5,
-    "ml_away": -145,
-    "ml_home": 122,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "BUF",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "total": 49.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "BUF",
-     "spread_bets": 69,
-     "spread_money": 77,
-     "ml_side": "BUF",
-     "ml_bets": 89,
-     "ml_money": 77,
-     "over_bets": 68,
-     "over_money": 59
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "BUF",
-     "spread_bets": 65,
-     "spread_money": 73,
-     "ml_side": "GB",
-     "ml_bets": 34,
-     "ml_money": 69,
-     "over_bets": 72,
-     "over_money": 93
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: GB +2.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": null,
-     "display": "SPREAD · House side: GB +2.5 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 49.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER · House side: Under 49.5 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "GB ML +122",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 32,
-     "record": "71-161-1",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap",
-      "primetime/division"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": 122,
-     "display": "MONEYLINE ●● GB ML +122 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 89% on BUF",
-      "Ticket/money gap 12 pts on BUF (89% tickets, 77% money)",
-      "Primetime game"
-     ],
-     "strict_gap": 12.0,
-     "strict_rank_key": [
-      3,
-      0,
-      12.0
-     ],
-     "text": "3 of 5: 70%+ tickets, money gap, primetime/division. Lean only."
-    }
-   ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Weather (Overs blocked)"
-    }
-   ],
-   "weather": {
-    "text": "28-29F, wind 6-7 mph (gusts to 17), 2% precip chance",
-    "source": "Open-Meteo forecast for Lambeau Field, kickoff +3h, fetched 7:23 PM PT",
-    "overs_blocked": true
-   },
-   "injuries": {
-    "text": "BUF: Greg Rousseau (LB) Questionable | GB: Lukas Van Ness (DE) Questionable; Micah Parsons (DE) Questionable; Skyy Moore (WR) Questionable; Matthew Golden (WR) Questionable; Josh Jacobs (RB) Questionable; Christian Watson (WR) Questionable; Aaron Banks (G) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Money side BUF (avg 67% bets / 75% money). House liability score 86.",
-    "BUF opened -2.5, now -2.5."
-   ],
-   "locked": false,
-   "liability_rank": 9,
-   "tier": "LEAN",
-   "best_pick": {
     "market": "moneyline",
     "market_label": "MONEYLINE",
     "dots": "●●",
-    "pick": "GB ML +122",
-    "price": 122,
+    "pick": "MIA ML +950",
+    "price": 950,
     "confidence_pct": 32,
     "record": "71-161-1",
     "units": null,
-    "text": "3 of 5: 70%+ tickets, money gap, primetime/division. Lean only.",
-    "display": "MONEYLINE ●● GB ML +122 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, primetime/division. Lean only.",
-    "provisional": null
-   }
-  },
-  {
-   "id": "2026_14_DEN_NYJ",
-   "rank": 6,
-   "liability_score": 100.5,
-   "away": "DEN",
-   "home": "NYJ",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_display": "Sun 12/13 10:00 AM PT",
-   "line": {
-    "spread_fav": "DEN",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "home_spread_price": -101,
-    "away_spread_price": -119,
-    "total": 43.0,
-    "ml_away": -154,
-    "ml_home": 130,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "DEN",
-    "spread": -3.5,
-    "home_spread": 3.5,
-    "total": 41.0
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "DEN",
-     "spread_bets": 84,
-     "spread_money": 89,
-     "ml_side": "DEN",
-     "ml_bets": 94,
-     "ml_money": 83,
-     "over_bets": 73,
-     "over_money": 68
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "DEN",
-     "spread_bets": 85,
-     "spread_money": 86,
-     "ml_side": "DEN",
-     "ml_bets": 85,
-     "ml_money": 72,
-     "over_bets": 45,
-     "over_money": 11
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "NYJ +2.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 55,
-     "record": "123-98-5",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": -101,
-     "display": "SPREAD ●● NYJ +2.5 · -101 · 55% · 123-98-5 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 84% on DEN",
-      "Reverse line move against DEN: home spread opened +3.5, now +2.5"
-     ],
-     "strict_gap": -5.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -5.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 43 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER · House side: Under 43 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "NYJ ML +130",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 32,
-     "record": "71-161-1",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap",
-      "reverse line move"
-     ],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": 130,
-     "display": "MONEYLINE ●● NYJ ML +130 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 94% on DEN",
-      "Ticket/money gap 11 pts on DEN (94% tickets, 83% money)",
-      "Reverse line move against DEN: DEN price opened -190, now -154"
-     ],
-     "strict_gap": 11.0,
-     "strict_rank_key": [
-      3,
-      0,
-      11.0
-     ],
-     "text": "3 of 5: 70%+ tickets, money gap, reverse line move. Lean only."
-    }
-   ],
-   "tags": [
-    {
-     "type": "SHARP MOVE",
-     "reason": "Line moved against the public side. Opened 3.5, now 2.5 (home spread)."
-    }
-   ],
-   "weather": {
-    "text": "51-53F, wind 5-8 mph (gusts to 15), 0% precip chance",
-    "source": "Open-Meteo forecast for MetLife Stadium, kickoff +3h, fetched 7:23 PM PT",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "NYJ: Jamien Sherwood (LB) Questionable; Malachi Moore (S) Questionable; Harrison Phillips (DT) Questionable; Blake Freeland (OL) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Elite exception: DEN is top-5, so no fade promotion.",
-    "Money side DEN (avg 84.5% bets / 87.5% money). House liability score 100.5.",
-    "DEN opened -3.5, now -2.5."
-   ],
-   "locked": false,
-   "liability_rank": 4,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "moneyline",
-    "market_label": "MONEYLINE",
-    "dots": "●●",
-    "pick": "NYJ ML +130",
-    "price": 130,
-    "confidence_pct": 32,
-    "record": "71-161-1",
-    "units": null,
-    "text": "3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
-    "display": "MONEYLINE ●● NYJ ML +130 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, reverse line move. Lean only.",
+    "text": "3 of 5: 70%+ tickets, money gap, 6.5+ fav. Lean only. Public side 95% tickets (avg of AN, SBD, DK) / 70% money (avg of AN, SBD, DK).",
+    "display": "MONEYLINE ●● MIA ML +950 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, 6.5+ fav. Lean only. Public side 95% tickets (avg of AN, SBD, DK) / 70% money (avg of AN, SBD, DK).",
     "provisional": null
    }
   },
   {
    "id": "2026_14_LAR_SF",
-   "rank": 7,
-   "liability_score": 100.0,
+   "rank": 2,
+   "liability_score": 99.0,
    "away": "LAR",
    "home": "SF",
    "kickoff_pt": "2026-12-13T13:25:00-08:00",
@@ -1301,21 +424,21 @@
     "moneyline": "FULL",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "SF",
-     "spread_bets": 60,
-     "spread_money": 63,
+     "spread_bets": 61,
+     "spread_money": 61,
      "ml_side": "SF",
      "ml_bets": 95,
      "ml_money": 87,
      "over_bets": 71,
-     "over_money": 67
+     "over_money": 68
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "SF",
      "spread_bets": 85,
      "spread_money": 81,
@@ -1342,7 +465,44 @@
      "market_label": "SPREAD",
      "price": null,
      "display": "SPREAD · House side: LAR +5.5 · Watch only",
-     "provisional": false
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 61,
+        "money": 61
+       },
+       "SportsBettingDime": {
+        "tickets": 60.5,
+        "money": 62.8
+       },
+       "SportsbookReview": {
+        "tickets": 62.1,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 62.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 84.0,
+        "money": 81.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
@@ -1353,7 +513,7 @@
      "confidence_pct": 52,
      "record": "75-69-2",
      "lean_names": [
-      "70%+ tickets",
+      "money gap",
       "reverse line move",
       "primetime/division"
      ],
@@ -1362,60 +522,103 @@
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 46.5 · 52% · 75-69-2 · 3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
+     "display": "OVER/UNDER ●● Under 46.5 · 52% · 75-69-2 · 3 of 5: money gap, reverse line move, primetime/division. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
-      1,
+      2,
       3,
       5
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 71% on Over",
+      "Ticket/money gap 22 pts on Over (69% tickets, 46% money) [15+]",
       "Reverse line move against Over: total opened 47.5, now 46.5",
       "Divisional game"
      ],
-     "strict_gap": 4.0,
+     "strict_gap": 22.2,
      "strict_rank_key": [
+      22.2,
       3,
-      0,
-      4.0
+      0
      ],
-     "text": "3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only."
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 71,
+        "money": 68
+       },
+       "SportsBettingDime": {
+        "tickets": 70.8,
+        "money": 67.3
+       },
+       "SportsbookReview": {
+        "tickets": 61.5,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 71.0,
+        "money": 4.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 3,
+     "text": "3 of 5: money gap, reverse line move, primetime/division. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK)."
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "LAR ML +220",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
-     "lean_names": [
-      "70%+ tickets",
-      "primetime/division"
-     ],
+     "pick": "House side: LAR ML +220 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "FULL",
      "market_label": "MONEYLINE",
-     "price": 220,
-     "display": "MONEYLINE ●● LAR ML +220 · 31% · 68-164 · 2 of 5: 70%+ tickets, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 95% on SF",
-      "Divisional game"
-     ],
-     "strict_gap": 8.0,
-     "strict_rank_key": [
-      2,
-      0,
-      8.0
-     ],
-     "text": "2 of 5: 70%+ tickets, primetime/division. Lean only."
+     "price": null,
+     "display": "MONEYLINE · House side: LAR ML +220 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 95,
+        "money": 87
+       },
+       "SportsBettingDime": {
+        "tickets": 95.0,
+        "money": 86.5
+       },
+       "DraftKings Network": {
+        "tickets": 91.0,
+        "money": 83.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap 8.2) but outside the top 6; house side shown."
     }
    ],
    "tags": [
@@ -1426,16 +629,16 @@
    ],
    "weather": {
     "text": "56-57F, wind 3-4 mph (gusts to 6), 0% precip chance",
-    "source": "Open-Meteo forecast for Levi's Stadium, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Levi's Stadium, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": false
    },
    "injuries": {
     "text": "LAR: Kam Curl (S) Questionable; Tutu Atwell (WR) Questionable; Kyren Williams (RB) Questionable; Myles Garrett (DE) Questionable; Omar Speights (LB) Doubtful; Coleman Shelton (C) Questionable | SF: Upton Stout (CB) Questionable; Siran Neal (S) Questionable; Mac Jones (QB) Questionable; Mike Evans (WR) Questionable; Deebo Samuel Sr. (WR) Questionable; Dominick Puni (G) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
     "Elite exception: SF is top-5, so no fade promotion.",
-    "Money side SF (avg 72.5% bets / 72% money). House liability score 100.",
+    "Money side SF (avg 73% bets / 71% money). House liability score 99.",
     "SF opened -3.5, now -5.5."
    ],
    "locked": false,
@@ -1450,107 +653,126 @@
     "confidence_pct": 52,
     "record": "75-69-2",
     "units": null,
-    "text": "3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
-    "display": "OVER/UNDER ●● Under 46.5 · 52% · 75-69-2 · 3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
+    "text": "3 of 5: money gap, reverse line move, primetime/division. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK).",
+    "display": "OVER/UNDER ●● Under 46.5 · 52% · 75-69-2 · 3 of 5: money gap, reverse line move, primetime/division. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, DK) / 46% money (avg of AN, SBD, DK).",
     "provisional": null
    }
   },
   {
-   "id": "2026_14_NO_CAR",
-   "rank": 8,
-   "liability_score": 112.0,
-   "away": "NO",
-   "home": "CAR",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_display": "Sun 12/13 10:00 AM PT",
+   "id": "2026_14_BUF_GB",
+   "rank": 3,
+   "liability_score": 85.0,
+   "away": "BUF",
+   "home": "GB",
+   "kickoff_pt": "2026-12-13T17:20:00-08:00",
+   "kickoff_display": "Sun 12/13 5:20 PM PT",
    "line": {
-    "spread_fav": "CAR",
-    "spread": -5.5,
-    "home_spread": -5.5,
-    "home_spread_price": -110,
-    "away_spread_price": -110,
-    "total": 45.5,
-    "ml_away": 200,
-    "ml_home": -245,
+    "spread_fav": "BUF",
+    "spread": -2.5,
+    "home_spread": 2.5,
+    "home_spread_price": -105,
+    "away_spread_price": -114,
+    "total": 49.5,
+    "ml_away": -145,
+    "ml_home": 122,
     "book": "Consensus (median across books)"
    },
    "open": {
-    "spread_fav": "CAR",
-    "spread": -6.5,
-    "home_spread": -6.5,
-    "total": 45.0
+    "spread_fav": "BUF",
+    "spread": -2.5,
+    "home_spread": 2.5,
+    "total": 49.5
    },
    "data_level": "DISAGREE",
    "market_levels": {
-    "spread": "DISAGREE",
-    "moneyline": "FULL",
+    "spread": "FULL",
+    "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "CAR",
-     "spread_bets": 67,
-     "spread_money": 74,
-     "ml_side": "CAR",
-     "ml_bets": 94,
-     "ml_money": 95,
-     "over_bets": 67,
-     "over_money": 63
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "BUF",
+     "spread_bets": 68,
+     "spread_money": 75,
+     "ml_side": "BUF",
+     "ml_bets": 89,
+     "ml_money": 78,
+     "over_bets": 68,
+     "over_money": 59
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "CAR",
-     "spread_bets": 88,
-     "spread_money": 98,
-     "ml_side": "CAR",
-     "ml_bets": 87,
-     "ml_money": 97,
-     "over_bets": 63,
-     "over_money": 99
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "BUF",
+     "spread_bets": 65,
+     "spread_money": 73,
+     "ml_side": "GB",
+     "ml_bets": 34,
+     "ml_money": 69,
+     "over_bets": 72,
+     "over_money": 93
     }
    },
    "markets": [
     {
      "market": "spread",
      "order": 1,
-     "pick": "NO +5.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 55,
-     "record": "123-98-5",
-     "lean_names": [
-      "reverse line move",
-      "primetime/division"
-     ],
+     "pick": "House side: GB +2.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
-     "level": "DISAGREE",
+     "level": "FULL",
      "market_label": "SPREAD",
-     "price": -110,
-     "display": "SPREAD ●● NO +5.5 · -110 · 55% · 123-98-5 · 2 of 5: reverse line move, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      3,
-      5
-     ],
-     "strict_conditions_text": [
-      "Reverse line move against CAR: home spread opened -6.5, now -5.5",
-      "Divisional game"
-     ],
-     "strict_gap": -7.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -7.0
-     ],
-     "text": "2 of 5: reverse line move, primetime/division. Lean only."
+     "price": null,
+     "display": "SPREAD · House side: GB +2.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 32,
+        "money": 25
+       },
+       "SportsBettingDime": {
+        "tickets": 31.4,
+        "money": 23.2
+       },
+       "SportsbookReview": {
+        "tickets": 37.0,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 37.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 35.0,
+        "money": 27.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "House side: Under 45.5 · Watch only",
+     "pick": "House side: Under 49.5 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -1561,96 +783,148 @@
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER · House side: Under 45.5 · Watch only",
-     "provisional": false
+     "display": "OVER/UNDER · House side: Under 49.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 68,
+        "money": 59
+       },
+       "SportsBettingDime": {
+        "tickets": 67.9,
+        "money": 58.5
+       },
+       "SportsbookReview": {
+        "tickets": 69.5,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 72.0,
+        "money": 93.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "NO ML +200",
+     "pick": "GB ML +122",
      "dots": "●●",
      "watch_only": false,
      "confidence_pct": 32,
      "record": "71-161-1",
      "lean_names": [
       "70%+ tickets",
-      "reverse line move",
+      "money gap",
       "primetime/division"
      ],
      "firm": false,
      "units": null,
-     "level": "FULL",
+     "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 200,
-     "display": "MONEYLINE ●● NO ML +200 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
+     "price": 122,
+     "display": "MONEYLINE ●● GB ML +122 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, primetime/division. Lean only. Public side 81% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
       1,
-      3,
+      2,
       5
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 94% on CAR",
-      "Reverse line move against CAR: CAR price opened -290, now -245",
-      "Divisional game"
+      "70%+ tickets: 81% on BUF",
+      "Ticket/money gap 19 pts on BUF (81% tickets, 62% money) [15+]",
+      "Primetime game"
      ],
-     "strict_gap": -1.0,
+     "strict_gap": 19.3,
      "strict_rank_key": [
+      19.3,
       3,
-      0,
-      -1.0
+      0
      ],
-     "text": "3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only."
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 11,
+        "money": 22
+       },
+       "SportsBettingDime": {
+        "tickets": 10.9,
+        "money": 22.6
+       },
+       "DraftKings Network": {
+        "tickets": 34.0,
+        "money": 69.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 4,
+     "text": "3 of 5: 70%+ tickets, money gap, primetime/division. Lean only. Public side 81% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK)."
     }
    ],
    "tags": [
     {
-     "type": "WATCHLIST",
-     "reason": "Firm on one source only (near miss)"
-    },
-    {
      "type": "CAUTION",
      "reason": "Weather (Overs blocked)"
-    },
-    {
-     "type": "SHARP MOVE",
-     "reason": "Line moved against the public side. Opened -6.5, now -5.5 (home spread)."
     }
    ],
    "weather": {
-    "text": "55-58F, wind 4-5 mph (gusts to 12), 2-53% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Bank of America Stadium, kickoff +3h, fetched 7:23 PM PT",
+    "text": "28-29F, wind 6-7 mph (gusts to 17), 2% precip chance",
+    "source": "Open-Meteo forecast for Lambeau Field, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": true
    },
    "injuries": {
-    "text": "NO: Charlie Smyth (PK) Questionable; David Edwards (G) Questionable; Quincy Riley (CB) Questionable; Martin Emerson Jr. (CB) Questionable; CJ Donaldson (RB) Questionable; Barion Brown (WR) Doubtful; Tyler Shough (QB) Out | CAR: Darren Waller (TE) Questionable; Damien Lewis (G) Questionable; Robert Hunt (G) Questionable; Patrick Jones II (LB) Questionable; Ikem Ekwonu (OT) Out",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "text": "BUF: Greg Rousseau (LB) Questionable | GB: Lukas Van Ness (DE) Questionable; Micah Parsons (DE) Questionable; Skyy Moore (WR) Questionable; Matthew Golden (WR) Questionable; Josh Jacobs (RB) Questionable; Christian Watson (WR) Questionable; Aaron Banks (G) Questionable",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side CAR (avg 77.5% bets / 86% money). House liability score 112.",
-    "CAR opened -6.5, now -5.5."
+    "Money side BUF (avg 66.5% bets / 74% money). House liability score 85.",
+    "BUF opened -2.5, now -2.5."
    ],
    "locked": false,
-   "liability_rank": 1,
+   "liability_rank": 9,
    "tier": "LEAN",
    "best_pick": {
     "market": "moneyline",
     "market_label": "MONEYLINE",
     "dots": "●●",
-    "pick": "NO ML +200",
-    "price": 200,
+    "pick": "GB ML +122",
+    "price": 122,
     "confidence_pct": 32,
     "record": "71-161-1",
     "units": null,
-    "text": "3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
-    "display": "MONEYLINE ●● NO ML +200 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, reverse line move, primetime/division. Lean only.",
+    "text": "3 of 5: 70%+ tickets, money gap, primetime/division. Lean only. Public side 81% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
+    "display": "MONEYLINE ●● GB ML +122 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, money gap, primetime/division. Lean only. Public side 81% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
     "provisional": null
    }
   },
   {
    "id": "2026_14_IND_PHI",
-   "rank": 9,
-   "liability_score": 62.5,
+   "rank": 4,
+   "liability_score": 63.0,
    "away": "IND",
    "home": "PHI",
    "kickoff_pt": "2026-12-13T10:00:00-08:00",
@@ -1678,21 +952,21 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "IND",
      "spread_bets": 31,
-     "spread_money": 56,
+     "spread_money": 55,
      "ml_side": "PHI",
      "ml_bets": 89,
-     "ml_money": 83,
+     "ml_money": 84,
      "over_bets": 79,
-     "over_money": 83
+     "over_money": 84
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "PHI",
      "spread_bets": 71,
      "spread_money": 69,
@@ -1721,93 +995,156 @@
      "level": "DISAGREE",
      "market_label": "SPREAD",
      "price": -110,
-     "display": "SPREAD ●● IND +2.5 · -110 · 55% · 123-98-5 · 2 of 5: money gap, reverse line move. Lean only.",
+     "display": "SPREAD ●● IND +2.5 · -110 · 55% · 123-98-5 · 2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, COV, DK) / 53% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
       2,
       3
      ],
      "strict_conditions_text": [
-      "Ticket/money gap 25 pts on PHI (69% tickets, 44% money) [15+]",
+      "Ticket/money gap 16 pts on PHI (69% tickets, 53% money) [15+]",
       "Reverse line move against PHI: home spread opened -4, now -2.5"
      ],
-     "strict_gap": 25.0,
+     "strict_gap": 16.5,
      "strict_rank_key": [
+      16.5,
       2,
-      1,
-      25.0
+      0
      ],
-     "text": "2 of 5: money gap, reverse line move. Lean only."
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 69,
+        "money": 45
+       },
+       "SportsBettingDime": {
+        "tickets": 68.5,
+        "money": 44.5
+       },
+       "SportsbookReview": {
+        "tickets": 68.9,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 69.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 71.0,
+        "money": 69.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 5,
+     "text": "2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, COV, DK) / 53% money (avg of AN, SBD, DK)."
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 42",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: Under 42 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 42 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 79% on Over",
-      "Reverse line move against Over: total opened 42.5, now 42"
-     ],
-     "strict_gap": -4.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -4.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "display": "OVER/UNDER · House side: Under 42 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 79,
+        "money": 84
+       },
+       "SportsBettingDime": {
+        "tickets": 78.7,
+        "money": 83.4
+       },
+       "SportsbookReview": {
+        "tickets": 70.7,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 80.0,
+        "money": 71.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -2.4) but outside the top 6; house side shown."
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "IND ML +118",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: IND ML +118 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 118,
-     "display": "MONEYLINE ●● IND ML +118 · 31% · 68-164 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 89% on PHI",
-      "Reverse line move against PHI: PHI price opened -210, now -139"
-     ],
-     "strict_gap": 6.0,
-     "strict_rank_key": [
-      2,
-      0,
-      6.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "price": null,
+     "display": "MONEYLINE · House side: IND ML +118 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 89,
+        "money": 84
+       },
+       "SportsBettingDime": {
+        "tickets": 88.9,
+        "money": 83.3
+       },
+       "DraftKings Network": {
+        "tickets": 79.0,
+        "money": 72.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap 5.8) but outside the top 6; house side shown."
     }
    ],
    "tags": [
@@ -1818,15 +1155,15 @@
    ],
    "weather": {
     "text": "54-55F, wind 8-10 mph (gusts to 21), 0-1% precip chance",
-    "source": "Open-Meteo forecast for Lincoln Financial Field, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Lincoln Financial Field, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": false
    },
    "injuries": {
     "text": "IND: Will Mallory (TE) Questionable; Arden Key (DE) Questionable; Seth McGowan (RB) Questionable | PHI: Byron Young (DT) Questionable; Quinyon Mitchell (CB) Questionable; Jihaad Campbell (LB) Questionable; Riq Woolen (CB) Questionable; Jeremiah Trotter Jr. (LB) Questionable; Kenny Moore II (CB) Questionable; Jalyx Hunt (LB) Questionable; Drew Kendall (C) Questionable; Jordan Mailata (OT) Questionable; Kelee Ringo (CB) Questionable; Elijah Moore (WR) Questionable; DeVonta Smith (WR) Questionable; Dallas Goedert (TE) Questionable; Jonathan Jones (CB) Questionable; Marcus Epps (S) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side PHI (avg 70% bets / 56.5% money). House liability score 62.5.",
+    "Money side PHI (avg 70% bets / 57% money). House liability score 63.",
     "PHI opened -4, now -2.5."
    ],
    "locked": false,
@@ -1841,15 +1178,1439 @@
     "confidence_pct": 55,
     "record": "123-98-5",
     "units": null,
-    "text": "2 of 5: money gap, reverse line move. Lean only.",
-    "display": "SPREAD ●● IND +2.5 · -110 · 55% · 123-98-5 · 2 of 5: money gap, reverse line move. Lean only.",
+    "text": "2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, COV, DK) / 53% money (avg of AN, SBD, DK).",
+    "display": "SPREAD ●● IND +2.5 · -110 · 55% · 123-98-5 · 2 of 5: money gap, reverse line move. Lean only. Public side 69% tickets (avg of AN, SBD, SBR, COV, DK) / 53% money (avg of AN, SBD, DK).",
     "provisional": null
    }
   },
   {
-   "id": "2026_14_KC_CIN",
+   "id": "2026_14_MIN_NE",
+   "rank": 5,
+   "liability_score": 59.5,
+   "away": "MIN",
+   "home": "NE",
+   "kickoff_pt": "2026-12-10T17:15:00-08:00",
+   "kickoff_display": "Thu 12/10 5:15 PM PT",
+   "line": {
+    "spread_fav": "MIN",
+    "spread": -4.5,
+    "home_spread": 4.5,
+    "home_spread_price": -105,
+    "away_spread_price": -115,
+    "total": 39.5,
+    "ml_away": -235,
+    "ml_home": 195,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "MIN",
+    "spread": -6.0,
+    "home_spread": 6.0,
+    "total": 39.0
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "DISAGREE",
+    "moneyline": "DISAGREE",
+    "total": "DISAGREE"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "MIN",
+     "spread_bets": 61,
+     "spread_money": 62,
+     "ml_side": "MIN",
+     "ml_bets": 85,
+     "ml_money": 86,
+     "over_bets": 74,
+     "over_money": 75
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "NE",
+     "spread_bets": 68,
+     "spread_money": 65,
+     "ml_side": "NE",
+     "ml_bets": 65,
+     "ml_money": 70,
+     "over_bets": 70,
+     "over_money": 54
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "MIN -4.5",
+     "dots": "●●",
+     "watch_only": false,
+     "confidence_pct": 55,
+     "record": "123-98-5",
+     "lean_names": [
+      "money gap",
+      "primetime/division"
+     ],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "SPREAD",
+     "price": -115,
+     "display": "SPREAD ●● MIN -4.5 · -115 · 55% · 123-98-5 · 2 of 5: money gap, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, VI, DK) / 46% money (avg of AN, SBD, DK).",
+     "pick_type": "Strict fade",
+     "strict_conditions": [
+      2,
+      5
+     ],
+     "strict_conditions_text": [
+      "Ticket/money gap 13 pts on NE (60% tickets, 46% money)",
+      "Primetime game"
+     ],
+     "strict_gap": 13.3,
+     "strict_rank_key": [
+      13.3,
+      2,
+      0
+     ],
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "VegasInsider",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 39,
+        "money": 38
+       },
+       "SportsBettingDime": {
+        "tickets": 39.5,
+        "money": 35.6
+       },
+       "SportsbookReview": {
+        "tickets": 55.4,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 55.0,
+        "money": null
+       },
+       "VegasInsider": {
+        "tickets": 100.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 68.0,
+        "money": 65.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "strict_rank": 6,
+     "text": "2 of 5: money gap, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, VI, DK) / 46% money (avg of AN, SBD, DK)."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 39.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Under 39.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "VegasInsider",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 74,
+        "money": 75
+       },
+       "SportsBettingDime": {
+        "tickets": 74.5,
+        "money": 74.8
+       },
+       "SportsbookReview": {
+        "tickets": 58.0,
+        "money": null
+       },
+       "VegasInsider": {
+        "tickets": 100.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 70.0,
+        "money": 54.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap 7.4) but outside the top 6; house side shown."
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: NE ML +195 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: NE ML +195 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 15,
+        "money": 14
+       },
+       "SportsBettingDime": {
+        "tickets": 14.6,
+        "money": 13.3
+       },
+       "DraftKings Network": {
+        "tickets": 65.0,
+        "money": 70.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
+    }
+   ],
+   "tags": [
+    {
+     "type": "CAUTION",
+     "reason": "Weather (Overs blocked)"
+    }
+   ],
+   "weather": {
+    "text": "38-39F, wind 4-5 mph (gusts to 11), 2-3% precip chance",
+    "source": "Open-Meteo forecast for Gillette Stadium, kickoff +3h, fetched 7:33 PM PT",
+    "overs_blocked": true
+   },
+   "injuries": {
+    "text": "MIN: Isaiah Rodgers (CB) Out; Blake Cashman (LB) Questionable; Myles Price (WR) Out; Andrew Van Ginkel (LB) Out | NE: Drake Maye (QB) Out",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Money side NE (avg 53.5% bets / 51.5% money). House liability score 59.5.",
+    "MIN opened -6, now -4.5."
+   ],
+   "locked": false,
+   "liability_rank": 14,
+   "tier": "LEAN",
+   "best_pick": {
+    "market": "spread",
+    "market_label": "SPREAD",
+    "dots": "●●",
+    "pick": "MIN -4.5",
+    "price": -115,
+    "confidence_pct": 55,
+    "record": "123-98-5",
+    "units": null,
+    "text": "2 of 5: money gap, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, VI, DK) / 46% money (avg of AN, SBD, DK).",
+    "display": "SPREAD ●● MIN -4.5 · -115 · 55% · 123-98-5 · 2 of 5: money gap, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, VI, DK) / 46% money (avg of AN, SBD, DK).",
+    "provisional": null
+   }
+  },
+  {
+   "id": "2026_14_NO_CAR",
+   "rank": 6,
+   "liability_score": 111.0,
+   "away": "NO",
+   "home": "CAR",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_display": "Sun 12/13 10:00 AM PT",
+   "line": {
+    "spread_fav": "CAR",
+    "spread": -5.5,
+    "home_spread": -5.5,
+    "home_spread_price": -110,
+    "away_spread_price": -110,
+    "total": 45.5,
+    "ml_away": 200,
+    "ml_home": -245,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "CAR",
+    "spread": -6.5,
+    "home_spread": -6.5,
+    "total": 45.0
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "DISAGREE",
+    "moneyline": "FULL",
+    "total": "DISAGREE"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "CAR",
+     "spread_bets": 67,
+     "spread_money": 72,
+     "ml_side": "CAR",
+     "ml_bets": 94,
+     "ml_money": 95,
+     "over_bets": 67,
+     "over_money": 64
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "CAR",
+     "spread_bets": 88,
+     "spread_money": 98,
+     "ml_side": "CAR",
+     "ml_bets": 87,
+     "ml_money": 97,
+     "over_bets": 63,
+     "over_money": 99
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: NO +5.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "SPREAD",
+     "price": null,
+     "display": "SPREAD · House side: NO +5.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 67,
+        "money": 72
+       },
+       "SportsBettingDime": {
+        "tickets": 66.8,
+        "money": 74.2
+       },
+       "SportsbookReview": {
+        "tickets": 68.1,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 68.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 88.0,
+        "money": 98.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap -9.8) but outside the top 6; house side shown."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 45.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Under 45.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "VegasInsider",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 67,
+        "money": 64
+       },
+       "SportsBettingDime": {
+        "tickets": 66.6,
+        "money": 63.3
+       },
+       "SportsbookReview": {
+        "tickets": 68.8,
+        "money": null
+       },
+       "VegasInsider": {
+        "tickets": 100.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 63.0,
+        "money": 99.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -2.3) but outside the top 6; house side shown."
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: NO ML +200 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "FULL",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: NO ML +200 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 94,
+        "money": 95
+       },
+       "SportsBettingDime": {
+        "tickets": 94.4,
+        "money": 95.1
+       },
+       "DraftKings Network": {
+        "tickets": 87.0,
+        "money": 97.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap -3.9) but outside the top 6; house side shown."
+    }
+   ],
+   "tags": [
+    {
+     "type": "WATCHLIST",
+     "reason": "Firm on one source only (near miss)"
+    },
+    {
+     "type": "CAUTION",
+     "reason": "Weather (Overs blocked)"
+    }
+   ],
+   "weather": {
+    "text": "55-58F, wind 4-5 mph (gusts to 12), 2-53% precip chance, rain/storms in forecast",
+    "source": "Open-Meteo forecast for Bank of America Stadium, kickoff +3h, fetched 7:33 PM PT",
+    "overs_blocked": true
+   },
+   "injuries": {
+    "text": "NO: Charlie Smyth (PK) Questionable; David Edwards (G) Questionable; Quincy Riley (CB) Questionable; Martin Emerson Jr. (CB) Questionable; CJ Donaldson (RB) Questionable; Barion Brown (WR) Doubtful; Tyler Shough (QB) Out | CAR: Darren Waller (TE) Questionable; Damien Lewis (G) Questionable; Robert Hunt (G) Questionable; Patrick Jones II (LB) Questionable; Ikem Ekwonu (OT) Out",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Money side CAR (avg 77.5% bets / 85% money). House liability score 111.",
+    "CAR opened -6.5, now -5.5."
+   ],
+   "locked": false,
+   "liability_rank": 1,
+   "tier": "WATCH",
+   "best_pick": null
+  },
+  {
+   "id": "2026_14_TEN_DET",
+   "rank": 7,
+   "liability_score": 104.0,
+   "away": "TEN",
+   "home": "DET",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_display": "Sun 12/13 10:00 AM PT",
+   "line": {
+    "spread_fav": "DET",
+    "spread": -9.5,
+    "home_spread": -9.5,
+    "home_spread_price": -110,
+    "away_spread_price": -108,
+    "total": 54.5,
+    "ml_away": 400,
+    "ml_home": -525,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "DET",
+    "spread": -10.5,
+    "home_spread": -10.5,
+    "total": 54.5
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "DISAGREE",
+    "moneyline": "DISAGREE",
+    "total": "DISAGREE"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "DET",
+     "spread_bets": 77,
+     "spread_money": 66,
+     "ml_side": "DET",
+     "ml_bets": 97,
+     "ml_money": 95,
+     "over_bets": 51,
+     "over_money": 43
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "DET",
+     "spread_bets": 78,
+     "spread_money": 96,
+     "ml_side": "DET",
+     "ml_bets": 88,
+     "ml_money": 53,
+     "over_bets": 59,
+     "over_money": 71
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: TEN +9.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "SPREAD",
+     "price": null,
+     "display": "SPREAD · House side: TEN +9.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 77,
+        "money": 66
+       },
+       "SportsBettingDime": {
+        "tickets": 77.1,
+        "money": 61.1
+       },
+       "SportsbookReview": {
+        "tickets": 61.4,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 61.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 78.0,
+        "money": 96.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap -3.5) but outside the top 6; house side shown."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 54.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Under 54.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 51,
+        "money": 43
+       },
+       "SportsBettingDime": {
+        "tickets": 50.8,
+        "money": 42.5
+       },
+       "SportsbookReview": {
+        "tickets": 59.9,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 59.0,
+        "money": 71.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: TEN ML +400 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: TEN ML +400 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 97,
+        "money": 95
+       },
+       "SportsBettingDime": {
+        "tickets": 97.2,
+        "money": 95.1
+       },
+       "DraftKings Network": {
+        "tickets": 88.0,
+        "money": 53.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (4 of 5, money gap 13.1) but outside the top 6; house side shown."
+    }
+   ],
+   "tags": [],
+   "weather": {
+    "text": "Indoor / roof (Ford Field)",
+    "source": "Stadium roof (static)",
+    "overs_blocked": false
+   },
+   "injuries": {
+    "text": "TEN: John Franklin-Myers (DE) Questionable; Chandler Zavala (G) Questionable; Dan Moore Jr. (OT) Questionable; Terrell Burgess (S) Questionable; Truman Jones (DE) Questionable | DET: Tyler Lacy (DT) Questionable; Jahmyr Gibbs (RB) Questionable; Derrick Moore (DE) Questionable; Ennis Rakestraw Jr. (CB) Questionable; Penei Sewell (OT) Out",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Elite exception: DET is top-5, so no fade promotion.",
+    "Money side DET (avg 77.5% bets / 81% money). House liability score 104.",
+    "DET opened -10.5, now -9.5."
+   ],
+   "locked": false,
+   "liability_rank": 2,
+   "tier": "WATCH",
+   "best_pick": null
+  },
+  {
+   "id": "2026_14_DEN_NYJ",
+   "rank": 8,
+   "liability_score": 100.5,
+   "away": "DEN",
+   "home": "NYJ",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_display": "Sun 12/13 10:00 AM PT",
+   "line": {
+    "spread_fav": "DEN",
+    "spread": -2.5,
+    "home_spread": 2.5,
+    "home_spread_price": -101,
+    "away_spread_price": -119,
+    "total": 43.0,
+    "ml_away": -154,
+    "ml_home": 130,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "DEN",
+    "spread": -3.5,
+    "home_spread": 3.5,
+    "total": 41.0
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "FULL",
+    "moneyline": "DISAGREE",
+    "total": "DISAGREE"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "DEN",
+     "spread_bets": 84,
+     "spread_money": 89,
+     "ml_side": "DEN",
+     "ml_bets": 94,
+     "ml_money": 84,
+     "over_bets": 73,
+     "over_money": 68
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "DEN",
+     "spread_bets": 85,
+     "spread_money": 86,
+     "ml_side": "DEN",
+     "ml_bets": 85,
+     "ml_money": 72,
+     "over_bets": 45,
+     "over_money": 11
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: NYJ +2.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "FULL",
+     "market_label": "SPREAD",
+     "price": null,
+     "display": "SPREAD · House side: NYJ +2.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 16,
+        "money": 11
+       },
+       "SportsBettingDime": {
+        "tickets": 16.0,
+        "money": 11.1
+       },
+       "SportsbookReview": {
+        "tickets": 29.6,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 30.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 15.0,
+        "money": 14.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -9.3) but outside the top 6; house side shown."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Over 43 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Over 43 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 73,
+        "money": 68
+       },
+       "SportsBettingDime": {
+        "tickets": 73.3,
+        "money": 68.4
+       },
+       "SportsbookReview": {
+        "tickets": 55.4,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 45.0,
+        "money": 11.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: NYJ ML +130 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: NYJ ML +130 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 6,
+        "money": 16
+       },
+       "SportsBettingDime": {
+        "tickets": 6.0,
+        "money": 17.3
+       },
+       "DraftKings Network": {
+        "tickets": 15.0,
+        "money": 28.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap 11.4) but outside the top 6; house side shown."
+    }
+   ],
+   "tags": [],
+   "weather": {
+    "text": "51-53F, wind 5-8 mph (gusts to 15), 0% precip chance",
+    "source": "Open-Meteo forecast for MetLife Stadium, kickoff +3h, fetched 7:33 PM PT",
+    "overs_blocked": false
+   },
+   "injuries": {
+    "text": "NYJ: Jamien Sherwood (LB) Questionable; Malachi Moore (S) Questionable; Harrison Phillips (DT) Questionable; Blake Freeland (OL) Questionable",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Elite exception: DEN is top-5, so no fade promotion.",
+    "Money side DEN (avg 84.5% bets / 87.5% money). House liability score 100.5.",
+    "DEN opened -3.5, now -2.5."
+   ],
+   "locked": false,
+   "liability_rank": 4,
+   "tier": "WATCH",
+   "best_pick": null
+  },
+  {
+   "id": "2026_14_PIT_JAX",
+   "rank": 9,
+   "liability_score": 99.0,
+   "away": "PIT",
+   "home": "JAX",
+   "kickoff_pt": "2026-12-14T17:15:00-08:00",
+   "kickoff_display": "Mon 12/14 5:15 PM PT",
+   "line": {
+    "spread_fav": "JAX",
+    "spread": -6.5,
+    "home_spread": -6.5,
+    "home_spread_price": -112,
+    "away_spread_price": -107,
+    "total": 38.5,
+    "ml_away": 240,
+    "ml_home": -300,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "JAX",
+    "spread": -6.5,
+    "home_spread": -6.5,
+    "total": 42.5
+   },
+   "data_level": "THIN",
+   "market_levels": {
+    "spread": "FULL",
+    "moneyline": "FULL",
+    "total": "THIN"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · THIN",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "JAX",
+     "spread_bets": 58,
+     "spread_money": 80,
+     "ml_side": "JAX",
+     "ml_bets": 88,
+     "ml_money": 84,
+     "over_bets": 80,
+     "over_money": 59
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "JAX",
+     "spread_bets": 60,
+     "spread_money": 76,
+     "ml_side": "JAX",
+     "ml_bets": 88,
+     "ml_money": 93,
+     "over_bets": null,
+     "over_money": null
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: PIT +6.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "FULL",
+     "market_label": "SPREAD",
+     "price": null,
+     "display": "SPREAD · House side: PIT +6.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 58,
+        "money": 80
+       },
+       "SportsBettingDime": {
+        "tickets": 57.8,
+        "money": 80.1
+       },
+       "SportsbookReview": {
+        "tickets": 62.4,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 62.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 60.0,
+        "money": 76.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -18.7) but outside the top 6; house side shown."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 38.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "THIN",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Under 38.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 80,
+        "money": 59
+       },
+       "SportsBettingDime": {
+        "tickets": 80.1,
+        "money": 58.9
+       },
+       "SportsbookReview": {
+        "tickets": 54.7,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 71.0,
+        "money": 100.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap -1.1) but outside the top 6; house side shown."
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: PIT ML +240 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "FULL",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: PIT ML +240 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 88,
+        "money": 84
+       },
+       "SportsBettingDime": {
+        "tickets": 88.5,
+        "money": 83.9
+       },
+       "DraftKings Network": {
+        "tickets": 88.0,
+        "money": 93.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap 1.2) but outside the top 6; house side shown."
+    }
+   ],
+   "tags": [
+    {
+     "type": "CAUTION",
+     "reason": "Wind 12 mph (Overs blocked)"
+    }
+   ],
+   "weather": {
+    "text": "65-68F, wind 10-12 mph (gusts to 28), 40% precip chance",
+    "source": "Open-Meteo forecast for EverBank Stadium, kickoff +3h, fetched 7:33 PM PT",
+    "overs_blocked": true
+   },
+   "injuries": {
+    "text": "PIT: Jack Sawyer (LB) Questionable; Brandin Echols (CB) Questionable; Rico Dowdle (RB) Questionable | JAX: Brenton Strange (TE) Questionable; Bhayshul Tuten (RB) Questionable; Parker Washington (WR) Questionable; Kaevon Merriweather (S) Questionable; Wyatt Milum (G) Questionable; Cole Van Lanen (OT) Questionable; Caleb Ransaw (S) Questionable; Jalen McLeod (LB) Questionable",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Money side JAX (avg 59% bets / 78% money). House liability score 99.",
+    "JAX opened -6.5, now -6.5."
+   ],
+   "locked": false,
+   "liability_rank": 6,
+   "tier": "WATCH",
+   "best_pick": null
+  },
+  {
+   "id": "2026_14_LAC_LV",
    "rank": 10,
-   "liability_score": 87.5,
+   "liability_score": 97.0,
+   "away": "LAC",
+   "home": "LV",
+   "kickoff_pt": "2026-12-13T13:05:00-08:00",
+   "kickoff_display": "Sun 12/13 1:05 PM PT",
+   "line": {
+    "spread_fav": "LV",
+    "spread": -2.5,
+    "home_spread": -2.5,
+    "home_spread_price": -120,
+    "away_spread_price": -101,
+    "total": 43.5,
+    "ml_away": 130,
+    "ml_home": -154,
+    "book": "Consensus (median across books)"
+   },
+   "open": {
+    "spread_fav": "LV",
+    "spread": -3.5,
+    "home_spread": -3.5,
+    "total": 43.5
+   },
+   "data_level": "DISAGREE",
+   "market_levels": {
+    "spread": "DISAGREE",
+    "moneyline": "FULL",
+    "total": "THIN"
+   },
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
+   "splits": {
+    "Action Network": {
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "LV",
+     "spread_bets": 75,
+     "spread_money": 66,
+     "ml_side": "LV",
+     "ml_bets": 92,
+     "ml_money": 96,
+     "over_bets": 63,
+     "over_money": 52
+    },
+    "WiseGuy": {
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "LV",
+     "spread_bets": 87,
+     "spread_money": 92,
+     "ml_side": "LV",
+     "ml_bets": 87,
+     "ml_money": 95,
+     "over_bets": null,
+     "over_money": null
+    }
+   },
+   "markets": [
+    {
+     "market": "spread",
+     "order": 1,
+     "pick": "House side: LAC +2.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "DISAGREE",
+     "market_label": "SPREAD",
+     "price": null,
+     "display": "SPREAD · House side: LAC +2.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 75,
+        "money": 66
+       },
+       "SportsBettingDime": {
+        "tickets": 75.6,
+        "money": 65.2
+       },
+       "SportsbookReview": {
+        "tickets": 81.5,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 82.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 87.0,
+        "money": 92.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap 5.8) but outside the top 6; house side shown."
+    },
+    {
+     "market": "total",
+     "order": 2,
+     "pick": "House side: Under 43.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "THIN",
+     "market_label": "OVER/UNDER",
+     "price": null,
+     "display": "OVER/UNDER · House side: Under 43.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 63,
+        "money": 52
+       },
+       "SportsBettingDime": {
+        "tickets": 63.1,
+        "money": 50.6
+       },
+       "SportsbookReview": {
+        "tickets": 54.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 90.0,
+        "money": 100.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
+    },
+    {
+     "market": "moneyline",
+     "order": 3,
+     "pick": "House side: LAC ML +130 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
+     "firm": false,
+     "units": null,
+     "level": "FULL",
+     "market_label": "MONEYLINE",
+     "price": null,
+     "display": "MONEYLINE · House side: LAC ML +130 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 92,
+        "money": 96
+       },
+       "SportsBettingDime": {
+        "tickets": 91.9,
+        "money": 95.9
+       },
+       "DraftKings Network": {
+        "tickets": 87.0,
+        "money": 95.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap -5.3) but outside the top 6; house side shown."
+    }
+   ],
+   "tags": [],
+   "weather": {
+    "text": "Indoor / roof (Allegiant Stadium)",
+    "source": "Stadium roof (static)",
+    "overs_blocked": false
+   },
+   "injuries": {
+    "text": "LAC: Theo Wease Jr. (WR) Questionable; Derius Davis (WR) Questionable; Daiyan Henley (LB) Questionable; Travis Burke (OT) Questionable; Tre' Harris (WR) Questionable; Kimani Vidal (RB) Doubtful; David Njoku (TE) Questionable; Logan Taylor (G) Questionable; Bud Dupree (LB) Questionable | LV: Maxx Crosby (DE) Questionable; Brock Bowers (TE) Questionable; Darrell Luter Jr. (CB) Questionable; Jermod McCoy (CB) Questionable",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
+   },
+   "notes": [
+    "Money side LV (avg 81% bets / 79% money). House liability score 97.",
+    "LV opened -3.5, now -2.5."
+   ],
+   "locked": false,
+   "liability_rank": 7,
+   "tier": "WATCH",
+   "best_pick": null
+  },
+  {
+   "id": "2026_14_KC_CIN",
+   "rank": 11,
+   "liability_score": 88.0,
    "away": "KC",
    "home": "CIN",
    "kickoff_pt": "2026-12-13T10:00:00-08:00",
@@ -1877,21 +2638,21 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "KC",
      "spread_bets": 64,
-     "spread_money": 75,
+     "spread_money": 76,
      "ml_side": "KC",
      "ml_bets": 83,
      "ml_money": 61,
      "over_bets": 70,
-     "over_money": 77
+     "over_money": 78
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "KC",
      "spread_bets": 77,
      "spread_money": 84,
@@ -1918,77 +2679,137 @@
      "market_label": "SPREAD",
      "price": null,
      "display": "SPREAD · House side: CIN +2.5 · Watch only",
-     "provisional": false
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 36,
+        "money": 24
+       },
+       "SportsBettingDime": {
+        "tickets": 36.3,
+        "money": 24.6
+       },
+       "SportsbookReview": {
+        "tickets": 44.9,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 45.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 23.0,
+        "money": 16.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 46.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: Under 46.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 46.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 70% on Over",
-      "Reverse line move against Over: total opened 49.5, now 46.5"
-     ],
-     "strict_gap": -7.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -7.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "display": "OVER/UNDER · House side: Under 46.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 70,
+        "money": 78
+       },
+       "SportsBettingDime": {
+        "tickets": 69.8,
+        "money": 77.5
+       },
+       "SportsbookReview": {
+        "tickets": 54.6,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 59.0,
+        "money": 34.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "CIN ML +124",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
-     "lean_names": [
-      "70%+ tickets",
-      "money gap"
-     ],
+     "pick": "House side: CIN ML +124 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 124,
-     "display": "MONEYLINE ●● CIN ML +124 · 31% · 68-164 · 2 of 5: 70%+ tickets, money gap. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      2
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 83% on KC",
-      "Ticket/money gap 22 pts on KC (83% tickets, 61% money) [15+]"
-     ],
-     "strict_gap": 22.0,
-     "strict_rank_key": [
-      2,
-      1,
-      22.0
-     ],
-     "text": "2 of 5: 70%+ tickets, money gap. Lean only."
+     "price": null,
+     "display": "MONEYLINE · House side: CIN ML +124 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 17,
+        "money": 39
+       },
+       "SportsBettingDime": {
+        "tickets": 17.4,
+        "money": 39.4
+       },
+       "DraftKings Network": {
+        "tickets": 33.0,
+        "money": 15.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     }
    ],
    "tags": [
@@ -1999,37 +2820,25 @@
    ],
    "weather": {
     "text": "46F, wind 4-7 mph (gusts to 30), 76-84% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Paycor Stadium, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Paycor Stadium, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": true
    },
    "injuries": {
     "text": "KC: Jaylon Moore (OT) Questionable; Omarr Norman-Lott (DT) Questionable; Joshua Ezeudu (G) Questionable | CIN: Tee Higgins (WR) Questionable; Joe Burrow (QB) Questionable; Demetrius Knight Jr. (LB) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side KC (avg 70.5% bets / 79.5% money). House liability score 87.5.",
+    "Money side KC (avg 70.5% bets / 80% money). House liability score 88.",
     "KC opened +1.5, now -2.5."
    ],
    "locked": false,
    "liability_rank": 8,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "moneyline",
-    "market_label": "MONEYLINE",
-    "dots": "●●",
-    "pick": "CIN ML +124",
-    "price": 124,
-    "confidence_pct": 31,
-    "record": "68-164",
-    "units": null,
-    "text": "2 of 5: 70%+ tickets, money gap. Lean only.",
-    "display": "MONEYLINE ●● CIN ML +124 · 31% · 68-164 · 2 of 5: 70%+ tickets, money gap. Lean only.",
-    "provisional": null
-   }
+   "tier": "WATCH",
+   "best_pick": null
   },
   {
    "id": "2026_14_NYG_SEA",
-   "rank": 11,
+   "rank": 12,
    "liability_score": 84.0,
    "away": "NYG",
    "home": "SEA",
@@ -2037,12 +2846,12 @@
    "kickoff_display": "Sun 12/13 1:25 PM PT",
    "line": {
     "spread_fav": "SEA",
-    "spread": -7.5,
-    "home_spread": -7.5,
-    "home_spread_price": -103,
-    "away_spread_price": -116,
+    "spread": -6.5,
+    "home_spread": -6.5,
+    "home_spread_price": -125,
+    "away_spread_price": -101,
     "total": 40.5,
-    "ml_away": 280,
+    "ml_away": 275,
     "ml_home": -350,
     "book": "Consensus (median across books)"
    },
@@ -2058,10 +2867,10 @@
     "moneyline": "DISAGREE",
     "total": "THIN"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "SEA",
      "spread_bets": 51,
      "spread_money": 70,
@@ -2069,10 +2878,10 @@
      "ml_bets": 92,
      "ml_money": 87,
      "over_bets": 81,
-     "over_money": 79
+     "over_money": 80
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "SEA",
      "spread_bets": 73,
      "spread_money": 66,
@@ -2087,7 +2896,7 @@
     {
      "market": "spread",
      "order": 1,
-     "pick": "House side: NYG +7.5 · Watch only",
+     "pick": "House side: NYG +6.5 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -2098,78 +2907,145 @@
      "level": "DISAGREE",
      "market_label": "SPREAD",
      "price": null,
-     "display": "SPREAD · House side: NYG +7.5 · Watch only",
-     "provisional": false
+     "display": "SPREAD · House side: NYG +6.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "VegasInsider",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 51,
+        "money": 70
+       },
+       "SportsBettingDime": {
+        "tickets": 51.1,
+        "money": 69.8
+       },
+       "SportsbookReview": {
+        "tickets": 46.0,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 46.0,
+        "money": null
+       },
+       "VegasInsider": {
+        "tickets": 0.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 73.0,
+        "money": 66.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 40.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: Under 40.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "THIN",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 40.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 81% on Over",
-      "Reverse line move against Over: total opened 42.5, now 40.5"
-     ],
-     "strict_gap": 2.0,
-     "strict_rank_key": [
-      2,
-      0,
-      2.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "display": "OVER/UNDER · House side: Under 40.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 81,
+        "money": 80
+       },
+       "SportsBettingDime": {
+        "tickets": 80.9,
+        "money": 79.5
+       },
+       "SportsbookReview": {
+        "tickets": 61.3,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 90.0,
+        "money": 100.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -8.2) but outside the top 6; house side shown."
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "NYG ML +280",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
-     "lean_names": [
-      "70%+ tickets",
-      "6.5+ fav"
-     ],
+     "pick": "House side: NYG ML +275 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 280,
-     "display": "MONEYLINE ●● NYG ML +280 · 31% · 68-164 · 2 of 5: 70%+ tickets, 6.5+ fav. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      4
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 92% on SEA",
-      "SEA is a 7.5-point favorite"
-     ],
-     "strict_gap": 5.0,
-     "strict_rank_key": [
-      2,
-      0,
-      5.0
-     ],
-     "text": "2 of 5: 70%+ tickets, 6.5+ fav. Lean only."
+     "price": null,
+     "display": "MONEYLINE · House side: NYG ML +275 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 92,
+        "money": 87
+       },
+       "SportsBettingDime": {
+        "tickets": 92.3,
+        "money": 87.1
+       },
+       "DraftKings Network": {
+        "tickets": 79.0,
+        "money": 56.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (3 of 5, money gap 11.1) but outside the top 6; house side shown."
     }
    ],
    "tags": [
@@ -2184,37 +3060,25 @@
    ],
    "weather": {
     "text": "43-44F, wind 8-10 mph (gusts to 26), 41% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Lumen Field, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": true
    },
    "injuries": {
     "text": "NYG: Jermaine Eluemunor (OT) Questionable; Abdul Carter (LB) Questionable; Malik Nabers (WR) Questionable; Cam Skattebo (RB) Questionable; Tavierre Thomas (S) Questionable; Francis Mauigoa (OT) Questionable; Colton Hood (CB) Questionable | SEA: Ernest Jones IV (LB) Questionable; Irv Charles (WR) Questionable; Emanuel Wilson (RB) Questionable; Nehemiah Pritchett (CB) Questionable; Quenton Nelson (G) Questionable; Patrick O'Connell (LB) Questionable; Abraham Lucas (OT) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
     "Money side SEA (avg 62% bets / 68% money). House liability score 84.",
-    "SEA opened -7, now -7.5."
+    "SEA opened -7, now -6.5."
    ],
    "locked": false,
    "liability_rank": 10,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "moneyline",
-    "market_label": "MONEYLINE",
-    "dots": "●●",
-    "pick": "NYG ML +280",
-    "price": 280,
-    "confidence_pct": 31,
-    "record": "68-164",
-    "units": null,
-    "text": "2 of 5: 70%+ tickets, 6.5+ fav. Lean only.",
-    "display": "MONEYLINE ●● NYG ML +280 · 31% · 68-164 · 2 of 5: 70%+ tickets, 6.5+ fav. Lean only.",
-    "provisional": null
-   }
+   "tier": "WATCH",
+   "best_pick": null
   },
   {
    "id": "2026_14_ATL_CLE",
-   "rank": 12,
+   "rank": 13,
    "liability_score": 74.5,
    "away": "ATL",
    "home": "CLE",
@@ -2243,21 +3107,21 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "CLE",
-     "spread_bets": 68,
+     "spread_bets": 69,
      "spread_money": 79,
      "ml_side": "CLE",
-     "ml_bets": 88,
+     "ml_bets": 89,
      "ml_money": 84,
      "over_bets": 78,
      "over_money": 78
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "CLE",
      "spread_bets": 65,
      "spread_money": 58,
@@ -2284,42 +3148,98 @@
      "market_label": "SPREAD",
      "price": null,
      "display": "SPREAD · House side: ATL +3.5 · Watch only",
-     "provisional": false
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "VegasInsider",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 69,
+        "money": 79
+       },
+       "SportsBettingDime": {
+        "tickets": 68.5,
+        "money": 78.6
+       },
+       "SportsbookReview": {
+        "tickets": 68.0,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 68.0,
+        "money": null
+       },
+       "VegasInsider": {
+        "tickets": 50.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 65.0,
+        "money": 58.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 35.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: Under 35.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 35.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 78% on Over",
-      "Reverse line move against Over: total opened 40.5, now 35.5"
-     ],
-     "strict_gap": 0.0,
-     "strict_rank_key": [
-      2,
-      0,
-      0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "display": "OVER/UNDER · House side: Under 35.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 78,
+        "money": 78
+       },
+       "SportsBettingDime": {
+        "tickets": 78.2,
+        "money": 78.4
+       },
+       "SportsbookReview": {
+        "tickets": 50,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 65.0,
+        "money": 67.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "moneyline",
@@ -2336,7 +3256,35 @@
      "market_label": "MONEYLINE",
      "price": null,
      "display": "MONEYLINE · House side: ATL ML +150 · Watch only",
-     "provisional": false
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 89,
+        "money": 84
+       },
+       "SportsBettingDime": {
+        "tickets": 88.5,
+        "money": 84.1
+       },
+       "DraftKings Network": {
+        "tickets": 86.0,
+        "money": 65.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap 10.1) but outside the top 6; house side shown."
     }
    ],
    "tags": [
@@ -2347,240 +3295,249 @@
    ],
    "weather": {
     "text": "46-47F, wind 9-12 mph (gusts to 25), 56-73% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for Huntington Bank Field, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for Huntington Bank Field, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": true
    },
    "injuries": {
     "text": "ATL: Beaux Collins (WR) Questionable; Zachariah Branch (WR) Questionable; Jahan Dotson (WR) Questionable; DeMarcco Hellams (S) Questionable; Gervon Dexter Sr. (DT) Questionable; LaCale London (DE) Questionable; Sydney Brown (S) Questionable; Kyle Pitts Sr. (TE) Questionable; Billy Bowman Jr. (CB) Questionable | CLE: Quincy Williams (LB) Questionable; Mason Graham (DT) Questionable; Malachi Corley (WR) Questionable; Tytus Howard (OT) Questionable; Jerry Jeudy (WR) Questionable; Mike Hall Jr. (DT) Questionable; Elgton Jenkins (C) Questionable; KC Concepcion (WR) Questionable; Denzel Boston (WR) Questionable; Harold Fannin Jr. (TE) Questionable; Quinshon Judkins (RB) Questionable; Derek Barnett (DE) Questionable; Toriano Pride Jr. (CB) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side CLE (avg 66.5% bets / 68.5% money). House liability score 74.5.",
+    "Money side CLE (avg 67% bets / 68.5% money). House liability score 74.5.",
     "CLE opened -1.5, now -3.5."
    ],
    "locked": false,
    "liability_rank": 11,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 35.5",
-    "price": null,
-    "confidence_pct": 47,
-    "record": "100-116",
-    "units": null,
-    "text": "2 of 5: 70%+ tickets, reverse line move. Lean only.",
-    "display": "OVER/UNDER ●● Under 35.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-    "provisional": null
-   }
+   "tier": "WATCH",
+   "best_pick": null
   },
   {
-   "id": "2026_14_MIN_NE",
-   "rank": 13,
-   "liability_score": 58.5,
-   "away": "MIN",
-   "home": "NE",
-   "kickoff_pt": "2026-12-10T17:15:00-08:00",
-   "kickoff_display": "Thu 12/10 5:15 PM PT",
+   "id": "2026_14_HOU_WAS",
+   "rank": 14,
+   "liability_score": 68.0,
+   "away": "HOU",
+   "home": "WAS",
+   "kickoff_pt": "2026-12-13T10:00:00-08:00",
+   "kickoff_display": "Sun 12/13 10:00 AM PT",
    "line": {
-    "spread_fav": "MIN",
-    "spread": -4.5,
-    "home_spread": 4.5,
-    "home_spread_price": -105,
-    "away_spread_price": -115,
-    "total": 39.5,
-    "ml_away": -235,
-    "ml_home": 195,
+    "spread_fav": "HOU",
+    "spread": -3.5,
+    "home_spread": 3.5,
+    "home_spread_price": -125,
+    "away_spread_price": -101,
+    "total": 44.5,
+    "ml_away": -164,
+    "ml_home": 138,
     "book": "Consensus (median across books)"
    },
    "open": {
-    "spread_fav": "MIN",
-    "spread": -6.0,
-    "home_spread": 6.0,
-    "total": 39.0
+    "spread_fav": "HOU",
+    "spread": -2.5,
+    "home_spread": 2.5,
+    "total": 44.5
    },
    "data_level": "DISAGREE",
    "market_levels": {
-    "spread": "DISAGREE",
+    "spread": "FULL",
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "MIN",
-     "spread_bets": 60,
-     "spread_money": 64,
-     "ml_side": "MIN",
-     "ml_bets": 85,
-     "ml_money": 87,
-     "over_bets": 74,
-     "over_money": 75
+     "fetched_at": "2026-12-09T19:33:31-08:00",
+     "spread_side": "HOU",
+     "spread_bets": 61,
+     "spread_money": 62,
+     "ml_side": "HOU",
+     "ml_bets": 82,
+     "ml_money": 78,
+     "over_bets": 70,
+     "over_money": 63
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "NE",
-     "spread_bets": 68,
-     "spread_money": 65,
-     "ml_side": "NE",
-     "ml_bets": 64,
-     "ml_money": 70,
-     "over_bets": 70,
-     "over_money": 54
+     "fetched_at": "2026-12-09T19:24:33-08:00",
+     "spread_side": "HOU",
+     "spread_bets": 60,
+     "spread_money": 68,
+     "ml_side": "HOU",
+     "ml_bets": 70,
+     "ml_money": 53,
+     "over_bets": 31,
+     "over_money": 63
     }
    },
    "markets": [
     {
      "market": "spread",
      "order": 1,
-     "pick": "NE +4.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 55,
-     "record": "123-98-5",
-     "lean_names": [
-      "reverse line move",
-      "primetime/division"
-     ],
+     "pick": "House side: WAS +3.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
-     "level": "DISAGREE",
+     "level": "FULL",
      "market_label": "SPREAD",
-     "price": -105,
-     "display": "SPREAD ●● NE +4.5 · -105 · 55% · 123-98-5 · 2 of 5: reverse line move, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      3,
-      5
-     ],
-     "strict_conditions_text": [
-      "Reverse line move against MIN: home spread opened +6, now +4.5",
-      "Primetime game"
-     ],
-     "strict_gap": -4.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -4.0
-     ],
-     "text": "2 of 5: reverse line move, primetime/division. Lean only."
+     "price": null,
+     "display": "SPREAD · House side: WAS +3.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 39,
+        "money": 38
+       },
+       "SportsBettingDime": {
+        "tickets": 39.2,
+        "money": 37.1
+       },
+       "SportsbookReview": {
+        "tickets": 39.1,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 39.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 40.0,
+        "money": 32.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 39.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "primetime/division"
-     ],
+     "pick": "House side: Under 44.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 39.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 74% on Over",
-      "Primetime game"
-     ],
-     "strict_gap": -1.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -1.0
-     ],
-     "text": "2 of 5: 70%+ tickets, primetime/division. Lean only."
+     "display": "OVER/UNDER · House side: Under 44.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 70,
+        "money": 63
+       },
+       "SportsBettingDime": {
+        "tickets": 69.5,
+        "money": 62.4
+       },
+       "SportsbookReview": {
+        "tickets": 59.5,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 31.0,
+        "money": 63.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "NE ML +195",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 31,
-     "record": "68-164",
-     "lean_names": [
-      "70%+ tickets",
-      "primetime/division"
-     ],
+     "pick": "House side: WAS ML +138 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 195,
-     "display": "MONEYLINE ●● NE ML +195 · 31% · 68-164 · 2 of 5: 70%+ tickets, primetime/division. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      5
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 85% on MIN",
-      "Primetime game"
-     ],
-     "strict_gap": -2.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -2.0
-     ],
-     "text": "2 of 5: 70%+ tickets, primetime/division. Lean only."
+     "price": null,
+     "display": "MONEYLINE · House side: WAS ML +138 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 18,
+        "money": 22
+       },
+       "SportsBettingDime": {
+        "tickets": 18.3,
+        "money": 22.3
+       },
+       "DraftKings Network": {
+        "tickets": 30.0,
+        "money": 47.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     }
    ],
-   "tags": [
-    {
-     "type": "CAUTION",
-     "reason": "Weather (Overs blocked)"
-    },
-    {
-     "type": "SHARP MOVE",
-     "reason": "Line moved against the public side. Opened 6.0, now 4.5 (home spread)."
-    }
-   ],
+   "tags": [],
    "weather": {
-    "text": "38-39F, wind 4-5 mph (gusts to 11), 2-3% precip chance",
-    "source": "Open-Meteo forecast for Gillette Stadium, kickoff +3h, fetched 7:23 PM PT",
-    "overs_blocked": true
+    "text": "54-57F, wind 8-10 mph (gusts to 21), 0-1% precip chance",
+    "source": "Open-Meteo forecast for Northwest Stadium, kickoff +3h, fetched 7:33 PM PT",
+    "overs_blocked": false
    },
    "injuries": {
-    "text": "MIN: Isaiah Rodgers (CB) Out; Blake Cashman (LB) Questionable; Myles Price (WR) Out; Andrew Van Ginkel (LB) Out | NE: Drake Maye (QB) Out",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "text": "HOU: Aireontae Ersery (OT) Doubtful; Nikko Remigio (WR) Questionable; Danielle Hunter (DE) Questionable; Tank Dell (WR) Questionable; Kayshon Boutte (WR) Questionable; Trent Brown (OT) Questionable; Jake Hansen (LB) Questionable | WAS: Amik Robertson (CB) Questionable; Frankie Luvu (LB) Questionable; Luke McCaffrey (WR) Questionable; Lucas Patrick (G) Questionable; Jordan Magee (LB) Questionable; Sam Cosmi (G) Questionable; Antonio Williams (WR) Out; Jayden Daniels (QB) Questionable",
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side NE (avg 54% bets / 50.5% money). House liability score 58.5.",
-    "MIN opened -6, now -4.5."
+    "Money side HOU (avg 60.5% bets / 65% money). House liability score 68.",
+    "HOU opened -2.5, now -3.5."
    ],
    "locked": false,
-   "liability_rank": 15,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 39.5",
-    "price": null,
-    "confidence_pct": 47,
-    "record": "100-116",
-    "units": null,
-    "text": "2 of 5: 70%+ tickets, primetime/division. Lean only.",
-    "display": "OVER/UNDER ●● Under 39.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, primetime/division. Lean only.",
-    "provisional": null
-   }
+   "liability_rank": 12,
+   "tier": "WATCH",
+   "best_pick": null
   },
   {
    "id": "2026_14_TB_BAL",
-   "rank": 14,
+   "rank": 15,
    "liability_score": 59.5,
    "away": "TB",
    "home": "BAL",
@@ -2609,12 +3566,12 @@
     "moneyline": "DISAGREE",
     "total": "DISAGREE"
    },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
+   "sources_line": "Action Network 7:33 PM · WiseGuy 7:24 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
+     "fetched_at": "2026-12-09T19:33:31-08:00",
      "spread_side": "TB",
-     "spread_bets": 59,
+     "spread_bets": 58,
      "spread_money": 59,
      "ml_side": "BAL",
      "ml_bets": 61,
@@ -2623,7 +3580,7 @@
      "over_money": 76
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
+     "fetched_at": "2026-12-09T19:24:33-08:00",
      "spread_side": "TB",
      "spread_bets": 53,
      "spread_money": 54,
@@ -2650,47 +3607,99 @@
      "market_label": "SPREAD",
      "price": null,
      "display": "SPREAD · House side: BAL -2.5 · Watch only",
-     "provisional": false
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "Covers",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 42,
+        "money": 41
+       },
+       "SportsBettingDime": {
+        "tickets": 41.2,
+        "money": 40.6
+       },
+       "SportsbookReview": {
+        "tickets": 54.8,
+        "money": null
+       },
+       "Covers": {
+        "tickets": 55.0,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 47.0,
+        "money": 46.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     },
     {
      "market": "total",
      "order": 2,
-     "pick": "Under 43.5",
-     "dots": "●●",
-     "watch_only": false,
-     "confidence_pct": 47,
-     "record": "100-116",
-     "lean_names": [
-      "70%+ tickets",
-      "reverse line move"
-     ],
+     "pick": "House side: Under 43.5 · Watch only",
+     "dots": null,
+     "watch_only": true,
+     "confidence_pct": null,
+     "record": null,
+     "lean_names": [],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 43.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-     "pick_type": "Strict fade",
-     "strict_conditions": [
-      1,
-      3
-     ],
-     "strict_conditions_text": [
-      "70%+ tickets: 71% on Over",
-      "Reverse line move against Over: total opened 44, now 43.5"
-     ],
-     "strict_gap": -5.0,
-     "strict_rank_key": [
-      2,
-      0,
-      -5.0
-     ],
-     "text": "2 of 5: 70%+ tickets, reverse line move. Lean only."
+     "display": "OVER/UNDER · House side: Under 43.5 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "SportsbookReview",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 71,
+        "money": 76
+       },
+       "SportsBettingDime": {
+        "tickets": 71.3,
+        "money": 76.2
+       },
+       "SportsbookReview": {
+        "tickets": 59.3,
+        "money": null
+       },
+       "DraftKings Network": {
+        "tickets": 83.0,
+        "money": 96.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     },
+     "qualified_not_shown": "Qualified (2 of 5, money gap -11.6) but outside the top 6; house side shown."
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "House side: TB ML +115 · Watch only",
+     "pick": "House side: BAL ML -136 · Watch only",
      "dots": null,
      "watch_only": true,
      "confidence_pct": null,
@@ -2701,166 +3710,53 @@
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
      "price": null,
-     "display": "MONEYLINE · House side: TB ML +115 · Watch only",
-     "provisional": false
+     "display": "MONEYLINE · House side: BAL ML -136 · Watch only",
+     "provisional": false,
+     "sources": {
+      "tickets": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "money": [
+       "Action Network",
+       "SportsBettingDime",
+       "DraftKings Network"
+      ],
+      "values": {
+       "Action Network": {
+        "tickets": 61,
+        "money": 52
+       },
+       "SportsBettingDime": {
+        "tickets": 61.4,
+        "money": 52.3
+       },
+       "DraftKings Network": {
+        "tickets": 42.0,
+        "money": 20.0
+       }
+      },
+      "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
+     }
     }
    ],
    "tags": [],
    "weather": {
     "text": "55-56F, wind 7-9 mph (gusts to 17), 0-1% precip chance",
-    "source": "Open-Meteo forecast for M&T Bank Stadium, kickoff +3h, fetched 7:23 PM PT",
+    "source": "Open-Meteo forecast for M&T Bank Stadium, kickoff +3h, fetched 7:33 PM PT",
     "overs_blocked": false
    },
    "injuries": {
     "text": "TB: Calijah Kancey (DT) Questionable; Cody Mauch (G) Questionable; Chris Godwin Jr. (WR) Questionable; Antoine Winfield Jr. (S) Questionable | BAL: Nnamdi Madubuike (DT) Questionable; Jaylinn Hawkins (S) Questionable; Trey Hendrickson (LB) Questionable; Rashod Bateman (WR) Questionable; Olaivavega Ioane (G) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
+    "source": "ESPN injuries, fetched 7:33 PM PT"
    },
    "notes": [
-    "Money side TB (avg 56% bets / 56.5% money). House liability score 59.5.",
+    "Money side TB (avg 55.5% bets / 56.5% money). House liability score 59.5.",
     "BAL opened -1.5, now -2.5."
    ],
    "locked": false,
-   "liability_rank": 14,
-   "tier": "LEAN",
-   "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
-    "dots": "●●",
-    "pick": "Under 43.5",
-    "price": null,
-    "confidence_pct": 47,
-    "record": "100-116",
-    "units": null,
-    "text": "2 of 5: 70%+ tickets, reverse line move. Lean only.",
-    "display": "OVER/UNDER ●● Under 43.5 · 47% · 100-116 · 2 of 5: 70%+ tickets, reverse line move. Lean only.",
-    "provisional": null
-   }
-  },
-  {
-   "id": "2026_14_HOU_WAS",
-   "rank": 15,
-   "liability_score": 68.5,
-   "away": "HOU",
-   "home": "WAS",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_display": "Sun 12/13 10:00 AM PT",
-   "line": {
-    "spread_fav": "HOU",
-    "spread": -3.5,
-    "home_spread": 3.5,
-    "home_spread_price": -125,
-    "away_spread_price": -101,
-    "total": 44.5,
-    "ml_away": -164,
-    "ml_home": 138,
-    "book": "Consensus (median across books)"
-   },
-   "open": {
-    "spread_fav": "HOU",
-    "spread": -2.5,
-    "home_spread": 2.5,
-    "total": 44.5
-   },
-   "data_level": "DISAGREE",
-   "market_levels": {
-    "spread": "FULL",
-    "moneyline": "DISAGREE",
-    "total": "DISAGREE"
-   },
-   "sources_line": "Action Network 7:23 PM · WiseGuy 7:19 PM · DISAGREE",
-   "splits": {
-    "Action Network": {
-     "fetched_at": "2026-12-09T19:23:38-08:00",
-     "spread_side": "HOU",
-     "spread_bets": 61,
-     "spread_money": 63,
-     "ml_side": "HOU",
-     "ml_bets": 82,
-     "ml_money": 78,
-     "over_bets": 69,
-     "over_money": 62
-    },
-    "WiseGuy": {
-     "fetched_at": "2026-12-09T19:19:30-08:00",
-     "spread_side": "HOU",
-     "spread_bets": 60,
-     "spread_money": 68,
-     "ml_side": "HOU",
-     "ml_bets": 70,
-     "ml_money": 53,
-     "over_bets": 31,
-     "over_money": 63
-    }
-   },
-   "markets": [
-    {
-     "market": "spread",
-     "order": 1,
-     "pick": "House side: WAS +3.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "FULL",
-     "market_label": "SPREAD",
-     "price": null,
-     "display": "SPREAD · House side: WAS +3.5 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "total",
-     "order": 2,
-     "pick": "House side: Under 44.5 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "OVER/UNDER",
-     "price": null,
-     "display": "OVER/UNDER · House side: Under 44.5 · Watch only",
-     "provisional": false
-    },
-    {
-     "market": "moneyline",
-     "order": 3,
-     "pick": "House side: WAS ML +138 · Watch only",
-     "dots": null,
-     "watch_only": true,
-     "confidence_pct": null,
-     "record": null,
-     "lean_names": [],
-     "firm": false,
-     "units": null,
-     "level": "DISAGREE",
-     "market_label": "MONEYLINE",
-     "price": null,
-     "display": "MONEYLINE · House side: WAS ML +138 · Watch only",
-     "provisional": false
-    }
-   ],
-   "tags": [],
-   "weather": {
-    "text": "54-57F, wind 8-10 mph (gusts to 21), 0-1% precip chance",
-    "source": "Open-Meteo forecast for Northwest Stadium, kickoff +3h, fetched 7:23 PM PT",
-    "overs_blocked": false
-   },
-   "injuries": {
-    "text": "HOU: Aireontae Ersery (OT) Doubtful; Nikko Remigio (WR) Questionable; Danielle Hunter (DE) Questionable; Tank Dell (WR) Questionable; Kayshon Boutte (WR) Questionable; Trent Brown (OT) Questionable; Jake Hansen (LB) Questionable | WAS: Amik Robertson (CB) Questionable; Frankie Luvu (LB) Questionable; Luke McCaffrey (WR) Questionable; Lucas Patrick (G) Questionable; Jordan Magee (LB) Questionable; Sam Cosmi (G) Questionable; Antonio Williams (WR) Out; Jayden Daniels (QB) Questionable",
-    "source": "ESPN injuries, fetched 7:23 PM PT"
-   },
-   "notes": [
-    "Money side HOU (avg 60.5% bets / 65.5% money). House liability score 68.5.",
-    "HOU opened -2.5, now -3.5."
-   ],
-   "locked": false,
-   "liability_rank": 12,
+   "liability_rank": 15,
    "tier": "WATCH",
    "best_pick": null
   }
@@ -2874,10 +3770,10 @@
    "4": "The public side is a 6.5+ point favorite (spread and moneyline only)",
    "5": "Primetime (Mon, Thu, or 5 PM PT or later) or divisional game"
   },
-  "ranking": "Conditions met, then 15+ gap, then gap size.",
-  "splits": "Strict filter uses real betting splits only: Action Network (SportsBettingDime mirrors it and is dropped). SportsbookReview, Covers and VegasInsider show picks, not splits. DraftKings Network, then WiseGuy, fill in only when no site covers a market.",
+  "ranking": "Money gap (tickets % minus money %) first, then conditions met. Top 6 shown.",
+  "splits": "Site codes: AN Action Network, SBD SportsBettingDime, SBR SportsbookReview, COV Covers, VI VegasInsider, DK DraftKings Network. Tickets % = equal-weight average of every site that reports a % for that market: Action Network, SportsBettingDime (mirrors Action Network, kept on purpose), SportsbookReview consensus pick %, Covers contest pick % (spread only), VegasInsider handicapper pick share (only a few games, 1-2 picks each), DraftKings Network. Money % = average of Action Network, SportsBettingDime and DraftKings Network. WiseGuy mirrors DraftKings and is only a stand-in. SportsbookReview, Covers and VegasInsider are pick shares, not bets. Lines = median across SBR, SBD and AN books plus the OddsPortal moneyline average; Sports Insights is blocked (login).",
   "dots": "●● = qualifies (2+ conditions). No ●●● firm tier: no strict tier beat break-even in the 2023-25 backtest.",
-  "records": "Record and % on each pick = strict backtest on Action Network splits (the only complete 2023-25 history among the named sites), 2023-25 regular season, by market and by 2 vs 3+ conditions. Spreads and totals at -110, moneylines at real odds.",
+  "records": "Record and % on each pick = strict backtest on Action Network splits only (the only complete 2023-25 history among the named sites), by market and by 2 vs 3+ conditions. The multi-site average used live has no history, so these records are reference only and are NOT a record of this exact method.",
   "backtest": "2023-25, Action Network splits: spread 203-179-6 (+5.6u), total 175-185-2 (-25.9u), moneyline 139-325-1 (-25.2u). Not significant. DraftKings splits: spread 206-194-7, total 127-115-2, moneyline 75-190.",
   "house_logic": "Watch only rows show the house side: the side opposite the majority money.",
   "firm_timing": "A firm play is firm only on boards generated within 12 hours of kickoff. Earlier it shows ●●● with PROVISIONAL. Once a game kicks off its picks are locked to the last board before kickoff; no picks are added or changed after kickoff."
@@ -2890,407 +3786,413 @@
  "strict_picks": [
   {
    "rank": 1,
-   "matchup": "PIT @ JAX",
-   "market": "total",
-   "pick": "Under 38.5",
-   "conditions_met": 4,
+   "matchup": "CHI @ MIA",
+   "market": "moneyline",
+   "pick": "MIA ML +950",
+   "conditions_met": 3,
    "conditions_text": [
-    "70%+ tickets: 80% on Over",
-    "Ticket/money gap 21 pts on Over (80% tickets, 59% money) [15+]",
-    "Reverse line move against Over: total opened 42.5, now 38.5",
-    "Primetime game"
+    "70%+ tickets: 95% on CHI",
+    "Ticket/money gap 25 pts on CHI (95% tickets, 70% money) [15+]",
+    "CHI is a 15.5-point favorite"
    ],
-   "gap": 21.0,
-   "public": "80% tickets / 59% money on Over"
+   "gap": 25.0,
+   "public": "95% tickets / 70% money on CHI",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 3,
+     "money": 10
+    },
+    "SportsBettingDime": {
+     "tickets": 3.1,
+     "money": 10.2
+    },
+    "DraftKings Network": {
+     "tickets": 10.0,
+     "money": 71.0
+    }
+   }
   },
   {
    "rank": 2,
-   "matchup": "TEN @ DET",
-   "market": "spread",
-   "pick": "TEN +9.5",
-   "conditions_met": 4,
-   "conditions_text": [
-    "70%+ tickets: 77% on DET",
-    "Ticket/money gap 16 pts on DET (77% tickets, 61% money) [15+]",
-    "Reverse line move against DET: home spread opened -10.5, now -9.5",
-    "DET is a 9.5-point favorite"
-   ],
-   "gap": 16.0,
-   "public": "77% tickets / 61% money on DET"
-  },
-  {
-   "rank": 3,
-   "matchup": "LAC @ LV",
-   "market": "spread",
-   "pick": "LAC +2.5",
-   "conditions_met": 4,
-   "conditions_text": [
-    "70%+ tickets: 76% on LV",
-    "Ticket/money gap 11 pts on LV (76% tickets, 65% money)",
-    "Reverse line move against LV: home spread opened -3.5, now -2.5",
-    "Divisional game"
-   ],
-   "gap": 11.0,
-   "public": "76% tickets / 65% money on LV"
-  },
-  {
-   "rank": 4,
    "matchup": "CHI @ MIA",
    "market": "total",
    "pick": "Under 40.5",
-   "conditions_met": 3,
+   "conditions_met": 2,
    "conditions_text": [
-    "70%+ tickets: 81% on Over",
-    "Ticket/money gap 21 pts on Over (81% tickets, 60% money) [15+]",
+    "Ticket/money gap 23 pts on Over (69% tickets, 46% money) [15+]",
     "Reverse line move against Over: total opened 43.5, now 40.5"
    ],
-   "gap": 21.0,
-   "public": "81% tickets / 60% money on Over"
+   "gap": 22.8,
+   "public": "69% tickets / 46% money on Over",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "SportsbookReview",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 81,
+     "money": 61
+    },
+    "SportsBettingDime": {
+     "tickets": 81.0,
+     "money": 59.8
+    },
+    "SportsbookReview": {
+     "tickets": 64.9,
+     "money": null
+    },
+    "DraftKings Network": {
+     "tickets": 48.0,
+     "money": 17.0
+    }
+   }
   },
   {
-   "rank": 5,
+   "rank": 3,
+   "matchup": "LAR @ SF",
+   "market": "total",
+   "pick": "Under 46.5",
+   "conditions_met": 3,
+   "conditions_text": [
+    "Ticket/money gap 22 pts on Over (69% tickets, 46% money) [15+]",
+    "Reverse line move against Over: total opened 47.5, now 46.5",
+    "Divisional game"
+   ],
+   "gap": 22.2,
+   "public": "69% tickets / 46% money on Over",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "SportsbookReview",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 71,
+     "money": 68
+    },
+    "SportsBettingDime": {
+     "tickets": 70.8,
+     "money": 67.3
+    },
+    "SportsbookReview": {
+     "tickets": 61.5,
+     "money": null
+    },
+    "DraftKings Network": {
+     "tickets": 71.0,
+     "money": 4.0
+    }
+   }
+  },
+  {
+   "rank": 4,
    "matchup": "BUF @ GB",
    "market": "moneyline",
    "pick": "GB ML +122",
    "conditions_met": 3,
    "conditions_text": [
-    "70%+ tickets: 89% on BUF",
-    "Ticket/money gap 12 pts on BUF (89% tickets, 77% money)",
+    "70%+ tickets: 81% on BUF",
+    "Ticket/money gap 19 pts on BUF (81% tickets, 62% money) [15+]",
     "Primetime game"
    ],
-   "gap": 12.0,
-   "public": "89% tickets / 77% money on BUF"
-  },
-  {
-   "rank": 6,
-   "matchup": "DEN @ NYJ",
-   "market": "moneyline",
-   "pick": "NYJ ML +130",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 94% on DEN",
-    "Ticket/money gap 11 pts on DEN (94% tickets, 83% money)",
-    "Reverse line move against DEN: DEN price opened -190, now -154"
+   "gap": 19.3,
+   "public": "81% tickets / 62% money on BUF",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
    ],
-   "gap": 11.0,
-   "public": "94% tickets / 83% money on DEN"
-  },
-  {
-   "rank": 7,
-   "matchup": "LAR @ SF",
-   "market": "total",
-   "pick": "Under 46.5",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 71% on Over",
-    "Reverse line move against Over: total opened 47.5, now 46.5",
-    "Divisional game"
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
    ],
-   "gap": 4.0,
-   "public": "71% tickets / 67% money on Over"
+   "site_values": {
+    "Action Network": {
+     "tickets": 11,
+     "money": 22
+    },
+    "SportsBettingDime": {
+     "tickets": 10.9,
+     "money": 22.6
+    },
+    "DraftKings Network": {
+     "tickets": 34.0,
+     "money": 69.0
+    }
+   }
   },
   {
-   "rank": 8,
-   "matchup": "PIT @ JAX",
-   "market": "moneyline",
-   "pick": "PIT ML +240",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 88% on JAX",
-    "JAX is a 6.5-point favorite",
-    "Primetime game"
-   ],
-   "gap": 4.0,
-   "public": "88% tickets / 84% money on JAX"
-  },
-  {
-   "rank": 9,
-   "matchup": "TEN @ DET",
-   "market": "moneyline",
-   "pick": "TEN ML +400",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 97% on DET",
-    "Reverse line move against DET: DET price opened -650, now -525",
-    "DET is a 9.5-point favorite"
-   ],
-   "gap": 2.0,
-   "public": "97% tickets / 95% money on DET"
-  },
-  {
-   "rank": 10,
-   "matchup": "NO @ CAR",
-   "market": "moneyline",
-   "pick": "NO ML +200",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 94% on CAR",
-    "Reverse line move against CAR: CAR price opened -290, now -245",
-    "Divisional game"
-   ],
-   "gap": -1.0,
-   "public": "94% tickets / 95% money on CAR"
-  },
-  {
-   "rank": 11,
-   "matchup": "LAC @ LV",
-   "market": "moneyline",
-   "pick": "LAC ML +130",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 92% on LV",
-    "Reverse line move against LV: LV price opened -178, now -154",
-    "Divisional game"
-   ],
-   "gap": -4.0,
-   "public": "92% tickets / 96% money on LV"
-  },
-  {
-   "rank": 12,
+   "rank": 5,
    "matchup": "IND @ PHI",
    "market": "spread",
    "pick": "IND +2.5",
    "conditions_met": 2,
    "conditions_text": [
-    "Ticket/money gap 25 pts on PHI (69% tickets, 44% money) [15+]",
+    "Ticket/money gap 16 pts on PHI (69% tickets, 53% money) [15+]",
     "Reverse line move against PHI: home spread opened -4, now -2.5"
    ],
-   "gap": 25.0,
-   "public": "69% tickets / 44% money on PHI"
+   "gap": 16.5,
+   "public": "69% tickets / 53% money on PHI",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "SportsbookReview",
+    "Covers",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 69,
+     "money": 45
+    },
+    "SportsBettingDime": {
+     "tickets": 68.5,
+     "money": 44.5
+    },
+    "SportsbookReview": {
+     "tickets": 68.9,
+     "money": null
+    },
+    "Covers": {
+     "tickets": 69.0,
+     "money": null
+    },
+    "DraftKings Network": {
+     "tickets": 71.0,
+     "money": 69.0
+    }
+   }
   },
   {
-   "rank": 13,
-   "matchup": "KC @ CIN",
+   "rank": 6,
+   "matchup": "MIN @ NE",
+   "market": "spread",
+   "pick": "MIN -4.5",
+   "conditions_met": 2,
+   "conditions_text": [
+    "Ticket/money gap 13 pts on NE (60% tickets, 46% money)",
+    "Primetime game"
+   ],
+   "gap": 13.3,
+   "public": "60% tickets / 46% money on NE",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "SportsbookReview",
+    "Covers",
+    "VegasInsider",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 39,
+     "money": 38
+    },
+    "SportsBettingDime": {
+     "tickets": 39.5,
+     "money": 35.6
+    },
+    "SportsbookReview": {
+     "tickets": 55.4,
+     "money": null
+    },
+    "Covers": {
+     "tickets": 55.0,
+     "money": null
+    },
+    "VegasInsider": {
+     "tickets": 100.0,
+     "money": null
+    },
+    "DraftKings Network": {
+     "tickets": 68.0,
+     "money": 65.0
+    }
+   }
+  }
+ ],
+ "strict_qualifying_total": 27,
+ "strict_cut": [
+  {
+   "matchup": "TEN @ DET",
    "market": "moneyline",
-   "pick": "CIN ML +124",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 83% on KC",
-    "Ticket/money gap 22 pts on KC (83% tickets, 61% money) [15+]"
-   ],
-   "gap": 22.0,
-   "public": "83% tickets / 61% money on KC"
+   "pick": "TEN ML +400",
+   "conditions_met": 4,
+   "gap": 13.1
   },
   {
-   "rank": 14,
-   "matchup": "LAC @ LV",
-   "market": "total",
-   "pick": "Under 43.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "Ticket/money gap 12 pts on Over (63% tickets, 51% money)",
-    "Divisional game"
-   ],
-   "gap": 12.0,
-   "public": "63% tickets / 51% money on Over"
+   "matchup": "DEN @ NYJ",
+   "market": "moneyline",
+   "pick": "NYJ ML +130",
+   "conditions_met": 3,
+   "gap": 11.4
   },
   {
-   "rank": 15,
+   "matchup": "NYG @ SEA",
+   "market": "moneyline",
+   "pick": "NYG ML +275",
+   "conditions_met": 3,
+   "gap": 11.1
+  },
+  {
+   "matchup": "ATL @ CLE",
+   "market": "moneyline",
+   "pick": "ATL ML +150",
+   "conditions_met": 2,
+   "gap": 10.1
+  },
+  {
    "matchup": "LAR @ SF",
    "market": "moneyline",
    "pick": "LAR ML +220",
    "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 95% on SF",
-    "Divisional game"
-   ],
-   "gap": 8.0,
-   "public": "95% tickets / 87% money on SF"
+   "gap": 8.2
   },
   {
-   "rank": 16,
-   "matchup": "CHI @ MIA",
-   "market": "moneyline",
-   "pick": "MIA ML +950",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 97% on CHI",
-    "CHI is a 15.5-point favorite"
-   ],
-   "gap": 7.0,
-   "public": "97% tickets / 90% money on CHI"
-  },
-  {
-   "rank": 17,
-   "matchup": "CHI @ MIA",
-   "market": "spread",
-   "pick": "MIA +15.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 89% on CHI",
-    "CHI is a 15.5-point favorite"
-   ],
-   "gap": 6.0,
-   "public": "89% tickets / 83% money on CHI"
-  },
-  {
-   "rank": 18,
-   "matchup": "IND @ PHI",
-   "market": "moneyline",
-   "pick": "IND ML +118",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 89% on PHI",
-    "Reverse line move against PHI: PHI price opened -210, now -139"
-   ],
-   "gap": 6.0,
-   "public": "89% tickets / 83% money on PHI"
-  },
-  {
-   "rank": 19,
-   "matchup": "NYG @ SEA",
-   "market": "moneyline",
-   "pick": "NYG ML +280",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 92% on SEA",
-    "SEA is a 7.5-point favorite"
-   ],
-   "gap": 5.0,
-   "public": "92% tickets / 87% money on SEA"
-  },
-  {
-   "rank": 20,
-   "matchup": "NYG @ SEA",
-   "market": "total",
-   "pick": "Under 40.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 81% on Over",
-    "Reverse line move against Over: total opened 42.5, now 40.5"
-   ],
-   "gap": 2.0,
-   "public": "81% tickets / 79% money on Over"
-  },
-  {
-   "rank": 21,
-   "matchup": "ATL @ CLE",
-   "market": "total",
-   "pick": "Under 35.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 78% on Over",
-    "Reverse line move against Over: total opened 40.5, now 35.5"
-   ],
-   "gap": 0.0,
-   "public": "78% tickets / 78% money on Over"
-  },
-  {
-   "rank": 22,
    "matchup": "MIN @ NE",
    "market": "total",
    "pick": "Under 39.5",
    "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 74% on Over",
-    "Primetime game"
-   ],
-   "gap": -1.0,
-   "public": "74% tickets / 75% money on Over"
+   "gap": 7.4
   },
   {
-   "rank": 23,
-   "matchup": "MIN @ NE",
-   "market": "moneyline",
-   "pick": "NE ML +195",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 85% on MIN",
-    "Primetime game"
-   ],
-   "gap": -2.0,
-   "public": "85% tickets / 87% money on MIN"
-  },
-  {
-   "rank": 24,
-   "matchup": "MIN @ NE",
+   "matchup": "LAC @ LV",
    "market": "spread",
-   "pick": "NE +4.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "Reverse line move against MIN: home spread opened +6, now +4.5",
-    "Primetime game"
-   ],
-   "gap": -4.0,
-   "public": "60% tickets / 64% money on MIN"
+   "pick": "LAC +2.5",
+   "conditions_met": 3,
+   "gap": 5.8
   },
   {
-   "rank": 25,
+   "matchup": "IND @ PHI",
+   "market": "moneyline",
+   "pick": "IND ML +118",
+   "conditions_met": 2,
+   "gap": 5.8
+  },
+  {
+   "matchup": "PIT @ JAX",
+   "market": "moneyline",
+   "pick": "PIT ML +240",
+   "conditions_met": 3,
+   "gap": 1.2
+  },
+  {
+   "matchup": "PIT @ JAX",
+   "market": "total",
+   "pick": "Under 38.5",
+   "conditions_met": 3,
+   "gap": -1.1
+  },
+  {
+   "matchup": "NO @ CAR",
+   "market": "total",
+   "pick": "Under 45.5",
+   "conditions_met": 2,
+   "gap": -2.3
+  },
+  {
    "matchup": "IND @ PHI",
    "market": "total",
    "pick": "Under 42",
    "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 79% on Over",
-    "Reverse line move against Over: total opened 42.5, now 42"
-   ],
-   "gap": -4.0,
-   "public": "79% tickets / 83% money on Over"
+   "gap": -2.4
   },
   {
-   "rank": 26,
+   "matchup": "TEN @ DET",
+   "market": "spread",
+   "pick": "TEN +9.5",
+   "conditions_met": 3,
+   "gap": -3.5
+  },
+  {
+   "matchup": "NO @ CAR",
+   "market": "moneyline",
+   "pick": "NO ML +200",
+   "conditions_met": 3,
+   "gap": -3.9
+  },
+  {
+   "matchup": "LAC @ LV",
+   "market": "moneyline",
+   "pick": "LAC ML +130",
+   "conditions_met": 3,
+   "gap": -5.3
+  },
+  {
+   "matchup": "NYG @ SEA",
+   "market": "total",
+   "pick": "Under 40.5",
+   "conditions_met": 2,
+   "gap": -8.2
+  },
+  {
+   "matchup": "CHI @ MIA",
+   "market": "spread",
+   "pick": "MIA +15.5",
+   "conditions_met": 2,
+   "gap": -8.4
+  },
+  {
    "matchup": "DEN @ NYJ",
    "market": "spread",
    "pick": "NYJ +2.5",
    "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 84% on DEN",
-    "Reverse line move against DEN: home spread opened +3.5, now +2.5"
-   ],
-   "gap": -5.0,
-   "public": "84% tickets / 89% money on DEN"
+   "gap": -9.3
   },
   {
-   "rank": 27,
+   "matchup": "NO @ CAR",
+   "market": "spread",
+   "pick": "NO +5.5",
+   "conditions_met": 3,
+   "gap": -9.8
+  },
+  {
    "matchup": "TB @ BAL",
    "market": "total",
    "pick": "Under 43.5",
    "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 71% on Over",
-    "Reverse line move against Over: total opened 44, now 43.5"
-   ],
-   "gap": -5.0,
-   "public": "71% tickets / 76% money on Over"
+   "gap": -11.6
   },
   {
-   "rank": 28,
-   "matchup": "KC @ CIN",
-   "market": "total",
-   "pick": "Under 46.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "70%+ tickets: 70% on Over",
-    "Reverse line move against Over: total opened 49.5, now 46.5"
-   ],
-   "gap": -7.0,
-   "public": "70% tickets / 77% money on Over"
-  },
-  {
-   "rank": 29,
-   "matchup": "NO @ CAR",
-   "market": "spread",
-   "pick": "NO +5.5",
-   "conditions_met": 2,
-   "conditions_text": [
-    "Reverse line move against CAR: home spread opened -6.5, now -5.5",
-    "Divisional game"
-   ],
-   "gap": -7.0,
-   "public": "67% tickets / 74% money on CAR"
-  },
-  {
-   "rank": 30,
    "matchup": "PIT @ JAX",
    "market": "spread",
    "pick": "PIT +6.5",
    "conditions_met": 2,
-   "conditions_text": [
-    "JAX is a 6.5-point favorite",
-    "Primetime game"
-   ],
-   "gap": -22.0,
-   "public": "58% tickets / 80% money on JAX"
+   "gap": -18.7
   }
  ]
 }
