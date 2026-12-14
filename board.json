@@ -4,7 +4,7 @@
  "firm_window_hours": 12,
  "order_rule": "Top 6 strict picks, ranked by money gap (tickets % minus money %) first, then conditions met; everything else Watch only, by house liability.",
  "watch_divider_text": "Watch only. No rule fires.",
- "generated_at": "2026-12-14T08:47:42-08:00",
+ "generated_at": "2026-12-14T14:50:08-08:00",
  "week": {
   "season": 2026,
   "week": 14,
@@ -14,35 +14,35 @@
   {
    "name": "Action Network",
    "url": "https://www.actionnetwork.com/nfl/public-betting",
-   "fetched_at": "2026-12-14T08:47:40-08:00",
+   "fetched_at": "2026-12-14T14:50:05-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "WiseGuy",
    "url": "https://wiseguyteam.com/nfl-betting-splits",
-   "fetched_at": "2026-12-14T08:41:27-08:00",
+   "fetched_at": "2026-12-14T14:39:06-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN standings",
    "url": "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026",
-   "fetched_at": "2026-12-14T08:47:41-08:00",
+   "fetched_at": "2026-12-14T14:50:07-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "ESPN injuries",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-   "fetched_at": "2026-12-14T08:47:42-08:00",
+   "fetched_at": "2026-12-14T14:50:08-08:00",
    "ok": true,
    "error": null
   },
   {
    "name": "DraftKings Network",
    "url": "https://dknetwork.draftkings.com/draftkings-sportsbook-betting-splits/?tb_eg=88808&tb_edate=n7days&tb_emt=0&tb_page=1",
-   "fetched_at": "2026-12-14T08:47:44-08:00",
+   "fetched_at": "2026-12-14T14:50:09-08:00",
    "ok": true,
    "error": null,
    "role": "tickets % and money % (averaged in)"
@@ -50,7 +50,7 @@
   {
    "name": "SportsbookReview",
    "url": "https://www.sportsbookreview.com/betting-odds/nfl-football/",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": true,
    "error": null,
    "role": "per-book lines with openers; consensus pick % averaged into tickets % (pick share, not bets; no money %)"
@@ -58,7 +58,7 @@
   {
    "name": "Sports Insights",
    "url": "https://www.sportsinsights.com/nfl/trends/",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": false,
    "error": "trends API requires a login (HTTP 401); page itself has no data",
    "role": "blocked: trends API needs a login"
@@ -66,7 +66,7 @@
   {
    "name": "SportsBettingDime",
    "url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": true,
    "error": null,
    "role": "lines; tickets % and money % (averaged in; it mirrors Action Network, kept at your request so every site counts)"
@@ -74,7 +74,7 @@
   {
    "name": "Covers",
    "url": "https://contests.covers.com/consensus/topconsensus/nfl/overall",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": true,
    "error": null,
    "role": "contest pick % averaged into tickets % (spread only; contest picks, not bets; no money %)"
@@ -82,7 +82,7 @@
   {
    "name": "OddsPortal",
    "url": "https://www.oddsportal.com/american-football/usa/nfl/",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": true,
    "error": null,
    "role": "moneyline average across books, in the line median (no splits)"
@@ -90,7 +90,7 @@
   {
    "name": "VegasInsider",
    "url": "https://www.vegasinsider.com/nfl/picks/consensus/",
-   "fetched_at": "2026-12-14T08:47:55-08:00",
+   "fetched_at": "2026-12-14T14:50:20-08:00",
    "ok": true,
    "error": null,
    "role": "open/consensus lines (3 games) and handicapper pick share averaged into tickets % where the page shows picks (1-2 picks per game; no money %)"
@@ -112,20 +112,20 @@
   {
    "id": "2026_14_PIT_JAX",
    "rank": 1,
-   "liability_score": 91.5,
+   "liability_score": 92.5,
    "away": "PIT",
    "home": "JAX",
    "kickoff_pt": "2026-12-14T17:15:00-08:00",
    "kickoff_display": "Mon 12/14 5:15 PM PT",
    "line": {
     "spread_fav": "JAX",
-    "spread": -6.5,
-    "home_spread": -6.5,
-    "home_spread_price": -107,
-    "away_spread_price": -117,
+    "spread": -5.5,
+    "home_spread": -5.5,
+    "home_spread_price": -111,
+    "away_spread_price": -107,
     "total": 37.5,
-    "ml_away": 230,
-    "ml_home": -285,
+    "ml_away": 214,
+    "ml_home": -263,
     "book": "Consensus (median across books)"
    },
    "open": {
@@ -138,64 +138,64 @@
    "market_levels": {
     "spread": "DISAGREE",
     "moneyline": "DISAGREE",
-    "total": "FULL"
+    "total": "DISAGREE"
    },
-   "sources_line": "Action Network 8:47 AM · WiseGuy 8:41 AM · DISAGREE",
+   "sources_line": "Action Network 2:50 PM · WiseGuy 2:39 PM · DISAGREE",
    "splits": {
     "Action Network": {
-     "fetched_at": "2026-12-14T08:47:40-08:00",
+     "fetched_at": "2026-12-14T14:50:05-08:00",
      "spread_side": "JAX",
-     "spread_bets": 56,
-     "spread_money": 58,
+     "spread_bets": 58,
+     "spread_money": 62,
      "ml_side": "JAX",
-     "ml_bets": 87,
-     "ml_money": 73,
-     "over_bets": 76,
-     "over_money": 62
+     "ml_bets": 86,
+     "ml_money": 52,
+     "over_bets": 71,
+     "over_money": 58
     },
     "WiseGuy": {
-     "fetched_at": "2026-12-14T08:41:27-08:00",
+     "fetched_at": "2026-12-14T14:39:06-08:00",
      "spread_side": "JAX",
-     "spread_bets": 69,
-     "spread_money": 83,
+     "spread_bets": 70,
+     "spread_money": 81,
      "ml_side": "JAX",
-     "ml_bets": 83,
-     "ml_money": 84,
-     "over_bets": 69,
-     "over_money": 53
+     "ml_bets": 81,
+     "ml_money": 81,
+     "over_bets": 60,
+     "over_money": 50
     }
    },
    "markets": [
     {
      "market": "spread",
      "order": 1,
-     "pick": "PIT +6.5",
+     "pick": "PIT +5.5",
      "dots": "●●",
      "watch_only": false,
      "confidence_pct": 55,
      "record": "123-98-5",
      "lean_names": [
-      "6.5+ fav",
+      "reverse line move",
       "primetime/division"
      ],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "SPREAD",
-     "price": -117,
-     "display": "SPREAD ●● PIT +6.5 · -117 · 55% · 123-98-5 · 2 of 5: 6.5+ fav, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, DK) / 66% money (avg of AN, SBD, DK).",
+     "price": -107,
+     "display": "SPREAD ●● PIT +5.5 · -107 · 55% · 123-98-5 · 2 of 5: reverse line move, primetime/division. Lean only. Public side 61% tickets (avg of AN, SBD, SBR, COV, DK) / 68% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
-      4,
+      3,
       5
      ],
      "strict_conditions_text": [
-      "JAX is a 6.5-point favorite",
+      "Reverse line move against JAX: home spread opened -6.5, now -5.5",
       "Primetime game"
      ],
-     "strict_gap": -5.9,
+     "strict_gap": -7.4,
      "strict_rank_key": [
-      -5.9,
+      -7.4,
       2,
       0
      ],
@@ -214,15 +214,15 @@
       ],
       "values": {
        "Action Network": {
-        "tickets": 56,
-        "money": 58
+        "tickets": 58,
+        "money": 62
        },
        "SportsBettingDime": {
-        "tickets": 56.3,
-        "money": 57.6
+        "tickets": 57.7,
+        "money": 61.6
        },
        "SportsbookReview": {
-        "tickets": 60.1,
+        "tickets": 60.0,
         "money": null
        },
        "Covers": {
@@ -230,14 +230,14 @@
         "money": null
        },
        "DraftKings Network": {
-        "tickets": 69.0,
-        "money": 83.0
+        "tickets": 70.0,
+        "money": 82.0
        }
       },
       "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
      },
      "strict_rank": 3,
-     "text": "2 of 5: 6.5+ fav, primetime/division. Lean only. Public side 60% tickets (avg of AN, SBD, SBR, COV, DK) / 66% money (avg of AN, SBD, DK)."
+     "text": "2 of 5: reverse line move, primetime/division. Lean only. Public side 61% tickets (avg of AN, SBD, SBR, COV, DK) / 68% money (avg of AN, SBD, DK)."
     },
     {
      "market": "total",
@@ -245,37 +245,31 @@
      "pick": "Under 37.5",
      "dots": "●●",
      "watch_only": false,
-     "confidence_pct": 52,
-     "record": "75-69-2",
+     "confidence_pct": 47,
+     "record": "100-116",
      "lean_names": [
-      "70%+ tickets",
-      "money gap",
       "reverse line move",
       "primetime/division"
      ],
      "firm": false,
      "units": null,
-     "level": "FULL",
+     "level": "DISAGREE",
      "market_label": "OVER/UNDER",
      "price": null,
-     "display": "OVER/UNDER ●● Under 37.5 · 52% · 75-69-2 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 75% tickets (avg of AN, SBD, SBR, VI, DK) / 59% money (avg of AN, SBD, DK).",
+     "display": "OVER/UNDER ●● Under 37.5 · 47% · 100-116 · 2 of 5: reverse line move, primetime/division. Lean only. Public side 61% tickets (avg of AN, SBD, SBR, VI, DK) / 55% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
-      1,
-      2,
       3,
       5
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 75% on Over",
-      "Ticket/money gap 16 pts on Over (75% tickets, 59% money) [15+]",
       "Reverse line move against Over: total opened 42.5, now 37.5",
       "Primetime game"
      ],
-     "strict_gap": 15.8,
+     "strict_gap": 6.0,
      "strict_rank_key": [
-      15.8,
-      4,
+      6.0,
+      2,
       0
      ],
      "sources": {
@@ -293,65 +287,68 @@
       ],
       "values": {
        "Action Network": {
-        "tickets": 76,
-        "money": 62
+        "tickets": 71,
+        "money": 58
        },
        "SportsBettingDime": {
-        "tickets": 75.8,
-        "money": 62.5
+        "tickets": 71.0,
+        "money": 58.5
        },
        "SportsbookReview": {
         "tickets": 54.0,
         "money": null
        },
        "VegasInsider": {
-        "tickets": 100.0,
+        "tickets": 50.0,
         "money": null
        },
        "DraftKings Network": {
-        "tickets": 69.0,
-        "money": 53.0
+        "tickets": 60.0,
+        "money": 49.0
        }
       },
       "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
      },
-     "strict_rank": 1,
-     "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 75% tickets (avg of AN, SBD, SBR, VI, DK) / 59% money (avg of AN, SBD, DK)."
+     "strict_rank": 2,
+     "text": "2 of 5: reverse line move, primetime/division. Lean only. Public side 61% tickets (avg of AN, SBD, SBR, VI, DK) / 55% money (avg of AN, SBD, DK)."
     },
     {
      "market": "moneyline",
      "order": 3,
-     "pick": "PIT ML +230",
+     "pick": "PIT ML +214",
      "dots": "●●",
      "watch_only": false,
      "confidence_pct": 32,
      "record": "71-161-1",
      "lean_names": [
       "70%+ tickets",
-      "6.5+ fav",
+      "money gap",
+      "reverse line move",
       "primetime/division"
      ],
      "firm": false,
      "units": null,
      "level": "DISAGREE",
      "market_label": "MONEYLINE",
-     "price": 230,
-     "display": "MONEYLINE ●● PIT ML +230 · 32% · 71-161-1 · 3 of 5: 70%+ tickets, 6.5+ fav, primetime/division. Lean only. Public side 86% tickets (avg of AN, SBD, DK) / 77% money (avg of AN, SBD, DK).",
+     "price": 214,
+     "display": "MONEYLINE ●● PIT ML +214 · 32% · 71-161-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 84% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
      "pick_type": "Strict fade",
      "strict_conditions": [
       1,
-      4,
+      2,
+      3,
       5
      ],
      "strict_conditions_text": [
-      "70%+ tickets: 86% on JAX",
-      "JAX is a 6.5-point favorite",
+      "70%+ tickets: 84% on JAX",
+      "Ticket/money gap 23 pts on JAX (84% tickets, 62% money) [15+]",
+      "Reverse line move against JAX: JAX price opened -305, now -263",
       "Primetime game"
      ],
-     "strict_gap": 8.7,
+     "strict_gap": 22.7,
      "strict_rank_key": [
-      8.7,
-      3,
+      22.7,
+      4,
       0
      ],
      "sources": {
@@ -367,57 +364,65 @@
       ],
       "values": {
        "Action Network": {
-        "tickets": 87,
-        "money": 73
+        "tickets": 86,
+        "money": 52
        },
        "SportsBettingDime": {
-        "tickets": 86.7,
-        "money": 73.3
+        "tickets": 86.0,
+        "money": 51.8
        },
        "DraftKings Network": {
-        "tickets": 83.0,
-        "money": 84.0
+        "tickets": 81.0,
+        "money": 81.0
        }
       },
       "note": "Tickets % = equal-weight average of the listed sites; money % = average of the listed money sites."
      },
-     "strict_rank": 2,
-     "text": "3 of 5: 70%+ tickets, 6.5+ fav, primetime/division. Lean only. Public side 86% tickets (avg of AN, SBD, DK) / 77% money (avg of AN, SBD, DK)."
+     "strict_rank": 1,
+     "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 84% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK)."
     }
    ],
    "tags": [
     {
+     "type": "WATCHLIST",
+     "reason": "Firm on one source only (near miss)"
+    },
+    {
      "type": "CAUTION",
      "reason": "Weather (Overs blocked)"
+    },
+    {
+     "type": "SHARP MOVE",
+     "reason": "Line moved against the public side. Opened -6.5, now -5.5 (home spread)."
     }
    ],
    "weather": {
-    "text": "66-67F, wind 6-11 mph (gusts to 24), 45-58% precip chance, rain/storms in forecast",
-    "source": "Open-Meteo forecast for EverBank Stadium, kickoff +3h, fetched 8:47 AM PT",
+    "text": "67F, wind 5-9 mph (gusts to 22), 69-79% precip chance, rain/storms in forecast",
+    "source": "Open-Meteo forecast for EverBank Stadium, kickoff +3h, fetched 2:50 PM PT",
     "overs_blocked": true
    },
    "injuries": {
     "text": "PIT: Donte Kent (CB) Out; Jack Sawyer (LB) Out; Brandin Echols (CB) Out; Rico Dowdle (RB) Questionable | JAX: Bhayshul Tuten (RB) Questionable; Parker Washington (WR) Out",
-    "source": "ESPN injuries, fetched 8:47 AM PT"
+    "source": "ESPN injuries, fetched 2:50 PM PT"
    },
    "notes": [
-    "Money side JAX (avg 62.5% bets / 70.5% money). House liability score 91.5.",
-    "JAX opened -6.5, now -6.5."
+    "Money side JAX (avg 64% bets / 71.5% money). House liability score 92.5.",
+    "JAX opened -6.5, now -5.5."
    ],
    "locked": false,
    "liability_rank": 1,
    "tier": "LEAN",
    "best_pick": {
-    "market": "total",
-    "market_label": "OVER/UNDER",
+    "market": "moneyline",
+    "market_label": "MONEYLINE",
     "dots": "●●",
-    "pick": "Under 37.5",
-    "price": null,
-    "confidence_pct": 52,
-    "record": "75-69-2",
+    "pick": "PIT ML +214",
+    "price": 214,
+    "confidence_pct": 32,
+    "record": "71-161-1",
     "units": null,
-    "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 75% tickets (avg of AN, SBD, SBR, VI, DK) / 59% money (avg of AN, SBD, DK).",
-    "display": "OVER/UNDER ●● Under 37.5 · 52% · 75-69-2 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 75% tickets (avg of AN, SBD, SBR, VI, DK) / 59% money (avg of AN, SBD, DK).",
+    "text": "4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 84% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
+    "display": "MONEYLINE ●● PIT ML +214 · 32% · 71-161-1 · 4 of 5: 70%+ tickets, money gap, reverse line move, primetime/division. Lean only. Public side 84% tickets (avg of AN, SBD, DK) / 62% money (avg of AN, SBD, DK).",
     "provisional": null
    }
   }
@@ -477,17 +482,54 @@
   {
    "rank": 1,
    "matchup": "PIT @ JAX",
-   "market": "total",
-   "pick": "Under 37.5",
+   "market": "moneyline",
+   "pick": "PIT ML +214",
    "conditions_met": 4,
    "conditions_text": [
-    "70%+ tickets: 75% on Over",
-    "Ticket/money gap 16 pts on Over (75% tickets, 59% money) [15+]",
+    "70%+ tickets: 84% on JAX",
+    "Ticket/money gap 23 pts on JAX (84% tickets, 62% money) [15+]",
+    "Reverse line move against JAX: JAX price opened -305, now -263",
+    "Primetime game"
+   ],
+   "gap": 22.7,
+   "public": "84% tickets / 62% money on JAX",
+   "tickets_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "SportsBettingDime",
+    "DraftKings Network"
+   ],
+   "site_values": {
+    "Action Network": {
+     "tickets": 86,
+     "money": 52
+    },
+    "SportsBettingDime": {
+     "tickets": 86.0,
+     "money": 51.8
+    },
+    "DraftKings Network": {
+     "tickets": 81.0,
+     "money": 81.0
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "matchup": "PIT @ JAX",
+   "market": "total",
+   "pick": "Under 37.5",
+   "conditions_met": 2,
+   "conditions_text": [
     "Reverse line move against Over: total opened 42.5, now 37.5",
     "Primetime game"
    ],
-   "gap": 15.8,
-   "public": "75% tickets / 59% money on Over",
+   "gap": 6.0,
+   "public": "61% tickets / 55% money on Over",
    "tickets_sites": [
     "Action Network",
     "SportsBettingDime",
@@ -502,62 +544,24 @@
    ],
    "site_values": {
     "Action Network": {
-     "tickets": 76,
-     "money": 62
+     "tickets": 71,
+     "money": 58
     },
     "SportsBettingDime": {
-     "tickets": 75.8,
-     "money": 62.5
+     "tickets": 71.0,
+     "money": 58.5
     },
     "SportsbookReview": {
      "tickets": 54.0,
      "money": null
     },
     "VegasInsider": {
-     "tickets": 100.0,
+     "tickets": 50.0,
      "money": null
     },
     "DraftKings Network": {
-     "tickets": 69.0,
-     "money": 53.0
-    }
-   }
-  },
-  {
-   "rank": 2,
-   "matchup": "PIT @ JAX",
-   "market": "moneyline",
-   "pick": "PIT ML +230",
-   "conditions_met": 3,
-   "conditions_text": [
-    "70%+ tickets: 86% on JAX",
-    "JAX is a 6.5-point favorite",
-    "Primetime game"
-   ],
-   "gap": 8.7,
-   "public": "86% tickets / 77% money on JAX",
-   "tickets_sites": [
-    "Action Network",
-    "SportsBettingDime",
-    "DraftKings Network"
-   ],
-   "money_sites": [
-    "Action Network",
-    "SportsBettingDime",
-    "DraftKings Network"
-   ],
-   "site_values": {
-    "Action Network": {
-     "tickets": 87,
-     "money": 73
-    },
-    "SportsBettingDime": {
-     "tickets": 86.7,
-     "money": 73.3
-    },
-    "DraftKings Network": {
-     "tickets": 83.0,
-     "money": 84.0
+     "tickets": 60.0,
+     "money": 49.0
     }
    }
   },
@@ -565,14 +569,14 @@
    "rank": 3,
    "matchup": "PIT @ JAX",
    "market": "spread",
-   "pick": "PIT +6.5",
+   "pick": "PIT +5.5",
    "conditions_met": 2,
    "conditions_text": [
-    "JAX is a 6.5-point favorite",
+    "Reverse line move against JAX: home spread opened -6.5, now -5.5",
     "Primetime game"
    ],
-   "gap": -5.9,
-   "public": "60% tickets / 66% money on JAX",
+   "gap": -7.4,
+   "public": "61% tickets / 68% money on JAX",
    "tickets_sites": [
     "Action Network",
     "SportsBettingDime",
@@ -587,15 +591,15 @@
    ],
    "site_values": {
     "Action Network": {
-     "tickets": 56,
-     "money": 58
+     "tickets": 58,
+     "money": 62
     },
     "SportsBettingDime": {
-     "tickets": 56.3,
-     "money": 57.6
+     "tickets": 57.7,
+     "money": 61.6
     },
     "SportsbookReview": {
-     "tickets": 60.1,
+     "tickets": 60.0,
      "money": null
     },
     "Covers": {
@@ -603,8 +607,8 @@
      "money": null
     },
     "DraftKings Network": {
-     "tickets": 69.0,
-     "money": 83.0
+     "tickets": 70.0,
+     "money": 82.0
     }
    }
   }
