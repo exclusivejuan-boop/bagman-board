@@ -2,121 +2,237 @@
  "schema": "nfl-edge/1",
  "rules_version": "edge-1",
  "title": "NFL EDGE",
- "generated_at": "2026-12-14T15:33:24-08:00",
+ "generated_at": "2026-12-14T17:18:09-08:00",
  "timezone": "America/Los_Angeles",
  "week": {
   "season": 2026,
-  "week": 14,
-  "label": "2026 Week 14",
-  "rolled_forward": false
+  "week": 15,
+  "label": "2026 Week 15",
+  "rolled_forward": true
  },
- "lock_of_week": {
-  "rank": 1,
-  "tier": "green",
-  "is_bet": true,
-  "label": "BEST BET",
-  "game_id": "PIT@JAX",
-  "matchup": "PIT @ JAX",
-  "away": "PIT",
-  "home": "JAX",
-  "kickoff_pt": "2026-12-14T17:15:00-08:00",
-  "kickoff_text": "Mon 12/14 5:15 PM PT",
-  "market": "moneyline",
-  "market_label": "Moneyline",
-  "pick": "PIT ML +216",
-  "pick_side": "away",
-  "pick_team": "PIT",
-  "line": null,
-  "odds": 216,
-  "odds_text": "+216",
-  "conditions_met": [
-   {
-    "id": 1,
-    "label": "70%+ tickets",
-    "text": "84% of tickets on JAX"
-   },
-   {
-    "id": 2,
-    "label": "Money gap 10+",
-    "text": "JAX: 84% of tickets but 60% of money (24-pt gap)"
-   },
-   {
-    "id": 3,
-    "label": "Reverse line move",
-    "text": "JAX price moved the other way: opened -305, now -265"
-   },
-   {
-    "id": 5,
-    "label": "Primetime or divisional",
-    "text": "Primetime game"
-   }
-  ],
-  "n_conditions": 4,
-  "gap": 23.7,
-  "public": {
-   "side": "home",
-   "team": "JAX",
-   "tickets_pct": 84.0,
-   "money_pct": 60.3,
-   "text": "84% of tickets / 60% of money on JAX"
-  },
-  "breakeven_pct": 31.6,
-  "confidence_pct": 32.6,
-  "confidence_sample": 141,
-  "confidence_record": "46-95",
-  "confidence_units": -0.68,
-  "confidence_basis": "Green tier moneyline picks, 2023-2026 backtest (Action Network splits): 46-95, 32.6% over 141 graded picks",
-  "thin": false,
-  "thin_reason": null,
-  "downgraded_from_green": false,
-  "locked": false,
-  "pick_as_of": "2026-12-14T15:33:24-08:00",
-  "ticket_sites": [
-   "Action Network",
-   "Sports Betting Dime",
-   "DraftKings Network"
-  ],
-  "money_sites": [
-   "Action Network",
-   "Sports Betting Dime",
-   "DraftKings Network"
-  ]
- },
+ "lock_of_week": null,
  "picks": [
   {
    "rank": 1,
-   "tier": "green",
-   "is_bet": true,
-   "label": "BEST BET",
-   "game_id": "PIT@JAX",
-   "matchup": "PIT @ JAX",
-   "away": "PIT",
-   "home": "JAX",
-   "kickoff_pt": "2026-12-14T17:15:00-08:00",
-   "kickoff_text": "Mon 12/14 5:15 PM PT",
-   "market": "moneyline",
-   "market_label": "Moneyline",
-   "pick": "PIT ML +216",
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "IND@TEN",
+   "matchup": "IND @ TEN",
+   "away": "IND",
+   "home": "TEN",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "market": "spread",
+   "market_label": "Spread",
+   "pick": "IND +1.5",
    "pick_side": "away",
-   "pick_team": "PIT",
-   "line": null,
-   "odds": 216,
-   "odds_text": "+216",
+   "pick_team": "IND",
+   "line": 1.5,
+   "odds": -120,
+   "odds_text": "-120",
    "conditions_met": [
-    {
-     "id": 1,
-     "label": "70%+ tickets",
-     "text": "84% of tickets on JAX"
-    },
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "JAX: 84% of tickets but 60% of money (24-pt gap)"
+     "text": "TEN: 62% of tickets but 26% of money (36-pt gap)"
     },
     {
      "id": 3,
      "label": "Reverse line move",
-     "text": "JAX price moved the other way: opened -305, now -265"
+     "text": "Line moved against TEN: TEN opened -2, now -1.5"
+    },
+    {
+     "id": 5,
+     "label": "Primetime or divisional",
+     "text": "Divisional game"
+    }
+   ],
+   "n_conditions": 3,
+   "gap": 35.9,
+   "public": {
+    "side": "home",
+    "team": "TEN",
+    "tickets_pct": 62.0,
+    "money_pct": 26.1,
+    "text": "62% of tickets / 26% of money on TEN"
+   },
+   "breakeven_pct": 52.38,
+   "confidence_pct": 51.7,
+   "confidence_sample": 315,
+   "confidence_record": "163-152-4",
+   "confidence_units": -3.82,
+   "confidence_basis": "Yellow tier spread+total picks, 2023-2026 backtest (Action Network splits): 163-152-4, 51.7% over 315 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 137 hours away (more than 96)",
+   "downgraded_from_green": true,
+   "locked": false,
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
+   "ticket_sites": [
+    "Sports Betting Dime",
+    "Sportsbook Review",
+    "Covers",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ]
+  },
+  {
+   "rank": 2,
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "DET@MIN",
+   "matchup": "DET @ MIN",
+   "away": "DET",
+   "home": "MIN",
+   "kickoff_pt": "2026-12-20T17:20:00-08:00",
+   "kickoff_text": "Sun 12/20 5:20 PM PT",
+   "market": "moneyline",
+   "market_label": "Moneyline",
+   "pick": "DET ML +160",
+   "pick_side": "away",
+   "pick_team": "DET",
+   "line": null,
+   "odds": 160,
+   "odds_text": "+160",
+   "conditions_met": [
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "MIN: 51% of tickets but 26% of money (25-pt gap)"
+    },
+    {
+     "id": 5,
+     "label": "Primetime or divisional",
+     "text": "Primetime and Divisional game"
+    }
+   ],
+   "n_conditions": 2,
+   "gap": 25.1,
+   "public": {
+    "side": "home",
+    "team": "MIN",
+    "tickets_pct": 51.1,
+    "money_pct": 26.0,
+    "text": "51% of tickets / 26% of money on MIN"
+   },
+   "breakeven_pct": 38.5,
+   "confidence_pct": 32.7,
+   "confidence_sample": 202,
+   "confidence_record": "66-136-1",
+   "confidence_units": 16.47,
+   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 144 hours away (more than 96)",
+   "downgraded_from_green": false,
+   "locked": false,
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
+   "ticket_sites": [
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ]
+  },
+  {
+   "rank": 3,
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "NYJ@ARI",
+   "matchup": "NYJ @ ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff_pt": "2026-12-20T13:05:00-08:00",
+   "kickoff_text": "Sun 12/20 1:05 PM PT",
+   "market": "moneyline",
+   "market_label": "Moneyline",
+   "pick": "ARI ML +153",
+   "pick_side": "home",
+   "pick_team": "ARI",
+   "line": null,
+   "odds": 153,
+   "odds_text": "+153",
+   "conditions_met": [
+    {
+     "id": 1,
+     "label": "70%+ tickets",
+     "text": "77% of tickets on NYJ"
+    },
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "NYJ: 77% of tickets but 52% of money (25-pt gap)"
+    }
+   ],
+   "n_conditions": 2,
+   "gap": 24.9,
+   "public": {
+    "side": "away",
+    "team": "NYJ",
+    "tickets_pct": 76.7,
+    "money_pct": 51.8,
+    "text": "77% of tickets / 52% of money on NYJ"
+   },
+   "breakeven_pct": 39.5,
+   "confidence_pct": 32.7,
+   "confidence_sample": 202,
+   "confidence_record": "66-136-1",
+   "confidence_units": 16.47,
+   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 140 hours away (more than 96)",
+   "downgraded_from_green": false,
+   "locked": false,
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
+   "ticket_sites": [
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ]
+  },
+  {
+   "rank": 4,
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "NE@KC",
+   "matchup": "NE @ KC",
+   "away": "NE",
+   "home": "KC",
+   "kickoff_pt": "2026-12-21T17:15:00-08:00",
+   "kickoff_text": "Mon 12/21 5:15 PM PT",
+   "market": "moneyline",
+   "market_label": "Moneyline",
+   "pick": "NE ML +450",
+   "pick_side": "away",
+   "pick_team": "NE",
+   "line": null,
+   "odds": 450,
+   "odds_text": "+450",
+   "conditions_met": [
+    {
+     "id": 1,
+     "label": "70%+ tickets",
+     "text": "96% of tickets on KC"
+    },
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "KC: 96% of tickets but 72% of money (24-pt gap)"
+    },
+    {
+     "id": 4,
+     "label": "6.5+ favorite with 75%+ tickets",
+     "text": "KC is a 10.5-point favorite with 96% of tickets"
     },
     {
      "id": 5,
@@ -125,124 +241,121 @@
     }
    ],
    "n_conditions": 4,
-   "gap": 23.7,
+   "gap": 23.8,
    "public": {
     "side": "home",
-    "team": "JAX",
-    "tickets_pct": 84.0,
-    "money_pct": 60.3,
-    "text": "84% of tickets / 60% of money on JAX"
+    "team": "KC",
+    "tickets_pct": 95.7,
+    "money_pct": 71.9,
+    "text": "96% of tickets / 72% of money on KC"
    },
-   "breakeven_pct": 31.6,
-   "confidence_pct": 32.6,
-   "confidence_sample": 141,
-   "confidence_record": "46-95",
-   "confidence_units": -0.68,
-   "confidence_basis": "Green tier moneyline picks, 2023-2026 backtest (Action Network splits): 46-95, 32.6% over 141 graded picks",
-   "thin": false,
-   "thin_reason": null,
-   "downgraded_from_green": false,
+   "breakeven_pct": 18.2,
+   "confidence_pct": 32.7,
+   "confidence_sample": 202,
+   "confidence_record": "66-136-1",
+   "confidence_units": 16.47,
+   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 168 hours away (more than 96); only 1 site(s) report money %",
+   "downgraded_from_green": true,
    "locked": false,
-   "pick_as_of": "2026-12-14T15:33:24-08:00",
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
    "ticket_sites": [
-    "Action Network",
-    "Sports Betting Dime",
-    "DraftKings Network"
+    "Sports Betting Dime"
    ],
    "money_sites": [
-    "Action Network",
-    "Sports Betting Dime",
-    "DraftKings Network"
+    "Sports Betting Dime"
    ]
   },
   {
-   "rank": 2,
-   "tier": "red",
+   "rank": 5,
+   "tier": "yellow",
    "is_bet": false,
    "label": "WATCH ONLY",
-   "game_id": "PIT@JAX",
-   "matchup": "PIT @ JAX",
-   "away": "PIT",
-   "home": "JAX",
-   "kickoff_pt": "2026-12-14T17:15:00-08:00",
-   "kickoff_text": "Mon 12/14 5:15 PM PT",
-   "market": "total",
-   "market_label": "Total",
-   "pick": "Under 37.5",
-   "pick_side": "under",
-   "pick_team": "Under",
-   "line": 37.5,
-   "odds": -110,
-   "odds_text": "-110",
-   "conditions_met": [
-    {
-     "id": 3,
-     "label": "Reverse line move",
-     "text": "Total moved against the Over: opened 42.5, now 37.5"
-    },
-    {
-     "id": 5,
-     "label": "Primetime or divisional",
-     "text": "Primetime game"
-    }
-   ],
-   "n_conditions": 2,
-   "gap": 1.7,
-   "public": {
-    "side": "over",
-    "team": "Over",
-    "tickets_pct": 60.5,
-    "money_pct": 58.8,
-    "text": "60% of tickets / 59% of money on Over"
-   },
-   "breakeven_pct": 52.38,
-   "confidence_pct": 49.1,
-   "confidence_sample": 426,
-   "confidence_record": "209-217-5",
-   "confidence_units": -27.0,
-   "confidence_basis": "Red tier spread+total picks, 2023-2026 backtest (Action Network splits): 209-217-5, 49.1% over 426 graded picks",
-   "thin": false,
-   "thin_reason": null,
-   "downgraded_from_green": false,
-   "locked": false,
-   "pick_as_of": "2026-12-14T15:33:24-08:00",
-   "ticket_sites": [
-    "Action Network",
-    "Sports Betting Dime",
-    "Sportsbook Review",
-    "VegasInsider",
-    "DraftKings Network"
-   ],
-   "money_sites": [
-    "Action Network",
-    "Sports Betting Dime",
-    "DraftKings Network"
-   ]
-  },
-  {
-   "rank": 3,
-   "tier": "red",
-   "is_bet": false,
-   "label": "WATCH ONLY",
-   "game_id": "PIT@JAX",
-   "matchup": "PIT @ JAX",
-   "away": "PIT",
-   "home": "JAX",
-   "kickoff_pt": "2026-12-14T17:15:00-08:00",
-   "kickoff_text": "Mon 12/14 5:15 PM PT",
+   "game_id": "BAL@PIT",
+   "matchup": "BAL @ PIT",
+   "away": "BAL",
+   "home": "PIT",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
    "market": "spread",
    "market_label": "Spread",
-   "pick": "PIT +5.5",
+   "pick": "BAL +2.5",
    "pick_side": "away",
-   "pick_team": "PIT",
-   "line": 5.5,
-   "odds": -107,
-   "odds_text": "-107",
+   "pick_team": "BAL",
+   "line": 2.5,
+   "odds": -105,
+   "odds_text": "-105",
    "conditions_met": [
     {
-     "id": 3,
-     "label": "Reverse line move",
-     "text": "Line moved against JAX: JAX opened -6.5, now -5.5"
+     "id": 1,
+     "label": "70%+ tickets",
+     "text": "72% of tickets on PIT"
+    },
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "PIT: 72% of tickets but 50% of money (22-pt gap)"
+    },
+    {
+     "id": 5,
+     "label": "Primetime or divisional",
+     "text": "Divisional game"
+    }
+   ],
+   "n_conditions": 3,
+   "gap": 22.0,
+   "public": {
+    "side": "home",
+    "team": "PIT",
+    "tickets_pct": 72.5,
+    "money_pct": 50.5,
+    "text": "72% of tickets / 50% of money on PIT"
+   },
+   "breakeven_pct": 52.38,
+   "confidence_pct": 51.7,
+   "confidence_sample": 315,
+   "confidence_record": "163-152-4",
+   "confidence_units": -3.82,
+   "confidence_basis": "Yellow tier spread+total picks, 2023-2026 backtest (Action Network splits): 163-152-4, 51.7% over 315 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 137 hours away (more than 96); only 1 site(s) report money %",
+   "downgraded_from_green": true,
+   "locked": false,
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
+   "ticket_sites": [
+    "Sports Betting Dime",
+    "Sportsbook Review",
+    "Covers"
+   ],
+   "money_sites": [
+    "Sports Betting Dime"
+   ]
+  },
+  {
+   "rank": 6,
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "CHI@BUF",
+   "matchup": "CHI @ BUF",
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff_pt": "2026-12-19T17:20:00-08:00",
+   "kickoff_text": "Sat 12/19 5:20 PM PT",
+   "market": "moneyline",
+   "market_label": "Moneyline",
+   "pick": "CHI ML +120",
+   "pick_side": "away",
+   "pick_team": "CHI",
+   "line": null,
+   "odds": 120,
+   "odds_text": "+120",
+   "conditions_met": [
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "BUF: 57% of tickets but 36% of money (21-pt gap)"
     },
     {
      "id": 5,
@@ -251,283 +364,323 @@
     }
    ],
    "n_conditions": 2,
-   "gap": -6.3,
+   "gap": 21.0,
    "public": {
     "side": "home",
-    "team": "JAX",
-    "tickets_pct": 60.9,
-    "money_pct": 67.2,
-    "text": "61% of tickets / 67% of money on JAX"
+    "team": "BUF",
+    "tickets_pct": 57.4,
+    "money_pct": 36.4,
+    "text": "57% of tickets / 36% of money on BUF"
    },
-   "breakeven_pct": 52.38,
-   "confidence_pct": 49.1,
-   "confidence_sample": 426,
-   "confidence_record": "209-217-5",
-   "confidence_units": -27.0,
-   "confidence_basis": "Red tier spread+total picks, 2023-2026 backtest (Action Network splits): 209-217-5, 49.1% over 426 graded picks",
-   "thin": false,
-   "thin_reason": null,
+   "breakeven_pct": 45.5,
+   "confidence_pct": 32.7,
+   "confidence_sample": 202,
+   "confidence_record": "66-136-1",
+   "confidence_units": 16.47,
+   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
+   "thin": true,
+   "thin_reason": "kickoff is 120 hours away (more than 96)",
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-14T15:33:24-08:00",
+   "pick_as_of": "2026-12-14T17:18:09-08:00",
    "ticket_sites": [
-    "Action Network",
     "Sports Betting Dime",
-    "Sportsbook Review",
-    "Covers",
     "DraftKings Network"
    ],
    "money_sites": [
-    "Action Network",
     "Sports Betting Dime",
     "DraftKings Network"
    ]
   }
  ],
- "also_qualified": [],
+ "also_qualified": [
+  {
+   "matchup": "MIA @ GB",
+   "market": "moneyline",
+   "pick": "MIA ML +650",
+   "tier": "yellow",
+   "gap": 20.9,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "BAL @ PIT",
+   "market": "moneyline",
+   "pick": "BAL ML +121",
+   "tier": "yellow",
+   "gap": 20.2,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "NE @ KC",
+   "market": "spread",
+   "pick": "KC -10.5",
+   "tier": "yellow",
+   "gap": 19.1,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "NO @ TB",
+   "market": "moneyline",
+   "pick": "NO ML +250",
+   "tier": "yellow",
+   "gap": 16.6,
+   "n_conditions": 4
+  },
+  {
+   "matchup": "SEA @ PHI",
+   "market": "moneyline",
+   "pick": "PHI ML +475",
+   "tier": "yellow",
+   "gap": 10.2,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "DEN @ LV",
+   "market": "moneyline",
+   "pick": "LV ML +239",
+   "tier": "yellow",
+   "gap": 4.2,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "SF @ LAC",
+   "market": "moneyline",
+   "pick": "LAC ML +550",
+   "tier": "yellow",
+   "gap": -4.0,
+   "n_conditions": 4
+  },
+  {
+   "matchup": "DAL @ LAR",
+   "market": "moneyline",
+   "pick": "DAL ML +174",
+   "tier": "red",
+   "gap": 7.3,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "IND @ TEN",
+   "market": "moneyline",
+   "pick": "IND ML -104",
+   "tier": "red",
+   "gap": 1.0,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "NE @ KC",
+   "market": "total",
+   "pick": "Under 38.5",
+   "tier": "red",
+   "gap": -2.1,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "JAX @ HOU",
+   "market": "moneyline",
+   "pick": "HOU ML +120",
+   "tier": "red",
+   "gap": -3.1,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "DEN @ LV",
+   "market": "total",
+   "pick": "Over 45",
+   "tier": "red",
+   "gap": -4.3,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "IND @ TEN",
+   "market": "total",
+   "pick": "Under 48",
+   "tier": "red",
+   "gap": -6.6,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "NO @ TB",
+   "market": "total",
+   "pick": "Under 43",
+   "tier": "red",
+   "gap": -9.3,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "SF @ LAC",
+   "market": "spread",
+   "pick": "LAC +11.5",
+   "tier": "red",
+   "gap": -9.5,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "DET @ MIN",
+   "market": "spread",
+   "pick": "MIN -3.5",
+   "tier": "red",
+   "gap": -11.7,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "CLE @ NYG",
+   "market": "total",
+   "pick": "Under 39.5",
+   "tier": "red",
+   "gap": -13.7,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "BAL @ PIT",
+   "market": "total",
+   "pick": "Under 39",
+   "tier": "red",
+   "gap": -14.8,
+   "n_conditions": 2
+  }
+ ],
  "games": [
   {
-   "id": "MIN@NE",
-   "away": "MIN",
-   "home": "NE",
-   "away_name": "Minnesota Vikings",
-   "home_name": "New England Patriots",
-   "kickoff_pt": "2026-12-10T17:15:00-08:00",
-   "kickoff_text": "Thu 12/10 5:15 PM PT",
+   "id": "SF@LAC",
+   "away": "SF",
+   "home": "LAC",
+   "away_name": "San Francisco 49ers",
+   "home_name": "Los Angeles Chargers",
+   "kickoff_pt": "2026-12-17T17:15:00-08:00",
+   "kickoff_text": "Thu 12/17 5:15 PM PT",
    "tv": "Prime Video",
-   "venue": "Gillette Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
+   "venue": "SoFi Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
    "primetime": true,
    "divisional": false,
-   "favorite": "MIN",
+   "favorite": "SF",
    "lines": {
     "spread": {
-     "home": 4.5,
-     "away": -4.5,
-     "home_price": -106,
-     "away_price": -113,
-     "open_home": 6.0,
-     "open_away": -6.0
+     "home": 11.5,
+     "away": -11.5,
+     "home_price": -111,
+     "away_price": -110,
+     "open_home": 13.5,
+     "open_away": -13.5
     },
     "total": {
-     "line": 39.5,
+     "line": 49.5,
      "over_price": -110,
      "under_price": -110,
-     "open": 39.0
+     "open": 47.0
     },
     "moneyline": {
-     "home": 196,
-     "away": -240,
-     "open_home": 210,
-     "open_away": -250
+     "home": 550,
+     "away": -800,
+     "open_home": 695,
+     "open_away": -1080
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 48.8,
-       "money_pct": 46.0
+       "tickets_pct": 31.2,
+       "money_pct": 21.7
       },
       "away": {
-       "tickets_pct": 51.2,
-       "money_pct": 54.0
+       "tickets_pct": 68.8,
+       "money_pct": 78.3
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 41,
-       "money": 46
+      "Sports Betting Dime": {
+       "tickets": 16.5,
+       "money": 15.4
       },
       "Sportsbook Review": {
-       "tickets": 56.5,
+       "tickets": 42.5,
        "money": null
+      },
+      "Covers": {
+       "tickets": 43.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 23.0,
+       "money": 28.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 63.6,
-       "money_pct": 67.0
+       "tickets_pct": 65.6,
+       "money_pct": 87.3
       },
       "under": {
-       "tickets_pct": 36.4,
-       "money_pct": 33.0
+       "tickets_pct": 34.4,
+       "money_pct": 12.7
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 69,
-       "money": 67
-      },
-      "Sportsbook Review": {
-       "tickets": 58.2,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 17.0,
-       "money_pct": 32.0
-      },
-      "away": {
-       "tickets_pct": 83.0,
-       "money_pct": 68.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 17,
-       "money": 32
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "ATL@CLE",
-   "away": "ATL",
-   "home": "CLE",
-   "away_name": "Atlanta Falcons",
-   "home_name": "Cleveland Browns",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "CBS",
-   "venue": "Huntington Bank Field",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": false,
-   "favorite": "CLE",
-   "lines": {
-    "spread": {
-     "home": -3.5,
-     "away": 3.5,
-     "home_price": -100,
-     "away_price": -120,
-     "open_home": -1.5,
-     "open_away": 1.5
-    },
-    "total": {
-     "line": 37.0,
-     "over_price": -110,
-     "under_price": -110,
-     "open": 40.5
-    },
-    "moneyline": {
-     "home": -188,
-     "away": 155,
-     "open_home": -122,
-     "open_away": -100
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 66.1,
-       "money_pct": 68.0
-      },
-      "away": {
-       "tickets_pct": 33.9,
-       "money_pct": 32.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 67,
-       "money": 68
+      "Sports Betting Dime": {
+       "tickets": 68.7,
+       "money": 76.6
       },
       "Sportsbook Review": {
        "tickets": 65.1,
        "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 60.4,
-       "money_pct": 68.0
       },
-      "under": {
-       "tickets_pct": 39.6,
-       "money_pct": 32.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 73,
-       "money": 68
-      },
-      "Sportsbook Review": {
-       "tickets": 47.7,
-       "money": null
+      "DraftKings Network": {
+       "tickets": 63.0,
+       "money": 98.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 91.0,
-       "money_pct": 80.0
+       "tickets_pct": 10.7,
+       "money_pct": 6.7
       },
       "away": {
-       "tickets_pct": 9.0,
-       "money_pct": 20.0
+       "tickets_pct": 89.3,
+       "money_pct": 93.3
       }
      },
      "ticket_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 91,
-       "money": 80
+      "Sports Betting Dime": {
+       "tickets": 3.4,
+       "money": 8.4
+      },
+      "DraftKings Network": {
+       "tickets": 18.0,
+       "money": 5.0
       }
      }
     }
@@ -535,123 +688,146 @@
    "locked": false
   },
   {
-   "id": "CHI@MIA",
-   "away": "CHI",
-   "home": "MIA",
-   "away_name": "Chicago Bears",
-   "home_name": "Miami Dolphins",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "CBS",
-   "venue": "Hard Rock Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
+   "id": "SEA@PHI",
+   "away": "SEA",
+   "home": "PHI",
+   "away_name": "Seattle Seahawks",
+   "home_name": "Philadelphia Eagles",
+   "kickoff_pt": "2026-12-19T14:00:00-08:00",
+   "kickoff_text": "Sat 12/19 2:00 PM PT",
+   "tv": "Fox",
+   "venue": "Lincoln Financial Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
    "primetime": false,
    "divisional": false,
-   "favorite": "CHI",
+   "favorite": "SEA",
    "lines": {
     "spread": {
-     "home": 16.5,
-     "away": -16.5,
-     "home_price": -106,
-     "away_price": -113,
-     "open_home": 15.5,
-     "open_away": -15.5
+     "home": 11.5,
+     "away": -11.5,
+     "home_price": -111,
+     "away_price": -108,
+     "open_home": 8.0,
+     "open_away": -8.0
     },
     "total": {
      "line": 39.5,
-     "over_price": -112,
-     "under_price": -107,
-     "open": 43.5
+     "over_price": -108,
+     "under_price": -112,
+     "open": 40.0
     },
     "moneyline": {
-     "home": 965,
-     "away": -1749,
-     "open_home": 900,
-     "open_away": -1500
+     "home": 475,
+     "away": -650,
+     "open_home": 334,
+     "open_away": -428
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 29.7,
-       "money_pct": 20.0
+       "tickets_pct": 26.5,
+       "money_pct": 5.6
       },
       "away": {
-       "tickets_pct": 70.3,
-       "money_pct": 80.0
+       "tickets_pct": 73.5,
+       "money_pct": 94.4
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 18,
-       "money": 20
+      "Sports Betting Dime": {
+       "tickets": 16.0,
+       "money": 8.1
       },
       "Sportsbook Review": {
-       "tickets": 41.4,
+       "tickets": 38.0,
        "money": null
+      },
+      "Covers": {
+       "tickets": 38.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 14.0,
+       "money": 3.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 72.5,
-       "money_pct": 61.0
+       "tickets_pct": 64.8,
+       "money_pct": 89.7
       },
       "under": {
-       "tickets_pct": 27.5,
-       "money_pct": 39.0
+       "tickets_pct": 35.2,
+       "money_pct": 10.3
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 76,
-       "money": 61
+      "Sports Betting Dime": {
+       "tickets": 70.9,
+       "money": 79.3
       },
       "Sportsbook Review": {
-       "tickets": 69.0,
+       "tickets": 56.5,
        "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 67.0,
+       "money": 100.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 2.0,
-       "money_pct": 12.0
+       "tickets_pct": 6.1,
+       "money_pct": 16.3
       },
       "away": {
-       "tickets_pct": 98.0,
-       "money_pct": 88.0
+       "tickets_pct": 93.9,
+       "money_pct": 83.7
       }
      },
      "ticket_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 2,
-       "money": 12
+      "Sports Betting Dime": {
+       "tickets": 5.2,
+       "money": 24.6
+      },
+      "DraftKings Network": {
+       "tickets": 7.0,
+       "money": 8.0
       }
      }
     }
@@ -659,743 +835,146 @@
    "locked": false
   },
   {
-   "id": "DEN@NYJ",
-   "away": "DEN",
-   "home": "NYJ",
-   "away_name": "Denver Broncos",
-   "home_name": "New York Jets",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "id": "CHI@BUF",
+   "away": "CHI",
+   "home": "BUF",
+   "away_name": "Chicago Bears",
+   "home_name": "Buffalo Bills",
+   "kickoff_pt": "2026-12-19T17:20:00-08:00",
+   "kickoff_text": "Sat 12/19 5:20 PM PT",
    "tv": "CBS",
-   "venue": "MetLife Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
+   "venue": "Highmark Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": true,
    "divisional": false,
-   "favorite": "DEN",
-   "lines": {
-    "spread": {
-     "home": 3.5,
-     "away": -3.5,
-     "home_price": -129,
-     "away_price": 103,
-     "open_home": 3.5,
-     "open_away": -3.5
-    },
-    "total": {
-     "line": 43.5,
-     "over_price": -109,
-     "under_price": -110,
-     "open": 41.0
-    },
-    "moneyline": {
-     "home": 146,
-     "away": -174,
-     "open_home": 155,
-     "open_away": -190
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 27.5,
-       "money_pct": 28.0
-      },
-      "away": {
-       "tickets_pct": 72.5,
-       "money_pct": 72.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 23,
-       "money": 28
-      },
-      "Sportsbook Review": {
-       "tickets": 32.0,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 53.8,
-       "money_pct": 65.0
-      },
-      "under": {
-       "tickets_pct": 46.2,
-       "money_pct": 35.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 60,
-       "money": 65
-      },
-      "Sportsbook Review": {
-       "tickets": 47.7,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 5.0,
-       "money_pct": 5.0
-      },
-      "away": {
-       "tickets_pct": 95.0,
-       "money_pct": 95.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 5,
-       "money": 5
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "HOU@WAS",
-   "away": "HOU",
-   "home": "WAS",
-   "away_name": "Houston Texans",
-   "home_name": "Washington Commanders",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "CBS",
-   "venue": "Northwest Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": false,
-   "favorite": "HOU",
-   "lines": {
-    "spread": {
-     "home": 2.5,
-     "away": -2.5,
-     "home_price": -100,
-     "away_price": -126,
-     "open_home": 2.5,
-     "open_away": -2.5
-    },
-    "total": {
-     "line": 44.5,
-     "over_price": -110,
-     "under_price": -110,
-     "open": 44.5
-    },
-    "moneyline": {
-     "home": 132,
-     "away": -156,
-     "open_home": 112,
-     "open_away": -136
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 45.0,
-       "money_pct": 47.0
-      },
-      "away": {
-       "tickets_pct": 55.0,
-       "money_pct": 53.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 50,
-       "money": 47
-      },
-      "Sportsbook Review": {
-       "tickets": 40.0,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 64.1,
-       "money_pct": 66.0
-      },
-      "under": {
-       "tickets_pct": 35.9,
-       "money_pct": 34.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 71,
-       "money": 66
-      },
-      "Sportsbook Review": {
-       "tickets": 57.2,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 18.0,
-       "money_pct": 19.0
-      },
-      "away": {
-       "tickets_pct": 82.0,
-       "money_pct": 81.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 18,
-       "money": 19
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "IND@PHI",
-   "away": "IND",
-   "home": "PHI",
-   "away_name": "Indianapolis Colts",
-   "home_name": "Philadelphia Eagles",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "Fox",
-   "venue": "Lincoln Financial Field",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": false,
-   "favorite": "PHI",
+   "favorite": "BUF",
    "lines": {
     "spread": {
      "home": -2.5,
      "away": 2.5,
-     "home_price": -121,
-     "away_price": -101,
-     "open_home": -4.0,
-     "open_away": 4.0
+     "home_price": -117,
+     "away_price": -104,
+     "open_home": -2.5,
+     "open_away": 2.5
     },
     "total": {
-     "line": 41.5,
-     "over_price": -109,
+     "line": 55.5,
+     "over_price": -108,
      "under_price": -110,
-     "open": 42.5
+     "open": 52.0
     },
     "moneyline": {
-     "home": -155,
-     "away": 131,
-     "open_home": -210,
-     "open_away": 175
+     "home": -145,
+     "away": 120,
+     "open_home": -135,
+     "open_away": 115
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 66.8,
-       "money_pct": 61.0
-      },
-      "away": {
-       "tickets_pct": 33.2,
-       "money_pct": 39.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 66,
-       "money": 61
-      },
-      "Sportsbook Review": {
-       "tickets": 67.5,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 73.7,
-       "money_pct": 87.0
-      },
-      "under": {
-       "tickets_pct": 26.3,
-       "money_pct": 13.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 78,
-       "money": 87
-      },
-      "Sportsbook Review": {
-       "tickets": 69.3,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 89.0,
-       "money_pct": 86.0
-      },
-      "away": {
-       "tickets_pct": 11.0,
-       "money_pct": 14.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 89,
-       "money": 86
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "KC@CIN",
-   "away": "KC",
-   "home": "CIN",
-   "away_name": "Kansas City Chiefs",
-   "home_name": "Cincinnati Bengals",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "Fox",
-   "venue": "Paycor Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": false,
-   "favorite": "KC",
-   "lines": {
-    "spread": {
-     "home": 1.5,
-     "away": -1.5,
-     "home_price": -110,
-     "away_price": -113,
-     "open_home": -1.5,
-     "open_away": 1.5
-    },
-    "total": {
-     "line": 49.5,
-     "over_price": -109,
-     "under_price": -110,
-     "open": 49.5
-    },
-    "moneyline": {
-     "home": 108,
-     "away": -130,
-     "open_home": -120,
-     "open_away": -102
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 44.1,
+       "tickets_pct": 59.0,
        "money_pct": 62.0
       },
       "away": {
-       "tickets_pct": 55.9,
+       "tickets_pct": 41.0,
        "money_pct": 38.0
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 41,
-       "money": 62
-      },
-      "Sportsbook Review": {
-       "tickets": 47.2,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 54.5,
-       "money_pct": 74.0
-      },
-      "under": {
-       "tickets_pct": 45.5,
-       "money_pct": 26.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 60,
-       "money": 74
-      },
-      "Sportsbook Review": {
-       "tickets": 49.0,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 17.0,
-       "money_pct": 6.0
-      },
-      "away": {
-       "tickets_pct": 83.0,
-       "money_pct": 94.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 17,
-       "money": 6
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "NO@CAR",
-   "away": "NO",
-   "home": "CAR",
-   "away_name": "New Orleans Saints",
-   "home_name": "Carolina Panthers",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "CBS",
-   "venue": "Bank of America Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": true,
-   "favorite": "CAR",
-   "lines": {
-    "spread": {
-     "home": -6.5,
-     "away": 6.5,
-     "home_price": -110,
-     "away_price": -118,
-     "open_home": -6.5,
-     "open_away": 6.5
-    },
-    "total": {
-     "line": 45.0,
-     "over_price": -110,
-     "under_price": -109,
-     "open": 45.5
-    },
-    "moneyline": {
-     "home": -275,
-     "away": 224,
-     "open_home": -290,
-     "open_away": 235
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 69.1,
-       "money_pct": 74.0
-      },
-      "away": {
-       "tickets_pct": 30.9,
-       "money_pct": 26.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 73,
-       "money": 74
-      },
-      "Sportsbook Review": {
-       "tickets": 65.2,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 64.1,
-       "money_pct": 78.0
-      },
-      "under": {
-       "tickets_pct": 35.9,
-       "money_pct": 22.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 63,
-       "money": 78
-      },
-      "Sportsbook Review": {
-       "tickets": 65.2,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 96.0,
-       "money_pct": 97.0
-      },
-      "away": {
-       "tickets_pct": 4.0,
-       "money_pct": 3.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 96,
-       "money": 97
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "TB@BAL",
-   "away": "TB",
-   "home": "BAL",
-   "away_name": "Tampa Bay Buccaneers",
-   "home_name": "Baltimore Ravens",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
-   "tv": "Fox",
-   "venue": "M&T Bank Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": false,
-   "favorite": "BAL",
-   "lines": {
-    "spread": {
-     "home": -2.5,
-     "away": 2.5,
-     "home_price": -107,
-     "away_price": -114,
-     "open_home": -1.5,
-     "open_away": 1.5
-    },
-    "total": {
-     "line": 43.5,
-     "over_price": -111,
-     "under_price": -107,
-     "open": 44.0
-    },
-    "moneyline": {
-     "home": -132,
-     "away": 112,
-     "open_home": -130,
-     "open_away": 110
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 42.5,
-       "money_pct": 36.0
-      },
-      "away": {
-       "tickets_pct": 57.5,
-       "money_pct": 64.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 36,
-       "money": 36
-      },
-      "Sportsbook Review": {
-       "tickets": 49.0,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 62.5,
-       "money_pct": 70.0
-      },
-      "under": {
-       "tickets_pct": 37.5,
-       "money_pct": 30.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 67,
-       "money": 70
+      "Sports Betting Dime": {
+       "tickets": 40.8,
+       "money": 47.1
       },
       "Sportsbook Review": {
        "tickets": 58.0,
        "money": null
+      },
+      "Covers": {
+       "tickets": 58.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 79.0,
+       "money": 77.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 65.8,
+       "money_pct": 87.5
+      },
+      "under": {
+       "tickets_pct": 34.2,
+       "money_pct": 12.5
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 56.6,
+       "money": 74.9
+      },
+      "Sportsbook Review": {
+       "tickets": 65.9,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 75.0,
+       "money": 100.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 58.0,
-       "money_pct": 46.0
+       "tickets_pct": 57.4,
+       "money_pct": 36.4
       },
       "away": {
-       "tickets_pct": 42.0,
-       "money_pct": 54.0
+       "tickets_pct": 42.6,
+       "money_pct": 63.6
       }
      },
      "ticket_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 58,
-       "money": 46
+      "Sports Betting Dime": {
+       "tickets": 65.7,
+       "money": 35.7
+      },
+      "DraftKings Network": {
+       "tickets": 49.0,
+       "money": 37.0
       }
      }
     }
@@ -1403,346 +982,109 @@
    "locked": false
   },
   {
-   "id": "TEN@DET",
-   "away": "TEN",
-   "home": "DET",
-   "away_name": "Tennessee Titans",
-   "home_name": "Detroit Lions",
-   "kickoff_pt": "2026-12-13T10:00:00-08:00",
-   "kickoff_text": "Sun 12/13 10:00 AM PT",
+   "id": "ATL@WAS",
+   "away": "ATL",
+   "home": "WAS",
+   "away_name": "Atlanta Falcons",
+   "home_name": "Washington Commanders",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
    "tv": "Fox",
-   "venue": "Ford Field",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
+   "venue": "Northwest Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
    "primetime": false,
    "divisional": false,
-   "favorite": "DET",
-   "lines": {
-    "spread": {
-     "home": -9.5,
-     "away": 9.5,
-     "home_price": -115,
-     "away_price": -105,
-     "open_home": -10.5,
-     "open_away": 10.5
-    },
-    "total": {
-     "line": 53.5,
-     "over_price": -111,
-     "under_price": -108,
-     "open": 54.5
-    },
-    "moneyline": {
-     "home": -522,
-     "away": 377,
-     "open_home": -650,
-     "open_away": 450
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 67.6,
-       "money_pct": 71.0
-      },
-      "away": {
-       "tickets_pct": 32.4,
-       "money_pct": 29.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 72,
-       "money": 71
-      },
-      "Sportsbook Review": {
-       "tickets": 63.1,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 65.0,
-       "money_pct": 67.0
-      },
-      "under": {
-       "tickets_pct": 35.0,
-       "money_pct": 33.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 65,
-       "money": 67
-      },
-      "Sportsbook Review": {
-       "tickets": 64.9,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 98.0,
-       "money_pct": 99.0
-      },
-      "away": {
-       "tickets_pct": 2.0,
-       "money_pct": 1.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 98,
-       "money": 99
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "LAC@LV",
-   "away": "LAC",
-   "home": "LV",
-   "away_name": "Los Angeles Chargers",
-   "home_name": "Las Vegas Raiders",
-   "kickoff_pt": "2026-12-13T13:05:00-08:00",
-   "kickoff_text": "Sun 12/13 1:05 PM PT",
-   "tv": "CBS",
-   "venue": "Allegiant Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": true,
-   "favorite": "LV",
-   "lines": {
-    "spread": {
-     "home": -3.5,
-     "away": 3.5,
-     "home_price": 103,
-     "away_price": -128,
-     "open_home": -3.5,
-     "open_away": 3.5
-    },
-    "total": {
-     "line": 43.5,
-     "over_price": -108,
-     "under_price": -110,
-     "open": 43.5
-    },
-    "moneyline": {
-     "home": -170,
-     "away": 143,
-     "open_home": -178,
-     "open_away": 149
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 73.0,
-       "money_pct": 63.0
-      },
-      "away": {
-       "tickets_pct": 27.0,
-       "money_pct": 37.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 72,
-       "money": 63
-      },
-      "Sportsbook Review": {
-       "tickets": 74.1,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 60.9,
-       "money_pct": 66.0
-      },
-      "under": {
-       "tickets_pct": 39.1,
-       "money_pct": 34.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 60,
-       "money": 66
-      },
-      "Sportsbook Review": {
-       "tickets": 61.8,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 92.0,
-       "money_pct": 76.0
-      },
-      "away": {
-       "tickets_pct": 8.0,
-       "money_pct": 24.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 92,
-       "money": 76
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "LAR@SF",
-   "away": "LAR",
-   "home": "SF",
-   "away_name": "Los Angeles Rams",
-   "home_name": "San Francisco 49ers",
-   "kickoff_pt": "2026-12-13T13:25:00-08:00",
-   "kickoff_text": "Sun 12/13 1:25 PM PT",
-   "tv": "Fox",
-   "venue": "Levi's Stadium",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": false,
-   "divisional": true,
-   "favorite": "SF",
+   "favorite": "WAS",
    "lines": {
     "spread": {
      "home": -5.5,
      "away": 5.5,
      "home_price": -110,
      "away_price": -110,
-     "open_home": -3.5,
-     "open_away": 3.5
+     "open_home": -5.5,
+     "open_away": 5.5
     },
     "total": {
-     "line": 46.5,
-     "over_price": -109,
+     "line": 41.5,
+     "over_price": -110,
      "under_price": -111,
-     "open": 47.5
+     "open": 41.5
     },
     "moneyline": {
-     "home": -245,
-     "away": 200,
-     "open_home": -192,
-     "open_away": 161
+     "home": -260,
+     "away": 210,
+     "open_home": -242,
+     "open_away": 197
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 61.3,
-       "money_pct": 58.0
+       "tickets_pct": 74.4,
+       "money_pct": 90.5
       },
       "away": {
-       "tickets_pct": 38.7,
-       "money_pct": 42.0
+       "tickets_pct": 25.6,
+       "money_pct": 9.5
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 64,
-       "money": 58
+      "Sports Betting Dime": {
+       "tickets": 72.3,
+       "money": 80.9
       },
       "Sportsbook Review": {
-       "tickets": 58.6,
+       "tickets": 62.3,
        "money": null
+      },
+      "Covers": {
+       "tickets": 63.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 66.4,
-       "money_pct": 79.0
+       "tickets_pct": 61.1,
+       "money_pct": 66.4
       },
       "under": {
-       "tickets_pct": 33.6,
-       "money_pct": 21.0
+       "tickets_pct": 38.9,
+       "money_pct": 33.6
       }
      },
      "ticket_sites": [
-      "Action Network",
+      "Sports Betting Dime",
       "Sportsbook Review"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 77,
-       "money": 79
+      "Sports Betting Dime": {
+       "tickets": 66.2,
+       "money": 66.4
       },
       "Sportsbook Review": {
-       "tickets": 55.8,
+       "tickets": 56.0,
        "money": null
       }
      }
@@ -1750,24 +1092,30 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 95.0,
-       "money_pct": 87.0
+       "tickets_pct": 89.9,
+       "money_pct": 85.4
       },
       "away": {
-       "tickets_pct": 5.0,
-       "money_pct": 13.0
+       "tickets_pct": 10.1,
+       "money_pct": 14.6
       }
      },
      "ticket_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 95,
-       "money": 87
+      "Sports Betting Dime": {
+       "tickets": 94.8,
+       "money": 87.8
+      },
+      "DraftKings Network": {
+       "tickets": 85.0,
+       "money": 83.0
       }
      }
     }
@@ -1775,69 +1123,74 @@
    "locked": false
   },
   {
-   "id": "NYG@SEA",
-   "away": "NYG",
-   "home": "SEA",
-   "away_name": "New York Giants",
-   "home_name": "Seattle Seahawks",
-   "kickoff_pt": "2026-12-13T13:25:00-08:00",
-   "kickoff_text": "Sun 12/13 1:25 PM PT",
-   "tv": "Fox",
-   "venue": "Lumen Field",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
+   "id": "BAL@PIT",
+   "away": "BAL",
+   "home": "PIT",
+   "away_name": "Baltimore Ravens",
+   "home_name": "Pittsburgh Steelers",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Acrisure Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
    "primetime": false,
-   "divisional": false,
-   "favorite": "SEA",
+   "divisional": true,
+   "favorite": "PIT",
    "lines": {
     "spread": {
-     "home": -9.5,
-     "away": 9.5,
-     "home_price": -110,
-     "away_price": -110,
-     "open_home": -7.0,
-     "open_away": 7.0
+     "home": -2.5,
+     "away": 2.5,
+     "home_price": -115,
+     "away_price": -105,
+     "open_home": -2.5,
+     "open_away": 2.5
     },
     "total": {
-     "line": 40.0,
-     "over_price": -111,
-     "under_price": -109,
-     "open": 42.5
+     "line": 39.0,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 40.5
     },
     "moneyline": {
-     "home": -472,
-     "away": 360,
-     "open_home": -330,
-     "open_away": 260
+     "home": -145,
+     "away": 121,
+     "open_home": -153,
+     "open_away": 128
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 44.4,
-       "money_pct": 43.0
+       "tickets_pct": 72.5,
+       "money_pct": 50.5
       },
       "away": {
-       "tickets_pct": 55.6,
-       "money_pct": 57.0
+       "tickets_pct": 27.5,
+       "money_pct": 49.5
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review"
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 48,
-       "money": 43
+      "Sports Betting Dime": {
+       "tickets": 57.2,
+       "money": 50.5
       },
       "Sportsbook Review": {
-       "tickets": 40.9,
+       "tickets": 80.4,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 80.0,
        "money": null
       }
      }
@@ -1845,25 +1198,1465 @@
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 65.2,
-       "money_pct": 69.0
+       "tickets_pct": 57.4,
+       "money_pct": 72.2
       },
       "under": {
-       "tickets_pct": 34.8,
-       "money_pct": 31.0
+       "tickets_pct": 42.6,
+       "money_pct": 27.8
       }
      },
      "ticket_sites": [
-      "Action Network",
+      "Sports Betting Dime",
       "Sportsbook Review"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 76,
-       "money": 69
+      "Sports Betting Dime": {
+       "tickets": 68.9,
+       "money": 72.2
+      },
+      "Sportsbook Review": {
+       "tickets": 45.9,
+       "money": null
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 84.0,
+       "money_pct": 63.8
+      },
+      "away": {
+       "tickets_pct": 16.0,
+       "money_pct": 36.2
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime"
+     ],
+     "money_sites": [
+      "Sports Betting Dime"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 84.0,
+       "money": 63.8
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "CIN@CAR",
+   "away": "CIN",
+   "home": "CAR",
+   "away_name": "Cincinnati Bengals",
+   "home_name": "Carolina Panthers",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Bank of America Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": false,
+   "favorite": "CIN",
+   "lines": {
+    "spread": {
+     "home": 3.5,
+     "away": -3.5,
+     "home_price": -108,
+     "away_price": -111,
+     "open_home": 3.5,
+     "open_away": -3.5
+    },
+    "total": {
+     "line": 55.5,
+     "over_price": -111,
+     "under_price": -110,
+     "open": 51.5
+    },
+    "moneyline": {
+     "home": 165,
+     "away": -200,
+     "open_home": 155,
+     "open_away": -187
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 40.2,
+       "money_pct": 48.6
+      },
+      "away": {
+       "tickets_pct": 59.8,
+       "money_pct": 51.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 40.7,
+       "money": 50.3
+      },
+      "Sportsbook Review": {
+       "tickets": 40.2,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 40.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 40.0,
+       "money": 47.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 76.5,
+       "money_pct": 88.9
+      },
+      "under": {
+       "tickets_pct": 23.5,
+       "money_pct": 11.1
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 52.7,
+       "money": 77.8
+      },
+      "Sportsbook Review": {
+       "tickets": 76.8,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 14.0,
+       "money_pct": 14.4
+      },
+      "away": {
+       "tickets_pct": 86.0,
+       "money_pct": 85.6
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 10,
+       "money": 13.7
+      },
+      "DraftKings Network": {
+       "tickets": 18.0,
+       "money": 15.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "CLE@NYG",
+   "away": "CLE",
+   "home": "NYG",
+   "away_name": "Cleveland Browns",
+   "home_name": "New York Giants",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "MetLife Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": false,
+   "favorite": "NYG",
+   "lines": {
+    "spread": {
+     "home": -2.5,
+     "away": 2.5,
+     "home_price": -115,
+     "away_price": -104,
+     "open_home": -3.0,
+     "open_away": 3.0
+    },
+    "total": {
+     "line": 39.5,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 40.0
+    },
+    "moneyline": {
+     "home": -146,
+     "away": 123,
+     "open_home": -146,
+     "open_away": 121
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 44.0,
+       "money_pct": 18.2
+      },
+      "away": {
+       "tickets_pct": 56.0,
+       "money_pct": 81.8
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 37.0,
+       "money": 22.5
+      },
+      "Sportsbook Review": {
+       "tickets": 52,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 52.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 35.0,
+       "money": 14.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 74.0,
+       "money_pct": 87.7
+      },
+      "under": {
+       "tickets_pct": 26.0,
+       "money_pct": 12.3
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 80.8,
+       "money": 75.4
+      },
+      "Sportsbook Review": {
+       "tickets": 55.3,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 86.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 61.4,
+       "money_pct": 46.6
+      },
+      "away": {
+       "tickets_pct": 38.6,
+       "money_pct": 53.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 62.7,
+       "money": 29.1
+      },
+      "DraftKings Network": {
+       "tickets": 60.0,
+       "money": 64.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "IND@TEN",
+   "away": "IND",
+   "home": "TEN",
+   "away_name": "Indianapolis Colts",
+   "home_name": "Tennessee Titans",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Nissan Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": true,
+   "favorite": "TEN",
+   "lines": {
+    "spread": {
+     "home": -1.5,
+     "away": 1.5,
+     "home_price": -101,
+     "away_price": -120,
+     "open_home": -2.0,
+     "open_away": 2.0
+    },
+    "total": {
+     "line": 48.0,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 46.5
+    },
+    "moneyline": {
+     "home": -115,
+     "away": -104,
+     "open_home": -134,
+     "open_away": 112
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 62.0,
+       "money_pct": 26.1
+      },
+      "away": {
+       "tickets_pct": 38.0,
+       "money_pct": 74.0
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 51.8,
+       "money": 38.1
+      },
+      "Sportsbook Review": {
+       "tickets": 67.1,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 67.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 62.0,
+       "money": 14.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 76.6,
+       "money_pct": 83.2
+      },
+      "under": {
+       "tickets_pct": 23.4,
+       "money_pct": 16.8
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 65.9,
+       "money": 66.4
+      },
+      "Sportsbook Review": {
+       "tickets": 63.9,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 53.0,
+       "money_pct": 52.0
+      },
+      "away": {
+       "tickets_pct": 47.0,
+       "money_pct": 48.0
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 55.9,
+       "money": 43.0
+      },
+      "DraftKings Network": {
+       "tickets": 50.0,
+       "money": 61.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "JAX@HOU",
+   "away": "JAX",
+   "home": "HOU",
+   "away_name": "Jacksonville Jaguars",
+   "home_name": "Houston Texans",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "CBS",
+   "venue": "Reliant Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": true,
+   "favorite": "JAX",
+   "lines": {
+    "spread": {
+     "home": 2.5,
+     "away": -2.5,
+     "home_price": -105,
+     "away_price": -115,
+     "open_home": 1.5,
+     "open_away": -1.5
+    },
+    "total": {
+     "line": 47.5,
+     "over_price": -107,
+     "under_price": -115,
+     "open": 47.5
+    },
+    "moneyline": {
+     "home": 120,
+     "away": -142,
+     "open_home": 102,
+     "open_away": -123
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 33.8,
+       "money_pct": 27.6
+      },
+      "away": {
+       "tickets_pct": 66.2,
+       "money_pct": 72.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers"
+     ],
+     "money_sites": [
+      "Sports Betting Dime"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 35.2,
+       "money": 27.6
+      },
+      "Sportsbook Review": {
+       "tickets": 33.2,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 33.0,
+       "money": null
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 53.6,
+       "money_pct": 55.2
+      },
+      "under": {
+       "tickets_pct": 46.4,
+       "money_pct": 44.8
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review"
+     ],
+     "money_sites": [
+      "Sports Betting Dime"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 56.9,
+       "money": 55.2
+      },
+      "Sportsbook Review": {
+       "tickets": 50.3,
+       "money": null
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 20.4,
+       "money_pct": 17.3
+      },
+      "away": {
+       "tickets_pct": 79.6,
+       "money_pct": 82.7
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime"
+     ],
+     "money_sites": [
+      "Sports Betting Dime"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 20.4,
+       "money": 17.3
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "MIA@GB",
+   "away": "MIA",
+   "home": "GB",
+   "away_name": "Miami Dolphins",
+   "home_name": "Green Bay Packers",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Lambeau Field",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": false,
+   "favorite": "GB",
+   "lines": {
+    "spread": {
+     "home": -13.5,
+     "away": 13.5,
+     "home_price": -109,
+     "away_price": -110,
+     "open_home": -14.0,
+     "open_away": 14.0
+    },
+    "total": {
+     "line": 43.0,
+     "over_price": -110,
+     "under_price": -109,
+     "open": 42.5
+    },
+    "moneyline": {
+     "home": -950,
+     "away": 650,
+     "open_home": -1105,
+     "open_away": 688
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 64.3,
+       "money_pct": 62.3
+      },
+      "away": {
+       "tickets_pct": 35.7,
+       "money_pct": 37.7
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 83.9,
+       "money": 87.5
+      },
+      "Sportsbook Review": {
+       "tickets": 64.5,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 65.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 44.0,
+       "money": 37.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 82.2,
+       "money_pct": 85.9
+      },
+      "under": {
+       "tickets_pct": 17.8,
+       "money_pct": 14.1
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 79.5,
+       "money": 71.7
+      },
+      "Sportsbook Review": {
+       "tickets": 67.1,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 93.1,
+       "money_pct": 72.2
+      },
+      "away": {
+       "tickets_pct": 6.9,
+       "money_pct": 27.8
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 97.3,
+       "money": 89.5
+      },
+      "DraftKings Network": {
+       "tickets": 89.0,
+       "money": 55.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "NO@TB",
+   "away": "NO",
+   "home": "TB",
+   "away_name": "New Orleans Saints",
+   "home_name": "Tampa Bay Buccaneers",
+   "kickoff_pt": "2026-12-20T10:00:00-08:00",
+   "kickoff_text": "Sun 12/20 10:00 AM PT",
+   "tv": "Fox",
+   "venue": "Raymond James Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": true,
+   "favorite": "TB",
+   "lines": {
+    "spread": {
+     "home": -6.5,
+     "away": 6.5,
+     "home_price": -112,
+     "away_price": -108,
+     "open_home": -6.0,
+     "open_away": 6.0
+    },
+    "total": {
+     "line": 43.0,
+     "over_price": -108,
+     "under_price": -111,
+     "open": 43.0
+    },
+    "moneyline": {
+     "home": -305,
+     "away": 250,
+     "open_home": -258,
+     "open_away": 210
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 62.0,
+       "money_pct": 87.3
+      },
+      "away": {
+       "tickets_pct": 38.0,
+       "money_pct": 12.7
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 66.1,
+       "money": 79.6
+      },
+      "Sportsbook Review": {
+       "tickets": 56.1,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 56.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 70.0,
+       "money": 95.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 75.2,
+       "money_pct": 84.5
+      },
+      "under": {
+       "tickets_pct": 24.8,
+       "money_pct": 15.5
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 71.7,
+       "money": 69.1
+      },
+      "Sportsbook Review": {
+       "tickets": 54.1,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 89.9,
+       "money_pct": 73.3
+      },
+      "away": {
+       "tickets_pct": 10.1,
+       "money_pct": 26.7
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 95.7,
+       "money": 90.6
+      },
+      "DraftKings Network": {
+       "tickets": 84.0,
+       "money": 56.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "NYJ@ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "away_name": "New York Jets",
+   "home_name": "Arizona Cardinals",
+   "kickoff_pt": "2026-12-20T13:05:00-08:00",
+   "kickoff_text": "Sun 12/20 1:05 PM PT",
+   "tv": "Fox",
+   "venue": "State Farm Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": false,
+   "favorite": "NYJ",
+   "lines": {
+    "spread": {
+     "home": 3.5,
+     "away": -3.5,
+     "home_price": -117,
+     "away_price": -103,
+     "open_home": 3.0,
+     "open_away": -3.0
+    },
+    "total": {
+     "line": 44.0,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 45.5
+    },
+    "moneyline": {
+     "home": 153,
+     "away": -185,
+     "open_home": 145,
+     "open_away": -172
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 55.6,
+       "money_pct": 72.4
+      },
+      "away": {
+       "tickets_pct": 44.4,
+       "money_pct": 27.6
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 50,
+       "money": 56.7
+      },
+      "Sportsbook Review": {
+       "tickets": 46.4,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 46.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 80.0,
+       "money": 88.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 40.9,
+       "money_pct": 33.5
+      },
+      "under": {
+       "tickets_pct": 59.1,
+       "money_pct": 66.5
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 71.2,
+       "money": 66.9
+      },
+      "Sportsbook Review": {
+       "tickets": 51.5,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 0.0,
+       "money": 0.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 23.3,
+       "money_pct": 48.2
+      },
+      "away": {
+       "tickets_pct": 76.7,
+       "money_pct": 51.8
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 21.6,
+       "money": 41.3
+      },
+      "DraftKings Network": {
+       "tickets": 25.0,
+       "money": 55.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "DAL@LAR",
+   "away": "DAL",
+   "home": "LAR",
+   "away_name": "Dallas Cowboys",
+   "home_name": "Los Angeles Rams",
+   "kickoff_pt": "2026-12-20T13:25:00-08:00",
+   "kickoff_text": "Sun 12/20 1:25 PM PT",
+   "tv": "CBS",
+   "venue": "SoFi Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": false,
+   "favorite": "LAR",
+   "lines": {
+    "spread": {
+     "home": -3.5,
+     "away": 3.5,
+     "home_price": -112,
+     "away_price": -108,
+     "open_home": -6.0,
+     "open_away": 6.0
+    },
+    "total": {
+     "line": 51.5,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 51.5
+    },
+    "moneyline": {
+     "home": -209,
+     "away": 174,
+     "open_home": -275,
+     "open_away": 220
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 50.1,
+       "money_pct": 72.6
+      },
+      "away": {
+       "tickets_pct": 49.9,
+       "money_pct": 27.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 41.7,
+       "money": 53.2
+      },
+      "Sportsbook Review": {
+       "tickets": 62.6,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 63.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 33.0,
+       "money": 92.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 76.8,
+       "money_pct": 82.1
+      },
+      "under": {
+       "tickets_pct": 23.2,
+       "money_pct": 17.9
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 57.8,
+       "money": 64.3
+      },
+      "Sportsbook Review": {
+       "tickets": 72.5,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 100.0,
+       "money": 100.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 83.9,
+       "money_pct": 76.6
+      },
+      "away": {
+       "tickets_pct": 16.1,
+       "money_pct": 23.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 91.7,
+       "money": 87.1
+      },
+      "DraftKings Network": {
+       "tickets": 76.0,
+       "money": 66.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "DEN@LV",
+   "away": "DEN",
+   "home": "LV",
+   "away_name": "Denver Broncos",
+   "home_name": "Las Vegas Raiders",
+   "kickoff_pt": "2026-12-20T13:25:00-08:00",
+   "kickoff_text": "Sun 12/20 1:25 PM PT",
+   "tv": "CBS",
+   "venue": "Allegiant Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": false,
+   "divisional": true,
+   "favorite": "DEN",
+   "lines": {
+    "spread": {
+     "home": 6.5,
+     "away": -6.5,
+     "home_price": -111,
+     "away_price": -107,
+     "open_home": 4.5,
+     "open_away": -4.5
+    },
+    "total": {
+     "line": 45.0,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 43.5
+    },
+    "moneyline": {
+     "home": 239,
+     "away": -295,
+     "open_home": 186,
+     "open_away": -230
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 41.7,
+       "money_pct": 18.9
+      },
+      "away": {
+       "tickets_pct": 58.3,
+       "money_pct": 81.1
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 40.3,
+       "money": 35.9
+      },
+      "Sportsbook Review": {
+       "tickets": 44.5,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 44.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 38.0,
+       "money": 2.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 40.4,
+       "money_pct": 36.1
+      },
+      "under": {
+       "tickets_pct": 59.6,
+       "money_pct": 63.9
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 69.0,
+       "money": 72.1
+      },
+      "Sportsbook Review": {
+       "tickets": 52.1,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 0.0,
+       "money": 0.0
+      }
+     }
+    },
+    "moneyline": {
+     "sides": {
+      "home": {
+       "tickets_pct": 3.1,
+       "money_pct": 7.3
+      },
+      "away": {
+       "tickets_pct": 96.9,
+       "money_pct": 92.7
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 3.2,
+       "money": 4.6
+      },
+      "DraftKings Network": {
+       "tickets": 3.0,
+       "money": 10.0
+      }
+     }
+    }
+   },
+   "locked": false
+  },
+  {
+   "id": "DET@MIN",
+   "away": "DET",
+   "home": "MIN",
+   "away_name": "Detroit Lions",
+   "home_name": "Minnesota Vikings",
+   "kickoff_pt": "2026-12-20T17:20:00-08:00",
+   "kickoff_text": "Sun 12/20 5:20 PM PT",
+   "tv": "NBC",
+   "venue": "U.S. Bank Stadium",
+   "status": "STATUS_SCHEDULED",
+   "started": false,
+   "final": false,
+   "primetime": true,
+   "divisional": true,
+   "favorite": "MIN",
+   "lines": {
+    "spread": {
+     "home": -3.5,
+     "away": 3.5,
+     "home_price": -106,
+     "away_price": -114,
+     "open_home": -2.5,
+     "open_away": 2.5
+    },
+    "total": {
+     "line": 45.5,
+     "over_price": -110,
+     "under_price": -110,
+     "open": 45.5
+    },
+    "moneyline": {
+     "home": -190,
+     "away": 160,
+     "open_home": -137,
+     "open_away": 115
+    }
+   },
+   "splits": {
+    "spread": {
+     "sides": {
+      "home": {
+       "tickets_pct": 32.3,
+       "money_pct": 20.6
+      },
+      "away": {
+       "tickets_pct": 67.7,
+       "money_pct": 79.4
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review",
+      "Covers",
+      "DraftKings Network"
+     ],
+     "money_sites": [
+      "Sports Betting Dime",
+      "DraftKings Network"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 27.2,
+       "money": 22.2
+      },
+      "Sportsbook Review": {
+       "tickets": 39.1,
+       "money": null
+      },
+      "Covers": {
+       "tickets": 39.0,
+       "money": null
+      },
+      "DraftKings Network": {
+       "tickets": 24.0,
+       "money": 19.0
+      }
+     }
+    },
+    "total": {
+     "sides": {
+      "over": {
+       "tickets_pct": 58.4,
+       "money_pct": 54.0
+      },
+      "under": {
+       "tickets_pct": 41.6,
+       "money_pct": 46.0
+      }
+     },
+     "ticket_sites": [
+      "Sports Betting Dime",
+      "Sportsbook Review"
+     ],
+     "money_sites": [
+      "Sports Betting Dime"
+     ],
+     "site_values": {
+      "Sports Betting Dime": {
+       "tickets": 62.5,
+       "money": 54
       },
       "Sportsbook Review": {
        "tickets": 54.3,
@@ -1874,163 +2667,30 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 93.0,
-       "money_pct": 80.0
-      },
-      "away": {
-       "tickets_pct": 7.0,
-       "money_pct": 20.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 93,
-       "money": 80
-      }
-     }
-    }
-   },
-   "locked": false
-  },
-  {
-   "id": "BUF@GB",
-   "away": "BUF",
-   "home": "GB",
-   "away_name": "Buffalo Bills",
-   "home_name": "Green Bay Packers",
-   "kickoff_pt": "2026-12-13T17:20:00-08:00",
-   "kickoff_text": "Sun 12/13 5:20 PM PT",
-   "tv": "NBC",
-   "venue": "Lambeau Field",
-   "status": "STATUS_FINAL",
-   "started": true,
-   "final": true,
-   "primetime": true,
-   "divisional": false,
-   "favorite": "BUF",
-   "lines": {
-    "spread": {
-     "home": 2.5,
-     "away": -2.5,
-     "home_price": -100,
-     "away_price": -119,
-     "open_home": 2.5,
-     "open_away": -2.5
-    },
-    "total": {
-     "line": 51.5,
-     "over_price": -109,
-     "under_price": -110,
-     "open": 49.5
-    },
-    "moneyline": {
-     "home": 125,
-     "away": -150,
-     "open_home": 120,
-     "open_away": -145
-    }
-   },
-   "splits": {
-    "spread": {
-     "sides": {
-      "home": {
-       "tickets_pct": 59.0,
-       "money_pct": 46.0
-      },
-      "away": {
-       "tickets_pct": 41.0,
-       "money_pct": 54.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review",
-      "VegasInsider"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 40,
-       "money": 46
-      },
-      "Sportsbook Review": {
-       "tickets": 37.0,
-       "money": null
-      },
-      "VegasInsider": {
-       "tickets": 100.0,
-       "money": null
-      }
-     }
-    },
-    "total": {
-     "sides": {
-      "over": {
-       "tickets_pct": 60.1,
-       "money_pct": 74.0
-      },
-      "under": {
-       "tickets_pct": 39.9,
+       "tickets_pct": 51.1,
        "money_pct": 26.0
-      }
-     },
-     "ticket_sites": [
-      "Action Network",
-      "Sportsbook Review",
-      "VegasInsider"
-     ],
-     "money_sites": [
-      "Action Network"
-     ],
-     "site_values": {
-      "Action Network": {
-       "tickets": 65,
-       "money": 74
-      },
-      "Sportsbook Review": {
-       "tickets": 65.4,
-       "money": null
-      },
-      "VegasInsider": {
-       "tickets": 50.0,
-       "money": null
-      }
-     }
-    },
-    "moneyline": {
-     "sides": {
-      "home": {
-       "tickets_pct": 57.0,
-       "money_pct": 13.0
       },
       "away": {
-       "tickets_pct": 43.0,
-       "money_pct": 87.0
+       "tickets_pct": 48.9,
+       "money_pct": 74.0
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "VegasInsider"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "money_sites": [
-      "Action Network"
+      "Sports Betting Dime",
+      "DraftKings Network"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 14,
-       "money": 13
+      "Sports Betting Dime": {
+       "tickets": 62.2,
+       "money": 33.0
       },
-      "VegasInsider": {
-       "tickets": 100.0,
-       "money": null
+      "DraftKings Network": {
+       "tickets": 40.0,
+       "money": 19.0
       }
      }
     }
@@ -2038,169 +2698,128 @@
    "locked": false
   },
   {
-   "id": "PIT@JAX",
-   "away": "PIT",
-   "home": "JAX",
-   "away_name": "Pittsburgh Steelers",
-   "home_name": "Jacksonville Jaguars",
-   "kickoff_pt": "2026-12-14T17:15:00-08:00",
-   "kickoff_text": "Mon 12/14 5:15 PM PT",
-   "tv": "ESPN",
-   "venue": "EverBank Stadium",
+   "id": "NE@KC",
+   "away": "NE",
+   "home": "KC",
+   "away_name": "New England Patriots",
+   "home_name": "Kansas City Chiefs",
+   "kickoff_pt": "2026-12-21T17:15:00-08:00",
+   "kickoff_text": "Mon 12/21 5:15 PM PT",
+   "tv": "ESPN, ABC",
+   "venue": "Arrowhead Stadium",
    "status": "STATUS_SCHEDULED",
    "started": false,
    "final": false,
    "primetime": true,
    "divisional": false,
-   "favorite": "JAX",
+   "favorite": "KC",
    "lines": {
     "spread": {
-     "home": -5.5,
-     "away": 5.5,
-     "home_price": -112,
-     "away_price": -107,
-     "open_home": -6.5,
-     "open_away": 6.5
+     "home": -10.5,
+     "away": 10.5,
+     "home_price": -110,
+     "away_price": -110,
+     "open_home": -10.0,
+     "open_away": 10.0
     },
     "total": {
-     "line": 37.5,
-     "over_price": -110,
-     "under_price": -110,
-     "open": 42.5
+     "line": 38.5,
+     "over_price": -111,
+     "under_price": -108,
+     "open": 42.0
     },
     "moneyline": {
-     "home": -265,
-     "away": 216,
-     "open_home": -305,
-     "open_away": 250
+     "home": -625,
+     "away": 450,
+     "open_home": -562,
+     "open_away": 415
     }
    },
    "splits": {
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 60.9,
-       "money_pct": 67.2
+       "tickets_pct": 42.7,
+       "money_pct": 61.8
       },
       "away": {
-       "tickets_pct": 39.1,
-       "money_pct": 32.8
+       "tickets_pct": 57.3,
+       "money_pct": 38.2
       }
      },
      "ticket_sites": [
-      "Action Network",
       "Sports Betting Dime",
       "Sportsbook Review",
-      "Covers",
-      "DraftKings Network"
+      "Covers"
      ],
      "money_sites": [
-      "Action Network",
-      "Sports Betting Dime",
-      "DraftKings Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 58,
-       "money": 62
-      },
       "Sports Betting Dime": {
-       "tickets": 57.7,
-       "money": 61.6
+       "tickets": 56.1,
+       "money": 61.8
       },
       "Sportsbook Review": {
-       "tickets": 59.7,
+       "tickets": 36.1,
        "money": null
       },
       "Covers": {
-       "tickets": 59.0,
+       "tickets": 36.0,
        "money": null
-      },
-      "DraftKings Network": {
-       "tickets": 70.0,
-       "money": 78.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 60.5,
-       "money_pct": 58.8
+       "tickets_pct": 66.9,
+       "money_pct": 69.0
       },
       "under": {
-       "tickets_pct": 39.5,
-       "money_pct": 41.2
+       "tickets_pct": 33.1,
+       "money_pct": 31.0
       }
      },
      "ticket_sites": [
-      "Action Network",
       "Sports Betting Dime",
-      "Sportsbook Review",
-      "VegasInsider",
-      "DraftKings Network"
+      "Sportsbook Review"
      ],
      "money_sites": [
-      "Action Network",
-      "Sports Betting Dime",
-      "DraftKings Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 71,
-       "money": 58
-      },
       "Sports Betting Dime": {
-       "tickets": 71.0,
-       "money": 58.5
+       "tickets": 78.2,
+       "money": 69.0
       },
       "Sportsbook Review": {
-       "tickets": 53.6,
+       "tickets": 55.6,
        "money": null
-      },
-      "VegasInsider": {
-       "tickets": 50.0,
-       "money": null
-      },
-      "DraftKings Network": {
-       "tickets": 57.0,
-       "money": 60.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 84.0,
-       "money_pct": 60.3
+       "tickets_pct": 95.7,
+       "money_pct": 71.9
       },
       "away": {
-       "tickets_pct": 16.0,
-       "money_pct": 39.7
+       "tickets_pct": 4.3,
+       "money_pct": 28.1
       }
      },
      "ticket_sites": [
-      "Action Network",
-      "Sports Betting Dime",
-      "DraftKings Network"
+      "Sports Betting Dime"
      ],
      "money_sites": [
-      "Action Network",
-      "Sports Betting Dime",
-      "DraftKings Network"
+      "Sports Betting Dime"
      ],
      "site_values": {
-      "Action Network": {
-       "tickets": 86,
-       "money": 52
-      },
       "Sports Betting Dime": {
-       "tickets": 86.0,
-       "money": 51.8
-      },
-      "DraftKings Network": {
-       "tickets": 80.0,
-       "money": 77.0
+       "tickets": 95.7,
+       "money": 71.9
       }
      }
     }
@@ -2340,7 +2959,7 @@
    "role": "Lines with openers (median across books) and consensus pick % (averaged into tickets %)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2350,7 +2969,7 @@
    "role": "Lines, openers, tickets % and money %",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2360,7 +2979,7 @@
    "role": "Trends data needs a login; skipped",
    "status": "skipped",
    "note": "needs a login (HTTP 401); known, not a failure",
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2370,7 +2989,7 @@
    "role": "Lines, tickets % and money % (mirrors Action Network)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2380,7 +2999,7 @@
    "role": "Contest consensus pick % (averaged into spread tickets %)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2390,7 +3009,7 @@
    "role": "Moneyline average across books (in the line median)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2400,7 +3019,7 @@
    "role": "Consensus pick share where shown (averaged into tickets %), openers",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:23-08:00",
+   "fetched_at": "2026-12-14T17:18:06-08:00",
    "primary": true
   },
   {
@@ -2410,7 +3029,7 @@
    "role": "Tickets % and money % (averaged in)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:14-08:00",
+   "fetched_at": "2026-12-14T17:17:51-08:00",
    "primary": false
   },
   {
@@ -2420,7 +3039,7 @@
    "role": "Stands in for DraftKings Network only when DK has no row",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:15-08:00",
+   "fetched_at": "2026-12-14T17:17:53-08:00",
    "primary": false
   },
   {
@@ -2430,11 +3049,31 @@
    "role": "Kickoffs, TV, game status",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-14T15:33:24-08:00",
+   "fetched_at": "2026-12-14T17:18:09-08:00",
    "primary": false
   }
  ],
- "data_gaps": [],
+ "data_gaps": [
+  "SF@LAC: WiseGuy (fallback) has no row.",
+  "SEA@PHI: WiseGuy (fallback) has no row.",
+  "CHI@BUF: WiseGuy (fallback) has no row.",
+  "MIA@GB: WiseGuy (fallback) has no row.",
+  "IND@TEN: WiseGuy (fallback) has no row.",
+  "CLE@NYG: WiseGuy (fallback) has no row.",
+  "BAL@PIT: DraftKings Network (fallback) has no row.",
+  "BAL@PIT: WiseGuy (fallback) has no row.",
+  "NO@TB: WiseGuy (fallback) has no row.",
+  "ATL@WAS: WiseGuy (fallback) has no row.",
+  "CIN@CAR: WiseGuy (fallback) has no row.",
+  "JAX@HOU: DraftKings Network (fallback) has no row.",
+  "JAX@HOU: WiseGuy (fallback) has no row.",
+  "NYJ@ARI: WiseGuy (fallback) has no row.",
+  "DEN@LV: WiseGuy (fallback) has no row.",
+  "DAL@LAR: WiseGuy (fallback) has no row.",
+  "DET@MIN: WiseGuy (fallback) has no row.",
+  "NE@KC: DraftKings Network (fallback) has no row.",
+  "NE@KC: WiseGuy (fallback) has no row."
+ ],
  "disclaimers": [
   "Don't believe a single word I say, research for yourself.",
   "For entertainment only, not betting advice. Gambling problem? Call 1-800-GAMBLER."
