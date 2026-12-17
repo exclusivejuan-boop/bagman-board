@@ -2,7 +2,7 @@
  "schema": "nfl-edge/1",
  "rules_version": "edge-1",
  "title": "NFL EDGE",
- "generated_at": "2026-12-17T08:52:03-08:00",
+ "generated_at": "2026-12-17T14:48:48-08:00",
  "timezone": "America/Los_Angeles",
  "week": {
   "season": 2026,
@@ -33,7 +33,7 @@
    {
     "id": 2,
     "label": "Money gap 10+",
-    "text": "Over: 69% of tickets but 44% of money (25-pt gap)"
+    "text": "Over: 70% of tickets but 44% of money (26-pt gap)"
    },
    {
     "id": 3,
@@ -47,13 +47,13 @@
    }
   ],
   "n_conditions": 3,
-  "gap": 24.9,
+  "gap": 25.9,
   "public": {
    "side": "over",
    "team": "Over",
-   "tickets_pct": 69.4,
-   "money_pct": 44.5,
-   "text": "69% of tickets / 44% of money on Over"
+   "tickets_pct": 69.8,
+   "money_pct": 43.9,
+   "text": "70% of tickets / 44% of money on Over"
   },
   "breakeven_pct": 52.38,
   "confidence_pct": 56.7,
@@ -65,7 +65,7 @@
   "thin_reason": null,
   "downgraded_from_green": false,
   "locked": false,
-  "pick_as_of": "2026-12-17T08:52:03-08:00",
+  "pick_as_of": "2026-12-17T14:48:48-08:00",
   "ticket_sites": [
    "Action Network",
    "Sports Betting Dime",
@@ -102,7 +102,7 @@
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "Over: 69% of tickets but 44% of money (25-pt gap)"
+     "text": "Over: 70% of tickets but 44% of money (26-pt gap)"
     },
     {
      "id": 3,
@@ -116,13 +116,13 @@
     }
    ],
    "n_conditions": 3,
-   "gap": 24.9,
+   "gap": 25.9,
    "public": {
     "side": "over",
     "team": "Over",
-    "tickets_pct": 69.4,
-    "money_pct": 44.5,
-    "text": "69% of tickets / 44% of money on Over"
+    "tickets_pct": 69.8,
+    "money_pct": 43.9,
+    "text": "70% of tickets / 44% of money on Over"
    },
    "breakeven_pct": 52.38,
    "confidence_pct": 56.7,
@@ -134,7 +134,7 @@
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
@@ -170,17 +170,17 @@
     {
      "id": 1,
      "label": "70%+ tickets",
-     "text": "95% of tickets on DEN"
+     "text": "96% of tickets on DEN"
     },
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "DEN: 95% of tickets but 79% of money (16-pt gap)"
+     "text": "DEN: 96% of tickets but 79% of money (16-pt gap)"
     },
     {
      "id": 4,
      "label": "6.5+ favorite with 75%+ tickets",
-     "text": "DEN is a 6.5-point favorite with 95% of tickets"
+     "text": "DEN is a 6.5-point favorite with 96% of tickets"
     },
     {
      "id": 5,
@@ -189,13 +189,13 @@
     }
    ],
    "n_conditions": 4,
-   "gap": 16.1,
+   "gap": 16.2,
    "public": {
     "side": "away",
     "team": "DEN",
-    "tickets_pct": 95.4,
+    "tickets_pct": 95.5,
     "money_pct": 79.3,
-    "text": "95% of tickets / 79% of money on DEN"
+    "text": "96% of tickets / 79% of money on DEN"
    },
    "breakeven_pct": 29.4,
    "confidence_pct": 32.6,
@@ -207,7 +207,7 @@
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
@@ -221,6 +221,69 @@
   },
   {
    "rank": 3,
+   "tier": "yellow",
+   "is_bet": false,
+   "label": "WATCH ONLY",
+   "game_id": "NYJ@ARI",
+   "matchup": "NYJ @ ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff_pt": "2026-12-20T13:05:00-08:00",
+   "kickoff_text": "Sun 12/20 1:05 PM PT",
+   "market": "spread",
+   "market_label": "Spread",
+   "pick": "NYJ -3.5",
+   "pick_side": "away",
+   "pick_team": "NYJ",
+   "line": -3.5,
+   "odds": -102,
+   "odds_text": "-102",
+   "conditions_met": [
+    {
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "ARI: 53% of tickets but 27% of money (26-pt gap)"
+    },
+    {
+     "id": 3,
+     "label": "Reverse line move",
+     "text": "Line moved against ARI: ARI opened +3, now +3.5"
+    }
+   ],
+   "n_conditions": 2,
+   "gap": 26.0,
+   "public": {
+    "side": "home",
+    "team": "ARI",
+    "tickets_pct": 52.7,
+    "money_pct": 26.7,
+    "text": "53% of tickets / 27% of money on ARI"
+   },
+   "breakeven_pct": 52.38,
+   "confidence_pct": 51.7,
+   "confidence_sample": 315,
+   "confidence_record": "163-152-4",
+   "confidence_units": -3.82,
+   "confidence_basis": "Yellow tier spread+total picks, 2023-2026 backtest (Action Network splits): 163-152-4, 51.7% over 315 graded picks",
+   "thin": false,
+   "thin_reason": null,
+   "downgraded_from_green": false,
+   "locked": false,
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
+   "ticket_sites": [
+    "Action Network",
+    "Sports Betting Dime",
+    "Sportsbook Review",
+    "DraftKings Network"
+   ],
+   "money_sites": [
+    "Action Network",
+    "Sports Betting Dime",
+    "DraftKings Network"
+   ]
+  },
+  {
+   "rank": 4,
    "tier": "yellow",
    "is_bet": false,
    "label": "WATCH ONLY",
@@ -242,7 +305,7 @@
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "MIN: 55% of tickets but 31% of money (24-pt gap)"
+     "text": "MIN: 54% of tickets but 31% of money (23-pt gap)"
     },
     {
      "id": 5,
@@ -251,13 +314,13 @@
     }
    ],
    "n_conditions": 2,
-   "gap": 24.3,
+   "gap": 23.3,
    "public": {
     "side": "home",
     "team": "MIN",
-    "tickets_pct": 55.0,
-    "money_pct": 30.7,
-    "text": "55% of tickets / 31% of money on MIN"
+    "tickets_pct": 54.5,
+    "money_pct": 31.2,
+    "text": "54% of tickets / 31% of money on MIN"
    },
    "breakeven_pct": 37.7,
    "confidence_pct": 32.7,
@@ -269,7 +332,7 @@
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
@@ -282,7 +345,7 @@
    ]
   },
   {
-   "rank": 4,
+   "rank": 5,
    "tier": "yellow",
    "is_bet": false,
    "label": "WATCH ONLY",
@@ -304,7 +367,7 @@
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "TEN: 52% of tickets but 36% of money (16-pt gap)"
+     "text": "TEN: 53% of tickets but 34% of money (18-pt gap)"
     },
     {
      "id": 5,
@@ -313,13 +376,13 @@
     }
    ],
    "n_conditions": 2,
-   "gap": 15.6,
+   "gap": 18.5,
    "public": {
     "side": "home",
     "team": "TEN",
-    "tickets_pct": 52.0,
-    "money_pct": 36.4,
-    "text": "52% of tickets / 36% of money on TEN"
+    "tickets_pct": 52.9,
+    "money_pct": 34.4,
+    "text": "53% of tickets / 34% of money on TEN"
    },
    "breakeven_pct": 52.38,
    "confidence_pct": 51.7,
@@ -331,78 +394,11 @@
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
     "Sportsbook Review",
-    "DraftKings Network"
-   ],
-   "money_sites": [
-    "Action Network",
-    "Sports Betting Dime",
-    "DraftKings Network"
-   ]
-  },
-  {
-   "rank": 5,
-   "tier": "yellow",
-   "is_bet": false,
-   "label": "WATCH ONLY",
-   "game_id": "SEA@PHI",
-   "matchup": "SEA @ PHI",
-   "away": "SEA",
-   "home": "PHI",
-   "kickoff_pt": "2026-12-19T14:00:00-08:00",
-   "kickoff_text": "Sat 12/19 2:00 PM PT",
-   "market": "moneyline",
-   "market_label": "Moneyline",
-   "pick": "PHI ML +500",
-   "pick_side": "home",
-   "pick_team": "PHI",
-   "line": null,
-   "odds": 500,
-   "odds_text": "+500",
-   "conditions_met": [
-    {
-     "id": 1,
-     "label": "70%+ tickets",
-     "text": "96% of tickets on SEA"
-    },
-    {
-     "id": 2,
-     "label": "Money gap 10+",
-     "text": "SEA: 96% of tickets but 84% of money (12-pt gap)"
-    },
-    {
-     "id": 4,
-     "label": "6.5+ favorite with 75%+ tickets",
-     "text": "SEA is a 11.5-point favorite with 96% of tickets"
-    }
-   ],
-   "n_conditions": 3,
-   "gap": 11.6,
-   "public": {
-    "side": "away",
-    "team": "SEA",
-    "tickets_pct": 95.5,
-    "money_pct": 83.9,
-    "text": "96% of tickets / 84% of money on SEA"
-   },
-   "breakeven_pct": 16.7,
-   "confidence_pct": 32.7,
-   "confidence_sample": 202,
-   "confidence_record": "66-136-1",
-   "confidence_units": 16.47,
-   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
-   "thin": false,
-   "thin_reason": null,
-   "downgraded_from_green": false,
-   "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
-   "ticket_sites": [
-    "Action Network",
-    "Sports Betting Dime",
     "DraftKings Network"
    ],
    "money_sites": [
@@ -434,27 +430,27 @@
     {
      "id": 1,
      "label": "70%+ tickets",
-     "text": "96% of tickets on GB"
+     "text": "97% of tickets on GB"
     },
     {
      "id": 2,
      "label": "Money gap 10+",
-     "text": "GB: 96% of tickets but 85% of money (12-pt gap)"
+     "text": "GB: 97% of tickets but 85% of money (12-pt gap)"
     },
     {
      "id": 4,
      "label": "6.5+ favorite with 75%+ tickets",
-     "text": "GB is a 13.5-point favorite with 96% of tickets"
+     "text": "GB is a 13.5-point favorite with 97% of tickets"
     }
    ],
    "n_conditions": 3,
-   "gap": 11.5,
+   "gap": 12.0,
    "public": {
     "side": "home",
     "team": "GB",
-    "tickets_pct": 96.4,
-    "money_pct": 84.9,
-    "text": "96% of tickets / 85% of money on GB"
+    "tickets_pct": 96.8,
+    "money_pct": 84.8,
+    "text": "97% of tickets / 85% of money on GB"
    },
    "breakeven_pct": 13.3,
    "confidence_pct": 32.7,
@@ -466,7 +462,7 @@
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-17T08:52:03-08:00",
+   "pick_as_of": "2026-12-17T14:48:48-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
@@ -485,15 +481,15 @@
    "market": "moneyline",
    "pick": "BAL ML +121",
    "tier": "yellow",
-   "gap": 10.9,
+   "gap": 11.5,
    "n_conditions": 3
   },
   {
-   "matchup": "BAL @ PIT",
-   "market": "total",
-   "pick": "Under 39",
+   "matchup": "SEA @ PHI",
+   "market": "moneyline",
+   "pick": "PHI ML +500",
    "tier": "yellow",
-   "gap": 10.6,
+   "gap": 11.4,
    "n_conditions": 3
   },
   {
@@ -501,39 +497,31 @@
    "market": "moneyline",
    "pick": "NE ML +450",
    "tier": "yellow",
-   "gap": 8.7,
-   "n_conditions": 3
-  },
-  {
-   "matchup": "NO @ TB",
-   "market": "moneyline",
-   "pick": "NO ML +250",
-   "tier": "yellow",
-   "gap": 4.1,
-   "n_conditions": 3
+   "gap": 10.7,
+   "n_conditions": 4
   },
   {
    "matchup": "SF @ LAC",
    "market": "moneyline",
    "pick": "LAC ML +550",
    "tier": "yellow",
-   "gap": 1.9,
+   "gap": 5.4,
    "n_conditions": 4
   },
   {
-   "matchup": "NE @ KC",
-   "market": "total",
-   "pick": "Under 38.5",
+   "matchup": "NO @ TB",
+   "market": "moneyline",
+   "pick": "NO ML +250",
    "tier": "yellow",
-   "gap": -0.7,
+   "gap": 3.5,
    "n_conditions": 3
   },
   {
-   "matchup": "JAX @ HOU",
-   "market": "moneyline",
-   "pick": "HOU ML -117",
+   "matchup": "MIA @ GB",
+   "market": "spread",
+   "pick": "MIA +13.5",
    "tier": "yellow",
-   "gap": -2.4,
+   "gap": 3.2,
    "n_conditions": 3
   },
   {
@@ -541,15 +529,15 @@
    "market": "spread",
    "pick": "MIN -3.5",
    "tier": "yellow",
-   "gap": -6.4,
+   "gap": -0.6,
    "n_conditions": 3
   },
   {
-   "matchup": "NO @ TB",
+   "matchup": "NE @ KC",
    "market": "total",
-   "pick": "Under 43",
+   "pick": "Under 38.5",
    "tier": "yellow",
-   "gap": -7.5,
+   "gap": -0.6,
    "n_conditions": 3
   },
   {
@@ -557,7 +545,15 @@
    "market": "spread",
    "pick": "HOU -1.5",
    "tier": "yellow",
-   "gap": -7.6,
+   "gap": -5.7,
+   "n_conditions": 3
+  },
+  {
+   "matchup": "NO @ TB",
+   "market": "total",
+   "pick": "Under 43",
+   "tier": "yellow",
+   "gap": -7.3,
    "n_conditions": 3
   },
   {
@@ -565,15 +561,7 @@
    "market": "total",
    "pick": "Under 43",
    "tier": "red",
-   "gap": 14.6,
-   "n_conditions": 2
-  },
-  {
-   "matchup": "CHI @ BUF",
-   "market": "moneyline",
-   "pick": "CHI ML +125",
-   "tier": "red",
-   "gap": 12.4,
+   "gap": 14.8,
    "n_conditions": 2
   },
   {
@@ -581,15 +569,15 @@
    "market": "total",
    "pick": "Under 44",
    "tier": "red",
-   "gap": 10.2,
+   "gap": 10.5,
    "n_conditions": 2
   },
   {
-   "matchup": "MIA @ GB",
-   "market": "spread",
-   "pick": "MIA +13.5",
+   "matchup": "BAL @ PIT",
+   "market": "total",
+   "pick": "Under 39",
    "tier": "red",
-   "gap": 7.4,
+   "gap": 8.8,
    "n_conditions": 2
   },
   {
@@ -597,7 +585,7 @@
    "market": "moneyline",
    "pick": "DAL ML +170",
    "tier": "red",
-   "gap": 7.3,
+   "gap": 8.3,
    "n_conditions": 2
   },
   {
@@ -605,7 +593,7 @@
    "market": "spread",
    "pick": "BAL +2.5",
    "tier": "red",
-   "gap": 1.1,
+   "gap": 4.1,
    "n_conditions": 2
   },
   {
@@ -613,7 +601,23 @@
    "market": "spread",
    "pick": "KC -10.5",
    "tier": "red",
-   "gap": -0.3,
+   "gap": 2.8,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "JAX @ HOU",
+   "market": "moneyline",
+   "pick": "HOU ML -117",
+   "tier": "red",
+   "gap": -7.8,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "IND @ TEN",
+   "market": "total",
+   "pick": "Under 48",
+   "tier": "red",
+   "gap": -8.5,
    "n_conditions": 2
   },
   {
@@ -625,19 +629,11 @@
    "n_conditions": 2
   },
   {
-   "matchup": "IND @ TEN",
-   "market": "total",
-   "pick": "Under 48",
-   "tier": "red",
-   "gap": -11.1,
-   "n_conditions": 2
-  },
-  {
    "matchup": "SEA @ PHI",
    "market": "total",
    "pick": "Under 39.5",
    "tier": "red",
-   "gap": -14.7,
+   "gap": -13.7,
    "n_conditions": 2
   },
   {
@@ -645,7 +641,7 @@
    "market": "spread",
    "pick": "PHI +11.5",
    "tier": "red",
-   "gap": -15.2,
+   "gap": -15.8,
    "n_conditions": 2
   },
   {
@@ -653,7 +649,7 @@
    "market": "spread",
    "pick": "LAC +11.5",
    "tier": "red",
-   "gap": -17.0,
+   "gap": -16.7,
    "n_conditions": 2
   }
  ],
@@ -700,12 +696,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 40.1,
-       "money_pct": 23.1
+       "tickets_pct": 41.3,
+       "money_pct": 24.6
       },
       "away": {
-       "tickets_pct": 59.9,
-       "money_pct": 76.9
+       "tickets_pct": 58.7,
+       "money_pct": 75.4
       }
      },
      "ticket_sites": [
@@ -722,12 +718,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 16,
+       "tickets": 18,
        "money": 28
       },
       "Sports Betting Dime": {
-       "tickets": 15.9,
-       "money": 27.4
+       "tickets": 17.0,
+       "money": 26.9
       },
       "Sportsbook Review": {
        "tickets": 42.5,
@@ -738,20 +734,20 @@
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 26.0,
-       "money": 14.0
+       "tickets": 29.0,
+       "money": 19.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 68.2,
-       "money_pct": 82.6
+       "tickets_pct": 68.7,
+       "money_pct": 77.0
       },
       "under": {
-       "tickets_pct": 31.8,
-       "money_pct": 17.4
+       "tickets_pct": 31.3,
+       "money_pct": 23.0
       }
      },
      "ticket_sites": [
@@ -767,32 +763,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 68,
-       "money": 79
+       "tickets": 72,
+       "money": 74
       },
       "Sports Betting Dime": {
-       "tickets": 68.1,
-       "money": 80.0
+       "tickets": 71.3,
+       "money": 78.2
       },
       "Sportsbook Review": {
        "tickets": 64.7,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 72.0,
-       "money": 89.0
+       "tickets": 67.0,
+       "money": 79.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 7.9,
-       "money_pct": 9.8
+       "tickets_pct": 9.0,
+       "money_pct": 14.4
       },
       "away": {
-       "tickets_pct": 92.1,
-       "money_pct": 90.2
+       "tickets_pct": 91.0,
+       "money_pct": 85.6
       }
      },
      "ticket_sites": [
@@ -808,15 +804,15 @@
      "site_values": {
       "Action Network": {
        "tickets": 4,
-       "money": 7
+       "money": 9
       },
       "Sports Betting Dime": {
-       "tickets": 3.6,
-       "money": 6.5
+       "tickets": 4.0,
+       "money": 7.3
       },
       "DraftKings Network": {
-       "tickets": 16.0,
-       "money": 16.0
+       "tickets": 19.0,
+       "money": 27.0
       }
      }
     }
@@ -865,12 +861,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 20.7,
-       "money_pct": 5.5
+       "tickets_pct": 20.9,
+       "money_pct": 5.1
       },
       "away": {
-       "tickets_pct": 79.3,
-       "money_pct": 94.5
+       "tickets_pct": 79.1,
+       "money_pct": 94.9
       }
      },
      "ticket_sites": [
@@ -886,19 +882,19 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 14,
-       "money": 6
+       "tickets": 13,
+       "money": 5
       },
       "Sports Betting Dime": {
-       "tickets": 14.1,
-       "money": 5.7
+       "tickets": 12.9,
+       "money": 5.3
       },
       "Sportsbook Review": {
        "tickets": 38.5,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 16.0,
+       "tickets": 19.0,
        "money": 5.0
       }
      }
@@ -906,12 +902,12 @@
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 73.8,
-       "money_pct": 88.5
+       "tickets_pct": 75.2,
+       "money_pct": 88.9
       },
       "under": {
-       "tickets_pct": 26.2,
-       "money_pct": 11.5
+       "tickets_pct": 24.8,
+       "money_pct": 11.1
       }
      },
      "ticket_sites": [
@@ -927,19 +923,19 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 76,
+       "tickets": 79,
        "money": 83
       },
       "Sports Betting Dime": {
-       "tickets": 76.1,
-       "money": 82.5
+       "tickets": 79.6,
+       "money": 83.6
       },
       "Sportsbook Review": {
        "tickets": 56.1,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 87.0,
+       "tickets": 86.0,
        "money": 100.0
       }
      }
@@ -947,12 +943,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 4.5,
-       "money_pct": 16.1
+       "tickets_pct": 4.4,
+       "money_pct": 15.8
       },
       "away": {
-       "tickets_pct": 95.5,
-       "money_pct": 83.9
+       "tickets_pct": 95.6,
+       "money_pct": 84.2
       }
      },
      "ticket_sites": [
@@ -971,8 +967,8 @@
        "money": 15
       },
       "Sports Betting Dime": {
-       "tickets": 4.4,
-       "money": 15.2
+       "tickets": 4.1,
+       "money": 14.5
       },
       "DraftKings Network": {
        "tickets": 5.0,
@@ -1025,12 +1021,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 47.4,
-       "money_pct": 55.7
+       "tickets_pct": 46.7,
+       "money_pct": 53.2
       },
       "away": {
-       "tickets_pct": 52.6,
-       "money_pct": 44.3
+       "tickets_pct": 53.3,
+       "money_pct": 46.8
       }
      },
      "ticket_sites": [
@@ -1046,32 +1042,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 35,
-       "money": 46
+       "tickets": 34,
+       "money": 44
       },
       "Sports Betting Dime": {
-       "tickets": 34.7,
-       "money": 46.0
+       "tickets": 34.0,
+       "money": 44.7
       },
       "Sportsbook Review": {
        "tickets": 57.9,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 62.0,
-       "money": 75.0
+       "tickets": 61.0,
+       "money": 71.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 61.1,
-       "money_pct": 78.4
+       "tickets_pct": 64.3,
+       "money_pct": 79.6
       },
       "under": {
-       "tickets_pct": 38.9,
-       "money_pct": 21.6
+       "tickets_pct": 35.7,
+       "money_pct": 20.4
       }
      },
      "ticket_sites": [
@@ -1087,12 +1083,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 58,
-       "money": 77
+       "tickets": 65,
+       "money": 79
       },
       "Sports Betting Dime": {
-       "tickets": 58.3,
-       "money": 77.1
+       "tickets": 64.1,
+       "money": 78.7
       },
       "Sportsbook Review": {
        "tickets": 66.9,
@@ -1107,12 +1103,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 63.1,
-       "money_pct": 50.7
+       "tickets_pct": 59.7,
+       "money_pct": 50.4
       },
       "away": {
-       "tickets_pct": 36.9,
-       "money_pct": 49.3
+       "tickets_pct": 40.3,
+       "money_pct": 49.6
       }
      },
      "ticket_sites": [
@@ -1127,16 +1123,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 67,
+       "tickets": 63,
        "money": 59
       },
       "Sports Betting Dime": {
-       "tickets": 67.3,
-       "money": 58.2
+       "tickets": 63.1,
+       "money": 59.3
       },
       "DraftKings Network": {
-       "tickets": 55.0,
-       "money": 35.0
+       "tickets": 53.0,
+       "money": 33.0
       }
      }
     }
@@ -1185,12 +1181,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 76.7,
-       "money_pct": 67.1
+       "tickets_pct": 76.5,
+       "money_pct": 73.0
       },
       "away": {
-       "tickets_pct": 23.3,
-       "money_pct": 32.9
+       "tickets_pct": 23.5,
+       "money_pct": 27.0
       }
      },
      "ticket_sites": [
@@ -1208,11 +1204,11 @@
      "site_values": {
       "Action Network": {
        "tickets": 72,
-       "money": 69
+       "money": 70
       },
       "Sports Betting Dime": {
-       "tickets": 71.7,
-       "money": 69.3
+       "tickets": 71.9,
+       "money": 70.0
       },
       "Sportsbook Review": {
        "tickets": 63.8,
@@ -1223,20 +1219,20 @@
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 76.0,
-       "money": 63.0
+       "tickets": 75.0,
+       "money": 79.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 66.2,
-       "money_pct": 56.4
+       "tickets_pct": 65.7,
+       "money_pct": 55.6
       },
       "under": {
-       "tickets_pct": 33.8,
-       "money_pct": 43.6
+       "tickets_pct": 34.3,
+       "money_pct": 44.4
       }
      },
      "ticket_sites": [
@@ -1252,12 +1248,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 70,
-       "money": 77
+       "tickets": 69,
+       "money": 76
       },
       "Sports Betting Dime": {
-       "tickets": 69.9,
-       "money": 77.2
+       "tickets": 69.2,
+       "money": 75.9
       },
       "Sportsbook Review": {
        "tickets": 55.7,
@@ -1272,12 +1268,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 92.3,
-       "money_pct": 85.7
+       "tickets_pct": 92.2,
+       "money_pct": 86.5
       },
       "away": {
-       "tickets_pct": 7.7,
-       "money_pct": 14.3
+       "tickets_pct": 7.8,
+       "money_pct": 13.5
       }
      },
      "ticket_sites": [
@@ -1292,16 +1288,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 94,
-       "money": 92
+       "tickets": 95,
+       "money": 93
       },
       "Sports Betting Dime": {
-       "tickets": 94.0,
-       "money": 92.1
+       "tickets": 94.6,
+       "money": 92.6
       },
       "DraftKings Network": {
-       "tickets": 89.0,
-       "money": 73.0
+       "tickets": 87.0,
+       "money": 74.0
       }
      }
     }
@@ -1350,12 +1346,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 71.2,
-       "money_pct": 70.1
+       "tickets_pct": 71.5,
+       "money_pct": 67.4
       },
       "away": {
-       "tickets_pct": 28.8,
-       "money_pct": 29.9
+       "tickets_pct": 28.5,
+       "money_pct": 32.6
       }
      },
      "ticket_sites": [
@@ -1373,11 +1369,11 @@
      "site_values": {
       "Action Network": {
        "tickets": 53,
-       "money": 65
+       "money": 64
       },
       "Sports Betting Dime": {
-       "tickets": 53.0,
-       "money": 65.4
+       "tickets": 53.1,
+       "money": 64.2
       },
       "Sportsbook Review": {
        "tickets": 79.2,
@@ -1388,20 +1384,20 @@
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 71.0,
-       "money": 80.0
+       "tickets": 72.0,
+       "money": 74.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 58.3,
-       "money_pct": 47.7
+       "tickets_pct": 55.7,
+       "money_pct": 46.9
       },
       "under": {
-       "tickets_pct": 41.7,
-       "money_pct": 52.3
+       "tickets_pct": 44.3,
+       "money_pct": 53.1
       }
      },
      "ticket_sites": [
@@ -1417,32 +1413,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 74,
+       "tickets": 73,
        "money": 66
       },
       "Sports Betting Dime": {
-       "tickets": 73.5,
-       "money": 66.1
+       "tickets": 73.2,
+       "money": 65.7
       },
       "Sportsbook Review": {
        "tickets": 45.6,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 40.0,
-       "money": 11.0
+       "tickets": 31.0,
+       "money": 9.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 70.8,
-       "money_pct": 59.9
+       "tickets_pct": 71.2,
+       "money_pct": 59.7
       },
       "away": {
-       "tickets_pct": 29.2,
-       "money_pct": 40.1
+       "tickets_pct": 28.8,
+       "money_pct": 40.3
       }
      },
      "ticket_sites": [
@@ -1457,16 +1453,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 77,
+       "tickets": 78,
        "money": 70
       },
       "Sports Betting Dime": {
-       "tickets": 76.5,
-       "money": 69.7
+       "tickets": 78.5,
+       "money": 70.2
       },
       "DraftKings Network": {
-       "tickets": 59.0,
-       "money": 40.0
+       "tickets": 57.0,
+       "money": 39.0
       }
      }
     }
@@ -1515,12 +1511,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 41.9,
-       "money_pct": 48.0
+       "tickets_pct": 41.4,
+       "money_pct": 46.2
       },
       "away": {
-       "tickets_pct": 58.1,
-       "money_pct": 52.0
+       "tickets_pct": 58.6,
+       "money_pct": 53.8
       }
      },
      "ticket_sites": [
@@ -1536,12 +1532,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 41,
-       "money": 39
+       "tickets": 40,
+       "money": 38
       },
       "Sports Betting Dime": {
-       "tickets": 40.9,
-       "money": 37.9
+       "tickets": 40.1,
+       "money": 37.6
       },
       "Sportsbook Review": {
        "tickets": 39.6,
@@ -1549,19 +1545,19 @@
       },
       "DraftKings Network": {
        "tickets": 46.0,
-       "money": 67.0
+       "money": 63.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 78.6,
-       "money_pct": 77.3
+       "tickets_pct": 81.9,
+       "money_pct": 83.0
       },
       "under": {
-       "tickets_pct": 21.4,
-       "money_pct": 22.7
+       "tickets_pct": 18.1,
+       "money_pct": 17.0
       }
      },
      "ticket_sites": [
@@ -1578,12 +1574,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 64,
-       "money": 69
+       "tickets": 72,
+       "money": 78
       },
       "Sports Betting Dime": {
-       "tickets": 64.0,
-       "money": 69.0
+       "tickets": 71.7,
+       "money": 77.1
       },
       "Sportsbook Review": {
        "tickets": 75,
@@ -1594,7 +1590,7 @@
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 90.0,
+       "tickets": 91.0,
        "money": 94.0
       }
      }
@@ -1602,12 +1598,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 13.2,
-       "money_pct": 15.4
+       "tickets_pct": 12.3,
+       "money_pct": 15.0
       },
       "away": {
-       "tickets_pct": 86.8,
-       "money_pct": 84.6
+       "tickets_pct": 87.7,
+       "money_pct": 85.0
       }
      },
      "ticket_sites": [
@@ -1622,16 +1618,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 12,
+       "tickets": 11,
        "money": 11
       },
       "Sports Betting Dime": {
-       "tickets": 11.6,
-       "money": 11.2
+       "tickets": 10.8,
+       "money": 11.0
       },
       "DraftKings Network": {
-       "tickets": 16.0,
-       "money": 24.0
+       "tickets": 15.0,
+       "money": 23.0
       }
      }
     }
@@ -1680,12 +1676,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 36.3,
-       "money_pct": 37.8
+       "tickets_pct": 36.0,
+       "money_pct": 33.9
       },
       "away": {
-       "tickets_pct": 63.7,
-       "money_pct": 62.2
+       "tickets_pct": 64.0,
+       "money_pct": 66.1
       }
      },
      "ticket_sites": [
@@ -1701,32 +1697,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 28,
-       "money": 29
+       "tickets": 27,
+       "money": 28
       },
       "Sports Betting Dime": {
-       "tickets": 28.3,
-       "money": 29.3
+       "tickets": 27.2,
+       "money": 27.9
       },
       "Sportsbook Review": {
        "tickets": 51.0,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 38.0,
-       "money": 55.0
+       "tickets": 39.0,
+       "money": 46.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 75.7,
-       "money_pct": 86.8
+       "tickets_pct": 77.0,
+       "money_pct": 88.1
       },
       "under": {
-       "tickets_pct": 24.3,
-       "money_pct": 13.2
+       "tickets_pct": 23.0,
+       "money_pct": 11.9
       }
      },
      "ticket_sites": [
@@ -1742,19 +1738,19 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 78,
-       "money": 80
+       "tickets": 81,
+       "money": 82
       },
       "Sports Betting Dime": {
-       "tickets": 78.2,
-       "money": 80.3
+       "tickets": 81.2,
+       "money": 82.2
       },
       "Sportsbook Review": {
        "tickets": 54.7,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 92.0,
+       "tickets": 91.0,
        "money": 100.0
       }
      }
@@ -1762,12 +1758,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 52.2,
-       "money_pct": 32.7
+       "tickets_pct": 48.5,
+       "money_pct": 32.4
       },
       "away": {
-       "tickets_pct": 47.8,
-       "money_pct": 67.3
+       "tickets_pct": 51.5,
+       "money_pct": 67.6
       }
      },
      "ticket_sites": [
@@ -1782,16 +1778,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 55,
+       "tickets": 51,
        "money": 36
       },
       "Sports Betting Dime": {
-       "tickets": 55.5,
-       "money": 36.1
+       "tickets": 50.6,
+       "money": 36.2
       },
       "DraftKings Network": {
-       "tickets": 46.0,
-       "money": 26.0
+       "tickets": 44.0,
+       "money": 25.0
       }
      }
     }
@@ -1840,12 +1836,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 52.0,
-       "money_pct": 36.4
+       "tickets_pct": 52.9,
+       "money_pct": 34.4
       },
       "away": {
-       "tickets_pct": 48.0,
-       "money_pct": 63.6
+       "tickets_pct": 47.1,
+       "money_pct": 65.6
       }
      },
      "ticket_sites": [
@@ -1861,12 +1857,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 47,
-       "money": 39
+       "tickets": 49,
+       "money": 40
       },
       "Sports Betting Dime": {
-       "tickets": 47.4,
-       "money": 39.3
+       "tickets": 49.0,
+       "money": 40.1
       },
       "Sportsbook Review": {
        "tickets": 67.7,
@@ -1874,19 +1870,19 @@
       },
       "DraftKings Network": {
        "tickets": 46.0,
-       "money": 31.0
+       "money": 23.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 74.9,
-       "money_pct": 86.0
+       "tickets_pct": 75.0,
+       "money_pct": 83.5
       },
       "under": {
-       "tickets_pct": 25.1,
-       "money_pct": 14.0
+       "tickets_pct": 25.0,
+       "money_pct": 16.5
       }
      },
      "ticket_sites": [
@@ -1903,18 +1899,18 @@
      "site_values": {
       "Action Network": {
        "tickets": 71,
-       "money": 79
+       "money": 75
       },
       "Sports Betting Dime": {
-       "tickets": 71.0,
-       "money": 78.9
+       "tickets": 70.7,
+       "money": 75.4
       },
       "Sportsbook Review": {
        "tickets": 64.4,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 93.0,
+       "tickets": 94.0,
        "money": 100.0
       }
      }
@@ -1922,12 +1918,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 43.4,
-       "money_pct": 46.1
+       "tickets_pct": 47.0,
+       "money_pct": 48.4
       },
       "away": {
-       "tickets_pct": 56.6,
-       "money_pct": 53.9
+       "tickets_pct": 53.0,
+       "money_pct": 51.6
       }
      },
      "ticket_sites": [
@@ -1942,16 +1938,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 43,
-       "money": 36
+       "tickets": 49,
+       "money": 40
       },
       "Sports Betting Dime": {
-       "tickets": 43.2,
-       "money": 36.2
+       "tickets": 48.9,
+       "money": 40.2
       },
       "DraftKings Network": {
-       "tickets": 44.0,
-       "money": 66.0
+       "tickets": 43.0,
+       "money": 65.0
       }
      }
     }
@@ -2000,12 +1996,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 21.9,
-       "money_pct": 14.3
+       "tickets_pct": 22.3,
+       "money_pct": 16.6
       },
       "away": {
-       "tickets_pct": 78.1,
-       "money_pct": 85.7
+       "tickets_pct": 77.7,
+       "money_pct": 83.4
       }
      },
      "ticket_sites": [
@@ -2022,31 +2018,31 @@
      "site_values": {
       "Action Network": {
        "tickets": 22,
-       "money": 13
+       "money": 14
       },
       "Sports Betting Dime": {
-       "tickets": 21.8,
-       "money": 13.0
+       "tickets": 21.7,
+       "money": 13.8
       },
       "Sportsbook Review": {
        "tickets": 31.7,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 12.0,
-       "money": 17.0
+       "tickets": 14.0,
+       "money": 22.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 69.4,
-       "money_pct": 44.5
+       "tickets_pct": 69.8,
+       "money_pct": 43.9
       },
       "under": {
-       "tickets_pct": 30.6,
-       "money_pct": 55.5
+       "tickets_pct": 30.2,
+       "money_pct": 56.1
       }
      },
      "ticket_sites": [
@@ -2063,18 +2059,18 @@
      "site_values": {
       "Action Network": {
        "tickets": 71,
-       "money": 55
+       "money": 51
       },
       "Sports Betting Dime": {
-       "tickets": 71.2,
-       "money": 54.5
+       "tickets": 70.9,
+       "money": 56.6
       },
       "Sportsbook Review": {
        "tickets": 51.3,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 84.0,
+       "tickets": 86.0,
        "money": 24.0
       }
      }
@@ -2082,12 +2078,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 29.1,
-       "money_pct": 26.7
+       "tickets_pct": 34.0,
+       "money_pct": 26.2
       },
       "away": {
-       "tickets_pct": 70.9,
-       "money_pct": 73.3
+       "tickets_pct": 66.0,
+       "money_pct": 73.8
       }
      },
      "ticket_sites": [
@@ -2102,16 +2098,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 32,
-       "money": 20
+       "tickets": 41,
+       "money": 19
       },
       "Sports Betting Dime": {
-       "tickets": 32.4,
-       "money": 16.1
+       "tickets": 40.1,
+       "money": 19.6
       },
       "DraftKings Network": {
-       "tickets": 23.0,
-       "money": 44.0
+       "tickets": 21.0,
+       "money": 40.0
       }
      }
     }
@@ -2160,12 +2156,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 73.7,
-       "money_pct": 66.3
+       "tickets_pct": 75.2,
+       "money_pct": 72.0
       },
       "away": {
-       "tickets_pct": 26.3,
-       "money_pct": 33.7
+       "tickets_pct": 24.8,
+       "money_pct": 28.0
       }
      },
      "ticket_sites": [
@@ -2181,32 +2177,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 82,
-       "money": 85
+       "tickets": 87,
+       "money": 87
       },
       "Sports Betting Dime": {
-       "tickets": 82.5,
-       "money": 84.8
+       "tickets": 86.7,
+       "money": 87.0
       },
       "Sportsbook Review": {
        "tickets": 65.3,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 65.0,
-       "money": 29.0
+       "tickets": 62.0,
+       "money": 42.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 77.5,
-       "money_pct": 62.9
+       "tickets_pct": 77.0,
+       "money_pct": 62.2
       },
       "under": {
-       "tickets_pct": 22.5,
-       "money_pct": 37.1
+       "tickets_pct": 23.0,
+       "money_pct": 37.8
       }
      },
      "ticket_sites": [
@@ -2222,12 +2218,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 79,
-       "money": 82
+       "tickets": 78,
+       "money": 81
       },
       "Sports Betting Dime": {
-       "tickets": 79.3,
-       "money": 81.7
+       "tickets": 78.0,
+       "money": 80.8
       },
       "Sportsbook Review": {
        "tickets": 67.9,
@@ -2242,12 +2238,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 96.4,
-       "money_pct": 84.9
+       "tickets_pct": 96.8,
+       "money_pct": 84.8
       },
       "away": {
-       "tickets_pct": 3.6,
-       "money_pct": 15.1
+       "tickets_pct": 3.2,
+       "money_pct": 15.2
       }
      },
      "ticket_sites": [
@@ -2263,15 +2259,15 @@
      "site_values": {
       "Action Network": {
        "tickets": 97,
-       "money": 91
+       "money": 90
       },
       "Sports Betting Dime": {
-       "tickets": 97.1,
-       "money": 90.8
+       "tickets": 97.3,
+       "money": 90.3
       },
       "DraftKings Network": {
-       "tickets": 95.0,
-       "money": 73.0
+       "tickets": 96.0,
+       "money": 74.0
       }
      }
     }
@@ -2320,12 +2316,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 59.1,
-       "money_pct": 55.1
+       "tickets_pct": 59.4,
+       "money_pct": 67.0
       },
       "away": {
-       "tickets_pct": 40.9,
-       "money_pct": 44.9
+       "tickets_pct": 40.6,
+       "money_pct": 33.0
       }
      },
      "ticket_sites": [
@@ -2342,31 +2338,31 @@
      "site_values": {
       "Action Network": {
        "tickets": 63,
-       "money": 56
+       "money": 60
       },
       "Sports Betting Dime": {
-       "tickets": 63.2,
-       "money": 56.2
+       "tickets": 63.4,
+       "money": 59.9
       },
       "Sportsbook Review": {
        "tickets": 56.2,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 54.0,
-       "money": 53.0
+       "tickets": 55.0,
+       "money": 81.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 75.9,
-       "money_pct": 83.4
+       "tickets_pct": 75.4,
+       "money_pct": 82.7
       },
       "under": {
-       "tickets_pct": 24.1,
-       "money_pct": 16.6
+       "tickets_pct": 24.6,
+       "money_pct": 17.3
       }
      },
      "ticket_sites": [
@@ -2382,12 +2378,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 78,
-       "money": 80
+       "tickets": 77,
+       "money": 79
       },
       "Sports Betting Dime": {
-       "tickets": 78.3,
-       "money": 80.1
+       "tickets": 77.2,
+       "money": 79.2
       },
       "Sportsbook Review": {
        "tickets": 55.4,
@@ -2402,12 +2398,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 92.0,
-       "money_pct": 87.9
+       "tickets_pct": 91.2,
+       "money_pct": 87.7
       },
       "away": {
-       "tickets_pct": 8.0,
-       "money_pct": 12.1
+       "tickets_pct": 8.8,
+       "money_pct": 12.3
       }
      },
      "ticket_sites": [
@@ -2422,16 +2418,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 94,
+       "tickets": 95,
        "money": 90
       },
       "Sports Betting Dime": {
-       "tickets": 94.1,
-       "money": 89.8
+       "tickets": 94.6,
+       "money": 90.2
       },
       "DraftKings Network": {
-       "tickets": 88.0,
-       "money": 84.0
+       "tickets": 84.0,
+       "money": 83.0
       }
      }
     }
@@ -2480,12 +2476,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 52.0,
-       "money_pct": 59.7
+       "tickets_pct": 52.7,
+       "money_pct": 26.7
       },
       "away": {
-       "tickets_pct": 48.0,
-       "money_pct": 40.3
+       "tickets_pct": 47.3,
+       "money_pct": 73.3
       }
      },
      "ticket_sites": [
@@ -2501,20 +2497,20 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 47,
-       "money": 49
+       "tickets": 48,
+       "money": 37
       },
       "Sports Betting Dime": {
-       "tickets": 46.9,
-       "money": 49.0
+       "tickets": 47.7,
+       "money": 37.0
       },
       "Sportsbook Review": {
        "tickets": 46.3,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 68.0,
-       "money": 81.0
+       "tickets": 69.0,
+       "money": 6.0
       }
      }
     },
@@ -2522,11 +2518,11 @@
      "sides": {
       "over": {
        "tickets_pct": 66.9,
-       "money_pct": 56.7
+       "money_pct": 56.4
       },
       "under": {
        "tickets_pct": 33.1,
-       "money_pct": 43.3
+       "money_pct": 43.6
       }
      },
      "ticket_sites": [
@@ -2542,32 +2538,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 73,
-       "money": 77
+       "tickets": 72,
+       "money": 76
       },
       "Sports Betting Dime": {
-       "tickets": 73.3,
-       "money": 77.2
+       "tickets": 72.2,
+       "money": 76.3
       },
       "Sportsbook Review": {
        "tickets": 52.4,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 69.0,
-       "money": 16.0
+       "tickets": 71.0,
+       "money": 17.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 21.9,
-       "money_pct": 26.9
+       "tickets_pct": 20.7,
+       "money_pct": 27.2
       },
       "away": {
-       "tickets_pct": 78.1,
-       "money_pct": 73.1
+       "tickets_pct": 79.3,
+       "money_pct": 72.8
       }
      },
      "ticket_sites": [
@@ -2582,16 +2578,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 22,
+       "tickets": 19,
        "money": 22
       },
       "Sports Betting Dime": {
-       "tickets": 21.8,
-       "money": 21.6
+       "tickets": 19.1,
+       "money": 21.5
       },
       "DraftKings Network": {
-       "tickets": 22.0,
-       "money": 37.0
+       "tickets": 24.0,
+       "money": 38.0
       }
      }
     }
@@ -2641,11 +2637,11 @@
      "sides": {
       "home": {
        "tickets_pct": 53.6,
-       "money_pct": 54.1
+       "money_pct": 55.8
       },
       "away": {
        "tickets_pct": 46.4,
-       "money_pct": 45.9
+       "money_pct": 44.2
       }
      },
      "ticket_sites": [
@@ -2665,8 +2661,8 @@
        "money": 60
       },
       "Sports Betting Dime": {
-       "tickets": 50.0,
-       "money": 60.3
+       "tickets": 50,
+       "money": 60.4
       },
       "Sportsbook Review": {
        "tickets": 65.5,
@@ -2674,19 +2670,19 @@
       },
       "DraftKings Network": {
        "tickets": 49.0,
-       "money": 42.0
+       "money": 47.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 77.3,
-       "money_pct": 81.4
+       "tickets_pct": 80.8,
+       "money_pct": 86.0
       },
       "under": {
-       "tickets_pct": 22.7,
-       "money_pct": 18.6
+       "tickets_pct": 19.2,
+       "money_pct": 14.0
       }
      },
      "ticket_sites": [
@@ -2702,12 +2698,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 68,
-       "money": 72
+       "tickets": 75,
+       "money": 79
       },
       "Sports Betting Dime": {
-       "tickets": 68.1,
-       "money": 72.2
+       "tickets": 75.3,
+       "money": 79.0
       },
       "Sportsbook Review": {
        "tickets": 73.0,
@@ -2722,12 +2718,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 81.2,
-       "money_pct": 73.9
+       "tickets_pct": 81.1,
+       "money_pct": 72.8
       },
       "away": {
-       "tickets_pct": 18.8,
-       "money_pct": 26.1
+       "tickets_pct": 18.9,
+       "money_pct": 27.2
       }
      },
      "ticket_sites": [
@@ -2743,15 +2739,15 @@
      "site_values": {
       "Action Network": {
        "tickets": 87,
-       "money": 80
+       "money": 79
       },
       "Sports Betting Dime": {
-       "tickets": 86.7,
-       "money": 79.8
+       "tickets": 87.4,
+       "money": 79.5
       },
       "DraftKings Network": {
-       "tickets": 70.0,
-       "money": 62.0
+       "tickets": 69.0,
+       "money": 60.0
       }
      }
     }
@@ -2800,12 +2796,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 38.3,
-       "money_pct": 37.9
+       "tickets_pct": 36.7,
+       "money_pct": 35.0
       },
       "away": {
-       "tickets_pct": 61.7,
-       "money_pct": 62.1
+       "tickets_pct": 63.3,
+       "money_pct": 65.0
       }
      },
      "ticket_sites": [
@@ -2821,32 +2817,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 31,
+       "tickets": 30,
        "money": 25
       },
       "Sports Betting Dime": {
-       "tickets": 30.8,
-       "money": 24.8
+       "tickets": 30.2,
+       "money": 24.9
       },
       "Sportsbook Review": {
        "tickets": 43.5,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 48.0,
-       "money": 64.0
+       "tickets": 43.0,
+       "money": 55.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 55.8,
-       "money_pct": 52.2
+       "tickets_pct": 59.5,
+       "money_pct": 56.9
       },
       "under": {
-       "tickets_pct": 44.2,
-       "money_pct": 47.8
+       "tickets_pct": 40.5,
+       "money_pct": 43.1
       }
      },
      "ticket_sites": [
@@ -2862,12 +2858,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 69,
-       "money": 69
+       "tickets": 76,
+       "money": 76
       },
       "Sports Betting Dime": {
-       "tickets": 68.5,
-       "money": 68.8
+       "tickets": 76.1,
+       "money": 75.7
       },
       "Sportsbook Review": {
        "tickets": 52.9,
@@ -2882,11 +2878,11 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 4.6,
+       "tickets_pct": 4.5,
        "money_pct": 20.7
       },
       "away": {
-       "tickets_pct": 95.4,
+       "tickets_pct": 95.5,
        "money_pct": 79.3
       }
      },
@@ -2902,15 +2898,15 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 4,
+       "tickets": 3,
        "money": 3
       },
       "Sports Betting Dime": {
-       "tickets": 3.8,
-       "money": 3.0
+       "tickets": 3.4,
+       "money": 3.1
       },
       "DraftKings Network": {
-       "tickets": 6.0,
+       "tickets": 7.0,
        "money": 56.0
       }
      }
@@ -2960,12 +2956,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 27.0,
-       "money_pct": 20.6
+       "tickets_pct": 27.1,
+       "money_pct": 26.5
       },
       "away": {
-       "tickets_pct": 73.0,
-       "money_pct": 79.4
+       "tickets_pct": 72.9,
+       "money_pct": 73.5
       }
      },
      "ticket_sites": [
@@ -2981,32 +2977,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 24,
-       "money": 21
+       "tickets": 23,
+       "money": 23
       },
       "Sports Betting Dime": {
-       "tickets": 23.5,
-       "money": 20.9
+       "tickets": 23.0,
+       "money": 23.4
       },
       "Sportsbook Review": {
        "tickets": 39.4,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 21.0,
-       "money": 20.0
+       "tickets": 23.0,
+       "money": 33.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 57.8,
-       "money_pct": 48.0
+       "tickets_pct": 65.5,
+       "money_pct": 56.7
       },
       "under": {
-       "tickets_pct": 42.2,
-       "money_pct": 52.0
+       "tickets_pct": 34.5,
+       "money_pct": 43.3
       }
      },
      "ticket_sites": [
@@ -3022,19 +3018,19 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 63,
-       "money": 59
+       "tickets": 75,
+       "money": 72
       },
       "Sports Betting Dime": {
-       "tickets": 63.5,
-       "money": 59.0
+       "tickets": 74.5,
+       "money": 72.1
       },
       "Sportsbook Review": {
        "tickets": 54.6,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 50.0,
+       "tickets": 58.0,
        "money": 26.0
       }
      }
@@ -3042,12 +3038,12 @@
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 55.0,
-       "money_pct": 30.7
+       "tickets_pct": 54.5,
+       "money_pct": 31.2
       },
       "away": {
-       "tickets_pct": 45.0,
-       "money_pct": 69.3
+       "tickets_pct": 45.5,
+       "money_pct": 68.8
       }
      },
      "ticket_sites": [
@@ -3063,14 +3059,14 @@
      "site_values": {
       "Action Network": {
        "tickets": 62,
-       "money": 40
+       "money": 41
       },
       "Sports Betting Dime": {
-       "tickets": 62.0,
-       "money": 40.0
+       "tickets": 62.5,
+       "money": 40.6
       },
       "DraftKings Network": {
-       "tickets": 41.0,
+       "tickets": 39.0,
        "money": 12.0
       }
      }
@@ -3120,12 +3116,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 39.2,
-       "money_pct": 38.9
+       "tickets_pct": 30.5,
+       "money_pct": 33.3
       },
       "away": {
-       "tickets_pct": 60.8,
-       "money_pct": 61.1
+       "tickets_pct": 69.5,
+       "money_pct": 66.7
       }
      },
      "ticket_sites": [
@@ -3141,12 +3137,12 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 53,
-       "money": 55
+       "tickets": 36,
+       "money": 47
       },
       "Sports Betting Dime": {
-       "tickets": 53.2,
-       "money": 54.6
+       "tickets": 35.7,
+       "money": 47.0
       },
       "Sportsbook Review": {
        "tickets": 37.4,
@@ -3154,19 +3150,19 @@
       },
       "DraftKings Network": {
        "tickets": 13.0,
-       "money": 7.0
+       "money": 6.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 72.7,
-       "money_pct": 73.4
+       "tickets_pct": 73.4,
+       "money_pct": 74.0
       },
       "under": {
-       "tickets_pct": 27.3,
-       "money_pct": 26.6
+       "tickets_pct": 26.6,
+       "money_pct": 26.0
       }
      },
      "ticket_sites": [
@@ -3182,32 +3178,32 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 83,
+       "tickets": 82,
        "money": 74
       },
       "Sports Betting Dime": {
-       "tickets": 82.9,
-       "money": 74.3
+       "tickets": 82.5,
+       "money": 74.1
       },
       "Sportsbook Review": {
        "tickets": 57.0,
        "money": null
       },
       "DraftKings Network": {
-       "tickets": 68.0,
-       "money": 72.0
+       "tickets": 72.0,
+       "money": 74.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 84.5,
-       "money_pct": 75.8
+       "tickets_pct": 86.2,
+       "money_pct": 75.5
       },
       "away": {
-       "tickets_pct": 15.5,
-       "money_pct": 24.2
+       "tickets_pct": 13.8,
+       "money_pct": 24.5
       }
      },
      "ticket_sites": [
@@ -3222,16 +3218,16 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 95,
+       "tickets": 96,
        "money": 93
       },
       "Sports Betting Dime": {
-       "tickets": 95.4,
-       "money": 93.3
+       "tickets": 95.7,
+       "money": 93.4
       },
       "DraftKings Network": {
-       "tickets": 63.0,
-       "money": 41.0
+       "tickets": 67.0,
+       "money": 40.0
       }
      }
     }
@@ -3371,7 +3367,7 @@
    "role": "Lines with openers (median across books) and consensus pick % (averaged into tickets %)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3381,7 +3377,7 @@
    "role": "Lines, openers, tickets % and money %",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3391,7 +3387,7 @@
    "role": "Trends data needs a login; skipped",
    "status": "skipped",
    "note": "needs a login (HTTP 401); known, not a failure",
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3401,7 +3397,7 @@
    "role": "Lines, tickets % and money % (mirrors Action Network)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3409,9 +3405,9 @@
    "name": "Covers",
    "url": "https://contests.covers.com/consensus/topconsensus/nfl/overall",
    "role": "Contest consensus pick % (averaged into spread tickets %)",
-   "status": "error",
-   "note": "503 Server Error: Service Temporarily Unavailable for url: https://contests.covers.com/consensus/topconsensus/nfl/overall",
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "status": "ok",
+   "note": null,
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3421,7 +3417,7 @@
    "role": "Moneyline average across books (in the line median)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3431,7 +3427,7 @@
    "role": "Consensus pick share where shown (averaged into tickets %), openers",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": true
   },
   {
@@ -3441,7 +3437,7 @@
    "role": "Tickets % and money % (averaged in)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:51:49-08:00",
+   "fetched_at": "2026-12-17T14:48:36-08:00",
    "primary": false
   },
   {
@@ -3451,7 +3447,7 @@
    "role": "Stands in for DraftKings Network only when DK has no row",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:51:49-08:00",
+   "fetched_at": "2026-12-17T14:48:37-08:00",
    "primary": false
   },
   {
@@ -3461,7 +3457,7 @@
    "role": "Kickoffs, TV, game status",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-17T08:52:03-08:00",
+   "fetched_at": "2026-12-17T14:48:48-08:00",
    "primary": false
   }
  ],
