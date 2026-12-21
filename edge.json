@@ -2,7 +2,7 @@
  "schema": "nfl-edge/1",
  "rules_version": "edge-1",
  "title": "NFL EDGE",
- "generated_at": "2026-12-21T08:46:35-08:00",
+ "generated_at": "2026-12-21T14:51:34-08:00",
  "timezone": "America/Los_Angeles",
  "week": {
   "season": 2026,
@@ -433,24 +433,29 @@
    "home": "KC",
    "kickoff_pt": "2026-12-21T17:15:00-08:00",
    "kickoff_text": "Mon 12/21 5:15 PM PT",
-   "market": "total",
-   "market_label": "Total",
-   "pick": "Under 36.5",
-   "pick_side": "under",
-   "pick_team": "Under",
-   "line": 36.5,
-   "odds": -106,
-   "odds_text": "-106",
+   "market": "moneyline",
+   "market_label": "Moneyline",
+   "pick": "NE ML +475",
+   "pick_side": "away",
+   "pick_team": "NE",
+   "line": null,
+   "odds": 475,
+   "odds_text": "+475",
    "conditions_met": [
     {
      "id": 1,
      "label": "70%+ tickets",
-     "text": "78% of tickets on Over"
+     "text": "83% of tickets on KC"
     },
     {
-     "id": 3,
-     "label": "Reverse line move",
-     "text": "Total moved against the Over: opened 42.5, now 36.5"
+     "id": 2,
+     "label": "Money gap 10+",
+     "text": "KC: 83% of tickets but 72% of money (10-pt gap)"
+    },
+    {
+     "id": 4,
+     "label": "6.5+ favorite with 75%+ tickets",
+     "text": "KC is a 10.5-point favorite with 83% of tickets"
     },
     {
      "id": 5,
@@ -458,26 +463,26 @@
      "text": "Primetime game"
     }
    ],
-   "n_conditions": 3,
-   "gap": 8.4,
+   "n_conditions": 4,
+   "gap": 10.4,
    "public": {
-    "side": "over",
-    "team": "Over",
-    "tickets_pct": 78.3,
-    "money_pct": 69.9,
-    "text": "78% of tickets / 70% of money on Over"
+    "side": "home",
+    "team": "KC",
+    "tickets_pct": 82.9,
+    "money_pct": 72.5,
+    "text": "83% of tickets / 72% of money on KC"
    },
-   "breakeven_pct": 52.38,
-   "confidence_pct": 51.7,
-   "confidence_sample": 315,
-   "confidence_record": "163-152-4",
-   "confidence_units": -3.82,
-   "confidence_basis": "Yellow tier spread+total picks, 2023-2026 backtest (Action Network splits): 163-152-4, 51.7% over 315 graded picks",
+   "breakeven_pct": 17.4,
+   "confidence_pct": 32.7,
+   "confidence_sample": 202,
+   "confidence_record": "66-136-1",
+   "confidence_units": 16.47,
+   "confidence_basis": "Yellow tier moneyline picks, 2023-2026 backtest (Action Network splits): 66-136-1, 32.7% over 202 graded picks",
    "thin": false,
    "thin_reason": null,
    "downgraded_from_green": false,
    "locked": false,
-   "pick_as_of": "2026-12-21T08:46:35-08:00",
+   "pick_as_of": "2026-12-21T14:51:34-08:00",
    "ticket_sites": [
     "Action Network",
     "Sports Betting Dime",
@@ -493,18 +498,18 @@
  "also_qualified": [
   {
    "matchup": "NE @ KC",
-   "market": "moneyline",
-   "pick": "NE ML +453",
-   "tier": "yellow",
-   "gap": 8.3,
-   "n_conditions": 3
-  },
-  {
-   "matchup": "NE @ KC",
    "market": "spread",
    "pick": "KC -10.5",
    "tier": "red",
-   "gap": 7.3,
+   "gap": 9.1,
+   "n_conditions": 2
+  },
+  {
+   "matchup": "NE @ KC",
+   "market": "total",
+   "pick": "Under 36.5",
+   "tier": "red",
+   "gap": -11.0,
    "n_conditions": 2
   }
  ],
@@ -2911,13 +2916,13 @@
     },
     "total": {
      "line": 36.5,
-     "over_price": -114,
+     "over_price": -113,
      "under_price": -106,
      "open": 42.5
     },
     "moneyline": {
-     "home": -625,
-     "away": 453,
+     "home": -667,
+     "away": 475,
      "open_home": -286,
      "open_away": 226
     }
@@ -2926,12 +2931,12 @@
     "spread": {
      "sides": {
       "home": {
-       "tickets_pct": 44.3,
-       "money_pct": 51.6
+       "tickets_pct": 48.3,
+       "money_pct": 57.4
       },
       "away": {
-       "tickets_pct": 55.7,
-       "money_pct": 48.4
+       "tickets_pct": 51.7,
+       "money_pct": 42.6
       }
      },
      "ticket_sites": [
@@ -2946,33 +2951,34 @@
      ],
      "site_values": {
       "Action Network": {
-       "tickets": 57,
-       "money": 69
+       "tickets": 62,
+       "money": 74
       },
       "Sports Betting Dime": {
-       "tickets": 56.9,
-       "money": 68.7
+       "tickets": 61.8,
+       "money": 74.0
       },
       "DraftKings Network": {
-       "tickets": 19.0,
-       "money": 17.0
+       "tickets": 21.0,
+       "money": 24.0
       }
      }
     },
     "total": {
      "sides": {
       "over": {
-       "tickets_pct": 78.3,
-       "money_pct": 69.9
+       "tickets_pct": 59.0,
+       "money_pct": 70.0
       },
       "under": {
-       "tickets_pct": 21.7,
-       "money_pct": 30.1
+       "tickets_pct": 41.0,
+       "money_pct": 30.0
       }
      },
      "ticket_sites": [
       "Action Network",
       "Sports Betting Dime",
+      "VegasInsider",
       "DraftKings Network"
      ],
      "money_sites": [
@@ -2983,27 +2989,31 @@
      "site_values": {
       "Action Network": {
        "tickets": 81,
-       "money": 64
+       "money": 67
       },
       "Sports Betting Dime": {
        "tickets": 81.0,
-       "money": 63.6
+       "money": 67.0
+      },
+      "VegasInsider": {
+       "tickets": 0.0,
+       "money": null
       },
       "DraftKings Network": {
-       "tickets": 73.0,
-       "money": 82.0
+       "tickets": 74.0,
+       "money": 76.0
       }
      }
     },
     "moneyline": {
      "sides": {
       "home": {
-       "tickets_pct": 84.7,
-       "money_pct": 76.4
+       "tickets_pct": 82.9,
+       "money_pct": 72.5
       },
       "away": {
-       "tickets_pct": 15.3,
-       "money_pct": 23.6
+       "tickets_pct": 17.1,
+       "money_pct": 27.5
       }
      },
      "ticket_sites": [
@@ -3019,15 +3029,15 @@
      "site_values": {
       "Action Network": {
        "tickets": 94,
-       "money": 88
+       "money": 85
       },
       "Sports Betting Dime": {
-       "tickets": 94.0,
-       "money": 88.3
+       "tickets": 93.6,
+       "money": 84.6
       },
       "DraftKings Network": {
-       "tickets": 66.0,
-       "money": 53.0
+       "tickets": 61.0,
+       "money": 48.0
       }
      }
     }
@@ -3167,7 +3177,7 @@
    "role": "Lines with openers (median across books) and consensus pick % (averaged into tickets %)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3177,7 +3187,7 @@
    "role": "Lines, openers, tickets % and money %",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3187,7 +3197,7 @@
    "role": "Trends data needs a login; skipped",
    "status": "skipped",
    "note": "needs a login (HTTP 401); known, not a failure",
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3197,7 +3207,7 @@
    "role": "Lines, tickets % and money % (mirrors Action Network)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3207,7 +3217,7 @@
    "role": "Contest consensus pick % (averaged into spread tickets %)",
    "status": "error",
    "note": "503 Server Error: Service Unavailable for url: https://contests.covers.com/consensus/topconsensus/nfl/overall",
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3217,7 +3227,7 @@
    "role": "Moneyline average across books (in the line median)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3227,7 +3237,7 @@
    "role": "Consensus pick share where shown (averaged into tickets %), openers",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": true
   },
   {
@@ -3237,7 +3247,7 @@
    "role": "Tickets % and money % (averaged in)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:20-08:00",
+   "fetched_at": "2026-12-21T14:51:22-08:00",
    "primary": false
   },
   {
@@ -3247,7 +3257,7 @@
    "role": "Stands in for DraftKings Network only when DK has no row",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:20-08:00",
+   "fetched_at": "2026-12-21T14:51:23-08:00",
    "primary": false
   },
   {
@@ -3257,7 +3267,7 @@
    "role": "Kickoffs, TV, game status",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-21T08:46:35-08:00",
+   "fetched_at": "2026-12-21T14:51:34-08:00",
    "primary": false
   }
  ],
