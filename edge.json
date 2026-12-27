@@ -2,7 +2,7 @@
  "schema": "nfl-edge/1",
  "rules_version": "edge-1",
  "title": "NFL EDGE",
- "generated_at": "2026-12-27T13:53:08-08:00",
+ "generated_at": "2026-12-27T13:56:19-08:00",
  "timezone": "America/Los_Angeles",
  "week": {
   "season": 2026,
@@ -2765,11 +2765,11 @@
      "sides": {
       "home": {
        "tickets_pct": 38.3,
-       "money_pct": 38.9
+       "money_pct": 38.5
       },
       "away": {
        "tickets_pct": 61.7,
-       "money_pct": 61.1
+       "money_pct": 61.5
       }
      },
      "ticket_sites": [
@@ -2798,7 +2798,7 @@
       },
       "DraftKings Network": {
        "tickets": 21.0,
-       "money": 15.0
+       "money": 14.0
       }
      }
     },
@@ -3160,7 +3160,7 @@
    "role": "Lines with openers (median across books) and consensus pick % (averaged into tickets %)",
    "status": "error",
    "note": "'NoneType' object is not subscriptable",
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3170,7 +3170,7 @@
    "role": "Lines, openers, tickets % and money %",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3180,7 +3180,7 @@
    "role": "Trends data needs a login; skipped",
    "status": "skipped",
    "note": "needs a login (HTTP 401); known, not a failure",
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3190,7 +3190,7 @@
    "role": "Lines, tickets % and money % (mirrors Action Network)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3200,7 +3200,7 @@
    "role": "Contest consensus pick % (averaged into spread tickets %)",
    "status": "error",
    "note": "503 Server Error: Service Unavailable for url: https://contests.covers.com/consensus/topconsensus/nfl/overall",
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3210,7 +3210,7 @@
    "role": "Moneyline average across books (in the line median)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3220,7 +3220,7 @@
    "role": "Consensus pick share where shown (averaged into tickets %), openers",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:18-08:00",
    "primary": true
   },
   {
@@ -3230,7 +3230,7 @@
    "role": "Tickets % and money % (averaged in)",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:52:53-08:00",
+   "fetched_at": "2026-12-27T13:56:04-08:00",
    "primary": false
   },
   {
@@ -3240,7 +3240,7 @@
    "role": "Stands in for DraftKings Network only when DK has no row",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:52:54-08:00",
+   "fetched_at": "2026-12-27T13:56:06-08:00",
    "primary": false
   },
   {
@@ -3250,7 +3250,7 @@
    "role": "Kickoffs, TV, game status",
    "status": "ok",
    "note": null,
-   "fetched_at": "2026-12-27T13:53:08-08:00",
+   "fetched_at": "2026-12-27T13:56:19-08:00",
    "primary": false
   }
  ],
